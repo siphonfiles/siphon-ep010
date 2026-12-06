@@ -1204,12 +1204,24 @@ def k_you(ctx, t, d):
     """k4: if that text ever reaches you, you know who's on the other end (a hand holding your phone)"""
     camera(ctx, t, d, 1.05, 1.0)
     living_room(ctx, t, night=True)
-    ctx.save()
-    ctx.translate(960, 1180 - 120 * ramp(t, 0, 0.6))
-    ellipse(ctx, 0, 0, 260, 200)
-    fill_line(ctx, hx("F2A86A"))
+    lift = 40 * ramp(t, 0, 0.6)
+    skin = hx("F2A86A")
+    ctx.save()   # palm and wrist under the phone
+    ctx.translate(960, 1000 - lift)
+    rrect(ctx, -120, 40, 240, 300, 60)
+    fill_line(ctx, skin)
+    ellipse(ctx, 0, 0, 230, 150)
+    fill_line(ctx, skin)
     ctx.restore()
-    phone(ctx, 960, 620 - 40 * ramp(t, 0, 0.6), 0.95, t, chat_screen([(0, "in", GOLF_TXT)], t, "+1 (555) 0247", GREY, False), 0)
+    phone(ctx, 960, 620 - lift, 0.95, t, chat_screen([(0, "in", GOLF_TXT)], t, "+1 (555) 0247", GREY, False), 0)
+    ctx.save()   # fingers wrapped round the right edge, thumb on the left
+    ctx.translate(960, 620 - lift)
+    for i in range(4):
+        rrect(ctx, 150, 40 + i * 78 + 3 * math.sin(t * 2 + i), 90, 62, 31)
+        fill_line(ctx, skin)
+    rrect(ctx, -235, 150, 80, 150, 40)
+    fill_line(ctx, skin)
+    ctx.restore()
     ctx.save()   # a faint ghost of the compound room behind the screen
     a = ramp(t, d * 0.4, d * 0.4) * 0.55
     ctx.translate(1550, 380)
