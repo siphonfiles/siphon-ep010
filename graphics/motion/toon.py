@@ -752,8 +752,23 @@ class Puppet:
             line()
 
 
+def inout_back(u, s=1.15):
+    """ease in-out with a small wind-up before the move and a small overshoot after it"""
+    u = clamp(u)
+    c = s * 1.525
+    if u < 0.5:
+        v = 2 * u
+        return (v * v * ((c + 1) * v - c)) / 2
+    v = 2 * u - 2
+    return (v * v * ((c + 1) * v + c) + 2) / 2
+
+
 class Track:
-    """keyframes [(t, {param: value})] -> pose(t); strings switch at their key"""
+    """keyframes [(t, {param: value})] -> pose(t); strings switch at their key.
+    Limbs and body use anticipation + overshoot; hands and head trail the body by a few frames (overlap)."""
+
+    SPRING = ("lh", "rh", "lean", "head_tilt", "y", "squash", "shrug")
+    LAG = dict(lh=0.05, rh=0.07, head_tilt=0.10, look=0.04)
 
     def __init__(self, keys, **base):
         self.base = dict(base)
@@ -765,21 +780,24 @@ class Track:
     def at(self, t):
         p = dict(self.base)
         for k, ks in self.per.items():
-            if t <= ks[0][0]:
+            tt = t - self.LAG.get(k, 0.0)
+            if tt <= ks[0][0]:
                 p[k] = ks[0][1]
                 continue
-            if t >= ks[-1][0]:
+            if tt >= ks[-1][0]:
                 p[k] = ks[-1][1]
                 continue
             for (t0, v0), (t1, v1) in zip(ks, ks[1:]):
-                if t0 <= t < t1:
+                if t0 <= tt < t1:
                     if isinstance(v0, str) or isinstance(v1, str) or v0 is None or v1 is None:
                         p[k] = v0
-                    elif isinstance(v0, (tuple, list)):
-                        u = ease((t - t0) / (t1 - t0))
+                        break
+                    u = (tt - t0) / (t1 - t0)
+                    u = inout_back(u) if (k in self.SPRING and t1 - t0 >= 0.25) else ease(u)
+                    if isinstance(v0, (tuple, list)):
                         p[k] = tuple(a + (b - a) * u for a, b in zip(v0, v1))
                     else:
-                        p[k] = v0 + (v1 - v0) * ease((t - t0) / (t1 - t0))
+                        p[k] = v0 + (v1 - v0) * u
                     break
         return p
 
