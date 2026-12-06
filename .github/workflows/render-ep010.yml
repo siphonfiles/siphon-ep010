@@ -20,7 +20,7 @@ permissions:
 env:
   TAG: ep010-render-${{ github.run_number }}
   SIPHON_SCALE: ${{ inputs.scale }}
-  SIPHON_THEME: ep010
+  SIPHON_THEME: ep010pb
 
 jobs:
   stills:
@@ -67,9 +67,9 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      max-parallel: 15
+      max-parallel: 18
       matrix:
-        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
     steps:
       - uses: actions/checkout@v5
       - name: Tools
