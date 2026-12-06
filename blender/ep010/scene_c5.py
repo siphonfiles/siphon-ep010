@@ -33,14 +33,13 @@ for sx in (-1, 1):
 T.box("mug", None, (0.65, -0.72, 0.42), (0.12, 0.12, 0.15), "FFD23F", S, 0.02)
 
 # Ben, sitting
-ben = T.Character("ben", loc=(-0.35, 0.78, -0.33), turn=6)
+ben = T.Character("ben", loc=(-0.35, 1.02, -0.47), turn=6)
 pg = T.phone(ben.col, ben.J["wristR"], (0.0, -0.05, -0.2), "FF70A6", "bphone")
 ben.J["wristR"].children[-1]  # noqa: B018  (phone parts parented to the right wrist)
 kid = T.Character("daughter", loc=(3.4, 0.05, 0.0), turn=-90)
-T.ground_shadow((3.4, 0.05), 0.45)
 
 # heart that floats up from the hidden phone
-heart = T.empty("heart", None, (-0.75, 1.2, 1.1), S)
+heart = T.empty("heart", None, (-0.75, 1.3, 1.0), S)
 T.ball("h1", heart, (-0.045, 0, 0.03), (0.06, 0.03, 0.06), "FF3D7F", S, 20)
 T.ball("h2", heart, (0.045, 0, 0.03), (0.06, 0.03, 0.06), "FF3D7F", S, 20)
 bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.085, depth=0.11)
@@ -108,8 +107,8 @@ for f in range(1, F + 1):
     bk = T.ss(96, 104, f) * (1 - T.ss(150, 158, f))
     T.key(bub, "scale", f, (max(0.001, bk), max(0.001, bk), max(0.001, bk)))
     hk = T.ss(190, 200, f)
-    T.key(heart, "location", f, (-0.75 + 0.06 * math.sin(t * 3), 1.2, 1.1 + 0.8 * T.ss(190, 274, f)))
-    T.key(heart, "scale", f, (max(0.001, hk * (1 + 0.15 * math.sin(t * 12))),) * 3)
+    T.key(heart, "location", f, (-0.8 + 0.08 * math.sin(t * 3), 1.3, 1.0 + 1.5 * T.ss(190, 274, f)))
+    T.key(heart, "scale", f, (max(0.001, 1.8 * hk * (1 + 0.15 * math.sin(t * 12))),) * 3)
     lv = 1.6 + 0.25 * math.sin(t * 2.1) - (0.9 if (f % 83) in (0, 1, 4) else 0.0)
     lamp.node_tree.nodes["Emission"].inputs[1].default_value = lv
     lamp.node_tree.nodes["Emission"].inputs[1].keyframe_insert("default_value", frame=f)
@@ -122,7 +121,7 @@ for f in range(1, F + 1):
     u = T.ss(1, 95, f)
     w = T.ss(95, 130, f)
     z = T.ss(185, 274, f)
-    px = blend(f, [(1, -0.9), (95, -0.6), (130, 1.0), (185, 1.0), (274, -1.6)])
+    px = blend(f, [(1, -1.6), (95, -1.3), (130, 0.2), (185, 0.2), (274, -2.2)])
     py = blend(f, [(1, -4.3), (95, -4.6), (130, -7.4), (185, -7.6), (274, -4.2)])
     pz = blend(f, [(1, 1.75), (95, 1.8), (130, 2.0), (185, 2.0), (274, 1.55)])
     T.key(cam, "location", f, (px + 0.03 * math.sin(f / 30 * 0.9), py, pz + 0.02 * math.sin(f / 30 * 0.7)))

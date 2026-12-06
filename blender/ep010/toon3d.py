@@ -312,7 +312,7 @@ class Character:
                  mat=flat("FFFFFF"))
             if spec["lashes"]:
                 for j, dx in enumerate((-0.07, 0.0, 0.07)):
-                    capsule(f"{name}_lash{n}{j}", eye, (dx * s, -0.04, 0.17), (dx * 1.4 * s, -0.06, 0.25), 0.012,
+                    capsule(f"{name}_lash{n}{j}", eye, (dx * s, -0.07, 0.19), (dx * 1.3 * s, -0.09, 0.235), 0.011,
                             "111114", col, ends=False, mat=flat("111114"))
             bc = surf(0.33 * s, 0.53, 0.0)
             brow = empty(f"{name}_brow{n}", head, bc, col)
@@ -427,9 +427,9 @@ class Character:
         else:
             w, hh, te, to = VISEME.get(mouth, VISEME["X"])
         k = self.hr[0] / 0.62
-        key(J["mouth"], "scale", f, (w * k, 0.1, hh * k))
+        key(J["mouth"], "scale", f, (w * k, 0.4, max(0.03, hh) * k))
         key(J["teeth"], "scale", f, (w * k * 0.8, 0.02, (0.025 if te else 0.0005) * k))
-        key(J["teeth"], "location", f, J["mouth"].location + Vector((0, -0.005, hh * k * 0.62)))
+        key(J["teeth"], "location", f, J["mouth"].location + Vector((0, -0.075, hh * k * 0.62)))
         arms = arms or {}
         for n, s in (("L", 1), ("R", -1)):
             a = dict(sh=(0, -8 * s, 0), el=-10, wr=(0, 0, 0), curl=0.35, thumb=0.2)
@@ -493,13 +493,13 @@ def room(col, wall="FFD6E0", floor="E9A46A", depth=6.0, width=14.0):
 
 def sofa(col, loc, col_main="FF6B8B", w=2.6):
     x, y, z = loc
-    box("sofa_seat", None, (x, y, z + 0.45), (w, 1.0, 0.3), col_main, col, 0.08)
-    box("sofa_back", None, (x, y + 0.42, z + 0.95), (w, 0.28, 0.85), col_main, col, 0.1)
+    box("sofa_seat", None, (x, y, z + 0.3), (w, 1.0, 0.3), col_main, col, 0.08)
+    box("sofa_back", None, (x, y + 0.42, z + 0.8), (w, 0.28, 0.85), col_main, col, 0.1)
     for s in (1, -1):
-        box(f"sofa_arm{s}", None, (x + s * (w / 2 + 0.1), y, z + 0.7), (0.3, 1.0, 0.65), "F0557A", col, 0.1)
-        box(f"sofa_leg{s}", None, (x + s * (w / 2 - 0.1), y - 0.35, z + 0.12), (0.1, 0.1, 0.24), "6B4226", col, 0.01)
+        box(f"sofa_arm{s}", None, (x + s * (w / 2 + 0.1), y, z + 0.55), (0.3, 1.0, 0.65), "F0557A", col, 0.1)
+        box(f"sofa_leg{s}", None, (x + s * (w / 2 - 0.1), y - 0.35, z + 0.06), (0.1, 0.1, 0.12), "6B4226", col, 0.01)
     for s in (-0.6, 0.6):
-        box(f"cushion{s}", None, (x + s, y + 0.18, z + 1.0), (0.7, 0.2, 0.55), "FFD23F", col, 0.12)
+        box(f"cushion{s}", None, (x + s, y + 0.18, z + 0.85), (0.7, 0.2, 0.55), "FFD23F", col, 0.12)
 
 
 def lamp(col, loc, name="lamp"):
