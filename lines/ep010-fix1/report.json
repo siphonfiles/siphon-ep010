@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c6_s2",
+    "audio_s": 6.7,
+    "gen_s": 7.0
+  },
+  {
+    "id": "c6_s3",
+    "audio_s": 6.6,
+    "gen_s": 6.9
+  },
+  {
+    "id": "c6_s4",
+    "audio_s": 6.1,
+    "gen_s": 6.4
+  },
+  {
+    "id": "c6_s5",
+    "audio_s": 6.9,
+    "gen_s": 7.5
+  },
+  {
+    "id": "e3_s2",
+    "audio_s": 9.2,
+    "gen_s": 9.4
+  },
+  {
+    "id": "e3_s3",
+    "audio_s": 8.3,
+    "gen_s": 8.9
+  },
+  {
+    "id": "e3_cue1",
+    "audio_s": 8.5,
+    "gen_s": 9.6
+  },
+  {
+    "id": "e3_cue2",
+    "audio_s": 8.4,
+    "gen_s": 9.1
+  },
+  {
+    "id": "w1_s2",
+    "audio_s": 3.7,
+    "gen_s": 4.0
+  },
+  {
+    "id": "w1_s3",
+    "audio_s": 2.1,
+    "gen_s": 2.7
+  },
+  {
+    "id": "w1_s4",
+    "audio_s": 1.8,
+    "gen_s": 2.3
+  },
+  {
+    "id": "w1_dot",
+    "audio_s": 2.0,
+    "gen_s": 2.5
+  }
+]
