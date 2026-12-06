@@ -53,7 +53,7 @@ for f in range(1, F + 1):
     px, pz = blend(f, [(1, (-0.03, -0.04)), (30, (-0.03, -0.04)), (42, (0, 0)), (100, (0, 0)), (114, (0.035, 0.05)),
                        (150, (0.035, 0.05))])
     for p in R["pupils"]:
-        B.k(p, "location", f, (px, -0.06, pz))
+        B.k(p, "location", f, (px, -0.07, pz))
     blink = 1.0
     for b0 in (20, 92, 128):
         if b0 <= f < b0 + 5:
@@ -63,16 +63,16 @@ for f in range(1, F + 1):
     # brows: low (thinking) -> up (question) -> one raised (thinking)
     bl = blend(f, [(1, -0.02), (30, -0.02), (44, 0.06), (90, 0.06), (110, 0.0), (150, 0.0)])
     br = blend(f, [(1, -0.02), (30, -0.02), (44, 0.06), (90, 0.06), (110, 0.07), (150, 0.07)])
-    B.k(R["brows"][0], "location", f, (0.18, -0.42, 0.33 + bl))
-    B.k(R["brows"][1], "location", f, (-0.18, -0.42, 0.33 + br))
+    B.k(R["brows"][0], "location", f, (0.2, -0.47, 0.4 + bl))
+    B.k(R["brows"][1], "location", f, (-0.2, -0.47, 0.4 + br))
     B.k(R["brows"][0], "rotation_euler", f, (0, D(blend(f, [(1, 10), (30, 10), (44, -6), (150, -6)])), 0))
     B.k(R["brows"][1], "rotation_euler", f, (0, D(blend(f, [(1, -10), (30, -10), (44, 6), (150, 6)])), 0))
     # mouth from the voice envelope
     i = f - A0
     e = ENV[i] if 0 <= i < len(ENV) else 0.0
     e = max(e, ENV[i - 1] * 0.6 if 1 <= i < len(ENV) + 1 else 0.0)
-    rest = blend(f, [(1, 0.022), (40, 0.022), (44, 0.03), (100, 0.03), (110, 0.02), (150, 0.02)])
-    B.k(R["mouth"], "scale", f, (0.17 - 0.035 * e, 0.1, rest + 0.12 * e))
+    rest = blend(f, [(1, 0.03), (40, 0.03), (44, 0.04), (100, 0.04), (110, 0.028), (150, 0.028)])
+    B.k(R["mouth"], "scale", f, (0.24 - 0.05 * e, 0.1, rest + 0.15 * e))
     # right arm: down -> palm up in front ("could I?") -> hand to chin
     rs = blend(f, [(1, (0, 14, 0)), (28, (0, 14, 0)), (44, (-55, 22, -10)), (96, (-58, 22, -10)), (116, (-62, -12, 22)),
                    (150, (-64, -12, 22))])
@@ -97,4 +97,4 @@ for f in range(1, F + 1):
     ang = D(lerp(-28, 6, u))
     dist = lerp(7.6, 5.4, u)
     B.k(cam, "location", f, (dist * math.sin(ang), -dist * math.cos(ang), lerp(1.95, 2.25, u)))
-    B.k(tgt, "location", f, (0, 0, lerp(1.55, 2.05, u)))
+    B.k(tgt, "location", f, (0, 0, lerp(1.6, 2.2, u)))

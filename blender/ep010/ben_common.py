@@ -65,7 +65,7 @@ def scene(frames, bg="FFE3EC", fps=30):
     if ls.linestyle is None:
         ls.linestyle = bpy.data.linestyles.new("ink")
     ls.linestyle.color = lin(hx(INK))
-    ls.linestyle.thickness = 4.2 * sc.render.resolution_percentage / 100
+    ls.linestyle.thickness = 5.5 * sc.render.resolution_percentage / 100
     return sc
 
 
@@ -184,27 +184,27 @@ def build(col_name="ben"):
     t.scale = (1.0, 0.8, 1.0)
     # head
     R["neck"] = neck = empty("neck", spine, (0, 0, 0.88))
-    R["head"] = head = empty("head", neck, (0, 0, 0.5))
-    ball("skull", head, (0, 0, 0), (0.52, 0.5, 0.52), SKIN, col, 64)
+    R["head"] = head = empty("head", neck, (0, 0, 0.58))
+    ball("skull", head, (0, 0, 0), (0.62, 0.6, 0.62), SKIN, col, 64)
     R["eyes"] = []
     R["pupils"] = []
     R["brows"] = []
     for s, n in ((1, "L"), (-1, "R")):
-        eye = empty(f"eye{n}", head, (0.17 * s, -0.43, 0.08))
-        ball(f"eyewhite{n}", eye, (0, 0, 0), (0.13, 0.07, 0.17), WHITE, col)
-        pup = empty(f"pupil{n}", eye, (0, -0.06, 0))
-        ball(f"pupilball{n}", pup, (0, 0, 0), (0.055, 0.03, 0.07), "111114", col, 24, mat=flat("111114"))
+        eye = empty(f"eye{n}", head, (0.2 * s, -0.5, 0.1))
+        ball(f"eyewhite{n}", eye, (0, 0, 0), (0.16, 0.08, 0.21), WHITE, col)
+        pup = empty(f"pupil{n}", eye, (0, -0.07, 0))
+        ball(f"pupilball{n}", pup, (0, 0, 0), (0.07, 0.03, 0.09), "111114", col, 24, mat=flat("111114"))
         ball(f"glint{n}", pup, (0.022 * s, -0.022, 0.03), (0.016, 0.01, 0.016), WHITE, col, 16, mat=flat(WHITE))
-        brow = empty(f"brow{n}", head, (0.18 * s, -0.42, 0.33))
-        capsule(f"browbar{n}", brow, (-0.08, 0, 0), (0.08, 0, 0), 0.032, LIMB, col)
+        brow = empty(f"brow{n}", head, (0.2 * s, -0.47, 0.4))
+        capsule(f"browbar{n}", brow, (-0.1, 0, 0), (0.1, 0, 0), 0.042, LIMB, col)
         R["eyes"].append(eye)
         R["pupils"].append(pup)
         R["brows"].append(brow)
-    R["mouth"] = mouth = empty("mouth", head, (0, -0.47, -0.2))
+    R["mouth"] = mouth = empty("mouth", head, (0, -0.56, -0.24))
     mouth.rotation_euler = (math.radians(-22), 0, 0)
     ball("mouthhole", mouth, (0, 0, 0), (1, 0.25, 1), "5A1018", col, 32, mat=flat("5A1018"))
     ball("tongue", mouth, (0, -0.02, -0.45), (0.55, 0.2, 0.35), "E8505B", col, 24, mat=flat("E8505B"))
-    mouth.scale = (0.17, 0.1, 0.03)
+    mouth.scale = (0.24, 0.1, 0.04)
     # arms: shoulder > elbow > hand, rest pose hanging down
     for s, n in ((1, "L"), (-1, "R")):
         sh = empty(f"shoulder{n}", spine, (0.36 * s, 0, 0.78))

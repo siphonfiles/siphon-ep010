@@ -15,10 +15,10 @@ for s, n in ((1, "L"), (-1, "R")):
     R[f"shoulder{n}"].rotation_euler = (0, math.radians(-14 * s), 0)
     R[f"elbow{n}"].rotation_euler = (math.radians(-12), 0, 0)
 R["head"].rotation_euler = (0, math.radians(4), 0)
-R["mouth"].scale = (0.17, 0.1, 0.05)
+R["mouth"].scale = (0.24, 0.1, 0.06)
 for i in range(8):
     B.k(R["root"], "rotation_euler", i + 1, (0, 0, math.radians(-45 * i)))
 for fc in R["root"].animation_data.action.fcurves:
     for kp in fc.keyframe_points:
         kp.interpolation = "CONSTANT"
-B.camera((0, -8.2, 1.9), (0, 0, 1.55), lens=45)
+B.camera((0, -7.4, 1.9), (0, 0, 1.6), lens=45)
