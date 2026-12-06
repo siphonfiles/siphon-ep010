@@ -536,7 +536,7 @@ def f_group(ctx, t, d):
         building(ctx, x - 150, 940, 300, h * k + 1, t, col, YELLOW, 30 + i)
         if k > 0.5:
             text(ctx, lab, x, 940 - h * k - 30, 40, INK, (k - 0.5) * 2, "center", True, 8, WHITE)
-    plane(ctx, 1500 + 200 * math.sin(t * 0.5), 150, 0.45, t)
+    plane(ctx, 1250 + 70 * t, 150, 0.45, t)   # flies forward, never in reverse
     floor(ctx, 940, hx("CB997E"))
     caption(ctx, "One of the biggest business names in Cambodia", t, d * 0.5, 1020, 40, INK, YELLOW)
 
@@ -679,10 +679,13 @@ def f_arrest(ctx, t, d):
     px, py = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u - 120 * math.sin(math.pi * u)
     for k in range(int(30 * u)):
         uu = k / 30
+        ctx.new_sub_path()
         ctx.arc(x0 + (x1 - x0) * uu, y0 + (y1 - y0) * uu - 120 * math.sin(math.pi * uu), 5, 0, 2 * math.pi)
     rgb(ctx, INK)
     ctx.fill()
-    plane(ctx, px, py, 0.25, t, WHITE, -40)
+    tdx = (x1 - x0)
+    tdy = (y1 - y0) - 120 * math.pi * math.cos(math.pi * u)
+    plane(ctx, px, py, 0.25, t, WHITE, math.degrees(math.atan2(tdy, tdx)))   # nose follows the path's tangent
     ctx.restore()
     ctx.save()  # handcuffs icon
     ctx.translate(1600, 300)

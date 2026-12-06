@@ -915,10 +915,11 @@ def lamp(ctx, x, y, t, on=1.0):
     fill_line(ctx, YELLOW)
 
 
-def dog(ctx, x, y, s, t, col=hx("E0A458")):
+def dog(ctx, x, y, s, t, col=hx("E0A458"), face=1.0):
+    """face: +1 head to +x, -1 head to -x (values in between squash through a turn)"""
     ctx.save()
     ctx.translate(x, y)
-    ctx.scale(s, s)
+    ctx.scale(s * (face if abs(face) > 0.05 else 0.05), s)
     wag = 0.6 * math.sin(t * 12)
     ctx.save()
     ctx.translate(-110, -90)
@@ -1018,7 +1019,7 @@ def house(ctx, x, y, s, t, col=hx("FFB4A2"), roof=hx("6D597A"), lit=0.0):
 def car(ctx, x, y, s, t, col=BLUE, speed=1.0, flip=1):
     ctx.save()
     ctx.translate(x, y + 3 * math.sin(t * 14) * speed)
-    ctx.scale(s * flip, s)
+    ctx.scale(-s * flip, s)   # drawn facing -x; flip=1 now faces +x (direction of travel)
     ctx.move_to(-220, -50)
     ctx.line_to(-200, -120)
     ctx.line_to(-90, -130)
@@ -1057,8 +1058,8 @@ def car(ctx, x, y, s, t, col=BLUE, speed=1.0, flip=1):
     if speed > 0:
         for k in range(3):
             yy = -150 + k * 40
-            ctx.move_to(-260 - 30 * k, yy)
-            ctx.line_to(-330 - 40 * k - 20 * math.sin(t * 8 + k), yy)
+            ctx.move_to(260 + 30 * k, yy)   # behind the car (local +x = rear after the flip)
+            ctx.line_to(330 + 40 * k + 20 * math.sin(t * 8 + k), yy)
         rgb(ctx, INK, 0.5)
         ctx.set_line_width(6)
         ctx.set_line_cap(cairo.LINE_CAP_ROUND)
@@ -1093,11 +1094,12 @@ def city(ctx, t, base=880, night=False, seed=2, cols=(PURPLE, BLUE, TEAL, PINK, 
         k += 1
 
 
-def plane(ctx, x, y, s, t, col=WHITE, ang=-6):
+def plane(ctx, x, y, s, t, col=WHITE, ang=-6, flip=1):
+    """nose points +x (flip=-1: nose to -x)"""
     ctx.save()
     ctx.translate(x, y)
     ctx.rotate(math.radians(ang + 2 * math.sin(t * 2)))
-    ctx.scale(s, s)
+    ctx.scale(s * flip, s)
     rrect(ctx, -200, -36, 400, 72, 36)
     fill_line(ctx, col)
     ctx.move_to(-20, 0)

@@ -246,7 +246,7 @@ def a_life(ctx, t, d):
                x=1180, ground=930, scale=0.85)
     BEN.draw(ctx, tr.at(t), t)
     dx = 1500 + 120 * math.sin(t * 1.6)
-    dog(ctx, dx, 930, 0.7, t)
+    dog(ctx, dx, 930, 0.7, t, face=math.tanh(4 * math.cos(t * 1.6)))   # always faces where it trots
     # framed photo of the two kids
     ctx.save()
     ctx.translate(1600, 300)
