@@ -163,13 +163,23 @@ def typed(s, t, t0, cps=28):
     return s[:n]
 
 
+_BASE = None
+
+
+def _screen(ctx):
+    """overlays (captions, sources) sit on the screen, outside the camera move, so they never get cropped"""
+    if _BASE is not None:
+        ctx.set_matrix(_BASE)
+
+
 def caption(ctx, s, t, t0=0.15, y=980, size=46, col=INK, bg=YELLOW, tilt=-1.5):
     """sticker caption that pops in and wiggles gently (never static)"""
     k = pop(t, t0, 0.4)
     if k <= 0:
         return
-    w = text_w(ctx, s, size) + 60
     ctx.save()
+    _screen(ctx)
+    w = text_w(ctx, s, size) + 60
     ctx.translate(960, y - size * 0.35)
     ctx.rotate(math.radians(tilt + 0.6 * math.sin(t * 2.2)))
     ctx.scale(k, k)
@@ -185,6 +195,7 @@ def caption(ctx, s, t, t0=0.15, y=980, size=46, col=INK, bg=YELLOW, tilt=-1.5):
 def source(ctx, s, a=1.0):
     """small source tag, bottom-left"""
     ctx.save()
+    _screen(ctx)
     w = text_w(ctx, s, 22, False) + 30
     rrect(ctx, 34, 1030, w, 36, 18)
     rgb(ctx, WHITE, 0.85 * a)
@@ -196,6 +207,8 @@ def source(ctx, s, a=1.0):
 # ---------------------------------------------------------------- camera
 def camera(ctx, t, d, z0=1.0, z1=1.08, cx=960, cy=540, dx=0.0, dy=0.0, sway=1.0):
     """slow push-in/drift + a tiny handheld sway: every frame differs"""
+    global _BASE
+    _BASE = ctx.get_matrix()
     u = ease(t / max(d, 0.01))
     z = z0 + (z1 - z0) * u
     ox = dx * u + sway * 3.0 * math.sin(t * 0.9)

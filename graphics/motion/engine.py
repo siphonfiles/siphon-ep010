@@ -126,7 +126,7 @@ elif THEME == "ep007":
 # SIPHON_THEME=ep010 (quantum computers explained, flat cartoon): warm cream paper, thick black outlines,
 # bright flat fills (orange like the character, teal, sunny yellow), red only for danger. Fredoka (OFL,
 # downloaded in the workflow; Archivo Black locally). Backdrop: a faint dot grid and a few slow spinning coins.
-elif THEME == "ep010":
+elif THEME in ("ep010", "ep010pb"):   # ep010pb = "The Wrong Number": toon scenes paint full frames
     BG = (0xFF / 255, 0xF3 / 255, 0xDC / 255)
     AMBER = (0xFF / 255, 0x8A / 255, 0x2B / 255)
     INK = (0x1C / 255, 0x1B / 255, 0x22 / 255)
@@ -293,7 +293,7 @@ def finish(ctx, frame_idx):
     f = _finish_layers()
     ctx.save()
     ctx.identity_matrix()
-    if THEME != "ep010":   # no vignette on the bright cartoon paper
+    if THEME not in ("ep010", "ep010pb"):   # no vignette on the bright cartoon paper
         ctx.set_source_surface(f["vignette"], 0, 0)
         ctx.paint()
     ctx.set_source_surface(f["dither"][frame_idx % len(f["dither"])], 0, 0)

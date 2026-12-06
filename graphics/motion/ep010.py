@@ -1,9 +1,9 @@
-"""Episode 010 (quantum computers explained, and what they mean for Bitcoin) visuals, cut to the sound timeline
-from sound/ep010/ep010_mix.py. Flat 2D cartoon: the 39 character-B illustrations + cartoon code graphics.
-Thomas's voice only, never on screen (owner, 6 Dec 2026). No design or illustration is used twice.
+"""Episode 010 'The Wrong Number' (pig butchering), cut to the sound timeline from sound/ep010/ep010_mix.py.
+Vivid 2D puppet animation drawn in code (toon.py + scenes_pb1/2). Thomas's voice only, never on screen.
+Every line gets its own scene; nothing is used twice; every scene moves on every frame.
 
 Usage:
-  python3 ep010.py <timeline.json> <audio|none> <out.mp4> [--still T out.png ...] [--from S --to E]
+  SIPHON_THEME=ep010pb python3 ep010.py <timeline.json> <audio|none> <out.mp4> [--still T out.png ...] [--from S --to E]
 """
 import json
 import os
@@ -11,205 +11,93 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine  # noqa: E402
-import scenes_ep010 as Q  # noqa: E402
+import toon  # noqa: E402
+import scenes_pb1 as A  # noqa: E402
+import scenes_pb2 as B  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-Q.ILL_DIR = os.path.join(ROOT, "illustrations", "ep010", "img")
+toon.FONT = os.environ.get("SIPHON_HEAD", "Fredoka")
 
-SRC_WILLOW = "Google Quantum AI · Willow · Dec 2024"
-SRC_EST = "Google Quantum AI · arXiv 2603.28846 · Mar 2026"
-SRC_TODAY = "arXiv 2606.14484 · public hardware records, 2026"
-SRC_GLASS = "Glassnode 6.0M · Project Eleven 6.9M · exposed public keys"
-SRC_RACE = "NIST FIPS 203–205 · Google · BIP-360 (draft) · J. Heilman"
+# line id -> scene (a few scenes cover two consecutive lines)
+LINES = [
+    ("t1", A.t_buzz), ("t2", A.t_message), ("t3", A.t_reply), ("t4", A.t_flight), ("t5", A.t_billions),
+    ("t6", A.t_prisoner), ("TITLE", A.title_card),
+    ("CH1", 1), ("a1", A.a_meet), ("a2", A.a_built), ("a3", A.a_life), ("a4", A.a_tuesday), ("a5", A.a_grace_hello),
+    ("a6", A.a_grace_photos), ("a7", A.a_no_money), ("a8", A.a_listens), ("a9", A.a_mornings), ("a10", A.a_fatten),
+    ("a11", A.a_pigs),
+    ("CH2", 2), ("b1", A.b_uncle), ("b2", A.b_new_car), ("b3", A.b_screenshot), ("b4", A.b_could_i),
+    ("b5", A.b_careful), ("b6", A.b_link), ("b7", A.b_platform), ("b8", A.b_deposit), ("b9", A.b_profit),
+    ("b10", A.b_withdraw_ok), ("b11", None), ("b12", A.b_proof),
+    ("CH3", 3), ("c1", A.c_more), ("c2", A.c_climb), ("c3", A.c_event), ("c4", A.c_savings), ("c5", A.c_secret),
+    ("c6", A.c_million), ("c7", A.c_vip), ("c8", A.c_not_real), ("c9", A.c_typing), ("c10", A.c_money_path),
+    ("CH4", 4), ("d1", B.d_withdraw), ("d2", B.d_tax), ("d3", B.d_scale), ("d4", B.d_borrow), ("d5", B.d_frozen),
+    ("d6", B.d_grace_help), ("d7", B.d_last), ("d8", B.d_gone), ("d9", B.d_broke), ("d10", B.d_recovery),
+    ("d11", B.d_fbi_warn),
+    ("CH5", 5), ("e1", B.e_who), ("e2", B.e_skip), ("e3", B.e_mask), ("e4", B.e_job_ad), ("e5", B.e_compound),
+    ("e6", B.e_passport), ("e7", B.e_manual), ("e8", B.e_hundreds), ("e9", B.e_never_heard), ("e10", B.e_both),
+    ("CH6", 6), ("f1", B.f_indictment), ("f2", B.f_group), ("f3", B.f_behind), ("f4", B.f_phone_farm),
+    ("f5", B.f_thirty), ("f6", B.f_btc), ("f7", B.f_record), ("f8", B.f_arrest), ("f9", B.f_bank),
+    ("f10", B.f_alleged),
+    ("CH7", 7), ("g1", B.g_multiply), ("g2", B.g_complaints), ("g3", B.g_iceberg), ("g4", B.g_un),
+    ("g5", B.g_launder), ("g6", B.g_calls), ("g7", B.g_unaware),
+    ("CH8", 8), ("h1", B.h_intro), ("h2", B.h_warm), ("h3", B.h_video), ("h4", B.h_store), ("h5", B.h_up),
+    ("h6", B.h_fee), ("h7", B.h_compare), ("h8", B.h_report),
+    ("END", None), ("k1", B.k_room), ("k2", B.k_typing), ("k3", B.k_same), ("k4", B.k_you), ("k5", B.k_dont),
+    ("k6", B.k_end),
+]
 
 
 def build(tl):
     ev = tl["events"]
-    v = {e["id"]: (e["t"], e["t"] + e["dur"]) for e in ev if e["kind"] == "voice"}
+    v = {e["id"]: e["t"] for e in ev if e["kind"] == "voice"}
     cards = [e["t"] for e in ev if e["kind"] == "card"]
     total = tl["total"]
+    assert len(cards) == 10, f"expected 10 cards (title, 8 chapters, ending), got {len(cards)}"
+    start = {"TITLE": cards[0], "END": cards[9]}
+    for n in range(1, 9):
+        start[f"CH{n}"] = cards[n]
+    marks = []   # (time, scene fn or chapter number or None = continue previous)
+    for key, fn in LINES:
+        t0 = 0.0 if key == "t1" else (start[key] if key in start else v[key])
+        marks.append((t0, key, fn))
     T = []
-
-    def s(i):
-        return v[i][0]
-
-    def e(i):
-        return v[i][1]
-
-    def frac(i, f):
-        return v[i][0] + f * (v[i][1] - v[i][0])
-
-    def add(a, b, fn, **p):
-        T.append((a, b, fn, p))
-
-    def IM(a, b, name, move="in", **p):
-        add(a, b, Q.toon_img, name=name, move=move, **p)
-
-    # ---------------- COLD OPEN ----------------
-    IM(0, s("c2"), "s01_coin_flip", "in")
-    add(s("c2"), s("c3"), Q.coin_question)
-    IM(s("c3"), s("c4"), "s02_magnifier_atoms", "in", tag="VERY SMALL THINGS")
-    IM(s("c4"), s("c5"), "s03_claw_coin", "out")
-    IM(s("c5"), cards[0], "s04_quantum_machine", "in")
-    add(cards[0], s("c6"), Q.title_toon)
-    add(s("c6"), cards[1], Q.narrator_card)
-
-    # ---------------- 1 · THE MYTH ----------------
-    add(cards[1], s("m1"), Q.chapter_toon, n=1, title="The myth", kicker="IS IT JUST FASTER?")
-    IM(s("m1"), s("m3"), "s05_rocket_myth", "in", tag="\"A MUCH FASTER COMPUTER\"", tag_at=2.2)
-    IM(s("m3"), s("m4"), "s06_sofa_laptop", "left", tag="YOUR LAPTOP WINS", tag_col=Q.GREEN, tag_at=2.5)
-    IM(s("m4"), frac("m4", 0.42), "s07_boat_motorway", "right")
-    IM(frac("m4", 0.42), cards[2], "s08_boat_island", "in", tag="ONLY A BOAT GETS HERE", tag_at=1.2)
-
-    # ---------------- 2 · BITS ----------------
-    add(cards[2], s("b1"), Q.chapter_toon, n=2, title="Bits", kicker="HOW YOUR LAPTOP THINKS")
-    IM(s("b1"), s("b2"), "s09_tiny_switches", "in", tag="BILLIONS OF TINY SWITCHES", tag_at=1.0)
-    add(s("b2"), s("b4"), Q.bits_row, at2=s("b3") - s("b2"))
-    IM(s("b4"), cards[3], "s10_coin_on_table", "in", tag="HEADS OR TAILS", tag_at=1.0)
-
-    # ---------------- 3 · QUBITS ----------------
-    add(cards[3], s("q1"), Q.chapter_toon, n=3, title="Qubits", kicker="THE SPINNING COIN")
-    add(s("q1"), s("q3"), Q.coin_spin, spin_at=0.4, blend_at=frac("q2", 0.15) - s("q1"))
-    b0 = s("q3")
-    add(b0, frac("q4", 0.45), Q.doubling, at=(0.3, frac("q3", 0.45) - b0, frac("q3", 0.75) - b0),
-        big_at=s("q4") - b0 + 1.2)
-    IM(frac("q4", 0.45), e("q4") + 0.3, "s11_space_coins", "in", tag="MORE THAN ATOMS IN THE UNIVERSE", tag_at=0.4)
-    IM(e("q4") + 0.3, s("q6"), "s12_many_arms_doors", "right", tag="\"ALL OF THEM AT ONCE?\"", tag_at=0.8)
-    IM(s("q6"), cards[4], "s13_peek_coin", "in", tag="BUT THERE'S A CATCH", tag_col=Q.PINK, tag_at=0.3)
-
-    # ---------------- 4 · LOOKING ----------------
-    add(cards[4], s("l1"), Q.chapter_toon, n=4, title="Looking", kicker="MEASUREMENT")
-    add(s("l1"), s("l3"), Q.collapse, fall_at=0.9)
-    IM(s("l3"), s("l4"), "s14_lottery_drum", "in", tag="ONE RANDOM ANSWER", tag_at=2.5)
-    add(s("l4"), s("l5"), Q.memory_compare, at2=frac("l4", 0.5) - s("l4"))
-    add(s("l5"), cards[5], Q.two_tricks)
-
-    # ---------------- 5 · ENTANGLEMENT ----------------
-    add(cards[5], s("e2"), Q.chapter_toon, n=5, title="Entanglement", kicker="TRICK ONE")
-    add(s("e2"), s("e3"), Q.entangled, land_at=frac("e2", 0.6) - s("e2"))
-    IM(s("e3"), s("e4"), "s15_linked_coins_hills", "in", tag="ONE SYSTEM, EVEN APART", tag_at=2.0)
-    IM(s("e4"), cards[6], "s16_coin_web_city", "out", tag="HUGE CONNECTED PATTERNS", tag_at=1.0)
-
-    # ---------------- 6 · INTERFERENCE ----------------
-    add(cards[6], s("i2"), Q.chapter_toon, n=6, title="Interference", kicker="TRICK TWO")
-    IM(s("i2"), frac("i2", 0.22), "s17_pond_ripples", "in")
-    add(frac("i2", 0.22), s("i3"), Q.waves, at2=frac("i2", 0.62) - frac("i2", 0.22))
-    add(s("i3"), s("i4"), Q.odds_bars, cancel_at=frac("i3", 0.45) - s("i3"))
-    IM(s("i4"), s("i5"), "s18_coins_land", "in", tag="THE ANSWER YOU WANTED", tag_col=Q.GREEN, tag_at=1.0)
-    add(s("i5"), s("i6"), Q.honest_card, at2=frac("i5", 0.4) - s("i5"))
-    add(s("i6"), cards[7], Q.pattern_card)
-
-    # ---------------- 7 · THE SCOREBOARD ----------------
-    add(cards[7], s("s1"), Q.chapter_toon, n=7, title="The scoreboard", kicker="LAPTOP VS QUANTUM")
-    b0 = s("s1")
-    sb = dict(rows=[(s("s2") - b0, "Browsing, spreadsheets, video, games", "L", None),
-                    (s("s3") - b0, "Searching a huge, unsorted list", "Q~", "1,000,000 steps vs about 1,000"),
-                    (s("s4") - b0, "Simulating molecules", "Q", "new medicines and batteries"),
-                    (s("s5") - b0, "Breaking certain encryption", "Q!", "in theory, with a large machine")])
-    # the board, with the illustrations cut in after each row appears (the board's clock keeps running)
-    segs = [(b0, frac("s2", 0.5)), (frac("s3", 0.0), frac("s3", 0.55)), (s("s4"), frac("s4", 0.5)),
-            (s("s5"), frac("s5", 0.55)), (s("s6"), cards[8])]
-    for a, b in segs:
-        add(a, b, _resume(Q.scoreboard, a - b0), **sb)
-    IM(frac("s2", 0.5), s("s3"), "s19_gamer_trophy", "in")
-    IM(frac("s3", 0.55), s("s4"), "s20_filing_cabinets", "right", tag="A LITTLE FASTER, NOT MAGIC", tag_at=0.3)
-    IM(frac("s4", 0.5), s("s5"), "s21_molecules_lab", "in", tag="MOLECULES", tag_col=Q.GREEN, tag_at=0.2)
-    IM(frac("s5", 0.55), s("s6"), "s22_padlock_crack", "in")
-
-    # ---------------- 8 · TODAY'S MACHINES ----------------
-    add(cards[8], s("h1"), Q.chapter_toon, n=8, title="Today's machines", kicker="HOW BIG ARE THEY?")
-    b0 = s("h1")
-    th = dict(marks=[(s("h2") - b0 + 1.2, "YOUR LAPTOP · ~293 K", 293, Q.YEL),
-                     (frac("h3", 0.72) - b0, "OUTER SPACE · ~2.7 K", 2.7, Q.SKY),
-                     (frac("h3", 0.6) - b0, "THE CHIP · ~0.01 K", 0.01, Q.TEAL)])
-    add(b0, frac("h3", 0.0), _resume(Q.thermo, 0), **th)
-    IM(s("h3"), frac("h3", 0.55), "s23_fridge_chandelier", "in", tag="A GIANT FRIDGE", tag_at=1.4)
-    add(frac("h3", 0.55), s("h4"), _resume(Q.thermo, frac("h3", 0.55) - b0), **th)
-    IM(s("h4"), s("h5"), "s24_truck_rumble", "in", tag="ERRORS", tag_col=Q.RED, tag_at=1.8)
-    add(s("h5"), frac("h5", 0.75), Q.logical_group, merge_at=frac("h5", 0.35) - s("h5"))
-    IM(frac("h5", 0.75), s("h6"), "s25_coins_holding_hands", "in")
-    add(s("h6"), s("h7"), Q.today_counts, source=SRC_TODAY)
-    IM(s("h7"), frac("h7", 0.45), "s26_cobweb_supercomputer", "in")
-    add(frac("h7", 0.45), cards[9], Q.headline_vs, stamp_at=s("h8") - frac("h7", 0.45) + 1.6, source=SRC_WILLOW)
-
-    # ---------------- 9 · BITCOIN'S WALL ----------------
-    add(cards[9], s("w2"), Q.chapter_toon, n=9, title="Bitcoin's wall", kicker="NOW, BITCOIN")
-    IM(s("w2"), s("w3"), "s27_two_keys", "in", tag="PRIVATE KEY · PUBLIC KEY", tag_at=1.5)
-    add(s("w3"), s("w4"), Q.key_street, back_at=frac("w3", 0.4) - s("w3"))
-    IM(s("w4"), s("w5"), "s29_wall_coins", "in", tag="A ONE-WAY STREET", tag_at=0.4)
-    IM(s("w5"), frac("w5", 0.5), "s28_one_way_street", "left")
-    IM(frac("w5", 0.5), s("w6"), "s30_wrong_way_machine", "in", tag="SHOR'S ALGORITHM", tag_col=Q.RED, tag_at=0.2)
-    add(s("w6"), cards[10], Q.gap_bars, today_at=s("w7") - s("w6"), shrink_at=frac("w6", 0.8) - s("w6"),
-        source=SRC_EST)
-
-    # ---------------- 10 · EXPOSED COINS ----------------
-    add(cards[10], s("x1"), Q.chapter_toon, n=10, title="Exposed coins", kicker="NOT EVERY BITCOIN IS EQUAL")
-    IM(s("x1"), frac("x2", 0.3), "s31_coin_envelope", "in", tag="HIDDEN UNTIL YOU SPEND", tag_at=2.0)
-    add(frac("x2", 0.3), s("x3"), Q.fingerprint, at2=frac("x2", 0.75) - frac("x2", 0.3))
-    IM(s("x3"), s("x4"), "s32_shop_counter", "in", tag="SPENDING SHOWS IT", tag_at=0.5)
-    IM(s("x4"), s("x5"), "s33_attic_chest", "in", tag="OLD & REUSED ADDRESSES", tag_at=2.0)
-    add(s("x5"), s("x6"), Q.exposed_bar, source=SRC_GLASS)
-    IM(s("x6"), cards[11], "s34_searchlight_chests", "in", tag="FIRST IN LINE", tag_col=Q.RED, tag_at=1.0)
-
-    # ---------------- 11 · THE RACE ----------------
-    add(cards[11], s("r1"), Q.chapter_toon, n=11, title="The race", kicker="IS ANYONE FIXING THIS?")
-    IM(s("r1"), s("r3"), "s35_crystal_padlock", "in", tag="NIST · 2024", tag_at=s("r2") - s("r1") + 1.2)
-    b0 = s("r3")
-    rt = dict(points=[(0.0, 0.08, "AUG 2024", "NIST standards", Q.SKY),
-                      (0.6, 0.84, "2029", "Google moves over", Q.YEL),
-                      (frac("r4", 0.25) - b0, 0.46, "FEB 2026", "BIP-360 · still a draft", Q.PINK),
-                      (s("r5") - b0 + 1.0, 0.66, "~7 YEARS", "to move every coin", Q.RED)], source=SRC_RACE)
-    add(b0, frac("r4", 0.55), _resume(Q.race_timeline, 0), **rt)
-    IM(frac("r4", 0.55), s("r5"), "s36_builders_vault", "in", tag="A NEW KIND OF ADDRESS", tag_at=0.3)
-    add(s("r5"), s("r6"), _resume(Q.race_timeline, s("r5") - b0), **rt)
-    IM(s("r6"), cards[12], "s37_race_track", "right", tag="WHO FINISHES FIRST?", tag_at=2.5)
-
-    # ---------------- CLOSE ----------------
-    add(cards[12], s("z2"), Q.question_card)
-    IM(s("z2"), s("z3"), "s38_empty_lab_small", "in", tag="TODAY: NO", tag_col=Q.GREEN, tag_at=0.4)
-    add(s("z3"), s("z4"), Q.verdict, at2=0.3)
-    IM(s("z4"), s("z5"), "s39_sunset_coin", "in")
-    add(s("z5"), s("z6"), Q.still_spinning)
-    add(s("z6"), e("z6") + 1.0, Q.ttext_card, line="This was Siphon Files.")
-    add(e("z6") + 1.0, total, Q.end_toon)
-    T.sort(key=lambda x: x[0])
+    for i, (t0, key, fn) in enumerate(marks):
+        t1 = marks[i + 1][0] if i + 1 < len(marks) else total
+        if fn is None:          # extend the previous scene over this line / card
+            a, _, f, p = T[-1]
+            T[-1] = (a, t1, f, p)
+            continue
+        if isinstance(fn, int):
+            T.append((t0, t1, B.chapter, {"n": fn}))
+        else:
+            T.append((t0, t1, fn, {}))
     check(T, total)
     return T, total
 
 
-def _resume(fn, off):
-    """Same scene instance continued after a cut-in: its own clock keeps running."""
-    def g(ctx, t, d, **p):
-        return fn(ctx, t + off, d + off + 99, **p) if off else fn(ctx, t, d + 99, **p)
-    g.base = fn
-    g.__name__ = fn.__name__
-    return g
-
-
 def check(T, total):
-    bad = [(round(a, 2), round(b, 2), getattr(fn, "__name__", "?")) for a, b, fn, p in T if b - a < 1.0]
+    bad = [(round(a, 2), round(b, 2), fn.__name__) for a, b, fn, p in T if b - a < 1.0]
     if bad:
         raise SystemExit(f"FLASH: scenes shorter than 1 s at {bad}")
     for (a1, b1, f1, _), (a2, b2, f2, _) in zip(T, T[1:]):
-        if a2 < b1 - 0.05:
-            raise SystemExit(f"OVERLAP: {f1.__name__} {a1:.2f}-{b1:.2f} / {f2.__name__} {a2:.2f}")
-        if a2 - b1 > 0.05:
-            raise SystemExit(f"GAP: {b1:.2f}-{a2:.2f} after {f1.__name__}")
-    names = [p["name"] for a, b, fn, p in T if fn is Q.toon_img]
-    dn = sorted({n for n in names if names.count(n) > 1})
-    designs = [fn.__name__ for a, b, fn, p in T if fn is not Q.toon_img and not hasattr(fn, "base")
-               and fn is not Q.chapter_toon]
-    dd = sorted({d for d in designs if designs.count(d) > 1})
-    if dn or dd:
-        raise SystemExit(f"REPEAT: illustrations {dn} designs {dd}")
-    if T[-1][1] < total - 0.05:
-        raise SystemExit("timeline ends early")
+        if abs(a2 - b1) > 0.01:
+            raise SystemExit(f"GAP/OVERLAP: {f1.__name__} ends {b1:.2f}, {f2.__name__} starts {a2:.2f}")
+    names = [fn.__name__ + str(p.get("n", "")) for a, b, fn, p in T]
+    dup = sorted({n for n in names if names.count(n) > 1})
+    if dup:
+        raise SystemExit(f"REPEAT: {dup}")
+    if abs(T[-1][1] - total) > 0.01:
+        raise SystemExit("timeline does not reach the end")
 
 
 def main():
     args = sys.argv[1:]
     tl = json.load(open(args[0]))
     T, total = build(tl)
+    if "--list" in args:
+        for a, b, fn, p in T:
+            print(f"{a:7.2f} {b:7.2f} {b - a:5.1f}  {fn.__name__} {p or ''}")
+        return
     if "--still" in args:
         i = args.index("--still")
         for k in range(i + 1, len(args), 2):

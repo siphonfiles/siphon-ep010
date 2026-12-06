@@ -36,7 +36,7 @@ P += [("level", "teaser"), ("track", "spy_wire"), ("music", "full@1.5"), ("pause
 P += V("t1", .6) + V("t2", .7) + V("t3", .7) + H("t4", .8) + H("t5", .8) + V("t6", .4)
 P += [("music", "fade:2.5")] + [("pause", .8), ("drop",), ("card", 3.6)]           # title card
 # ACT 1 - the friend (bright)
-P += chapter("curious_pluck") + run("a", 12, SEC, hits=("a11",), pauses={"a1": .5, "a7": .35})
+P += chapter("curious_pluck") + run("a", 11, SEC, hits=("a11",), pauses={"a1": .5, "a7": .35})
 # ACT 2 - the app
 P += chapter("curious_pluck") + run("b", 12, SEC, hits=("b10",), pauses={"b5": .35})
 # ACT 3 - the climb (the turn starts at c8)
@@ -48,7 +48,7 @@ P += chapter("spy_wire", "narration") + run("e", 10, SEC, hits=("e10",))
 # ACT 6 - the prince
 P += chapter("spy_wire", "narration") + run("f", 10, SEC, hits=("f6",))
 # ACT 7 - the scale
-P += chapter("curious_pluck") + run("g", 8, SEC, hits=("g8",))
+P += chapter("curious_pluck") + run("g", 7, SEC, hits=("g7",))
 # ACT 8 - the tells
 P += chapter("curious_pluck") + run("h", 8, SEC, pauses={"h1": .6})
 # ENDING

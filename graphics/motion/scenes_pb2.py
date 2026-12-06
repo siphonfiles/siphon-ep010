@@ -330,7 +330,7 @@ def e_mask(ctx, t, d):
     ctx.set_line_width(14)
     ctx.stroke()
     ctx.save()   # the 'Grace' cutout on a stick
-    ctx.translate(hxp + 150, hyp - 260)
+    ctx.translate(hxp + 150, hyp - 200)
     ctx.rotate(0.08 * math.sin(t * 2))
     rrect(ctx, -170, -230, 340, 380, 30)
     fill_line(ctx, WHITE)
@@ -947,8 +947,6 @@ def g_unaware(ctx, t, d):
 def tell_card(ctx, t, d, n, title, icon, col):
     camera(ctx, t, d, 1.0, 1.05)
     sky(ctx, mix(col, WHITE, 0.55), mix(col, WHITE, 0.8))
-    for k in range(5):
-        rrect(ctx, 120 + k * 50 * 0, 1000 - k * 0, 0, 0, 0)
     k = pop(t, 0.15, 0.45)
     ctx.save()
     ctx.translate(960, 500)
@@ -1255,3 +1253,82 @@ def k_end(ctx, t, d):
     ctx.restore()
     BEN.draw(ctx, dict(x=300, ground=1020, scale=0.6, wave=1, rh=(90, -140), mouth="smile", mouth_open=0.6), t)
     text(ctx, "Sources in the description", 960, 1030, 34, WHITE, ramp(t, 0.6, 0.4))
+
+
+# ---------------------------------------------------------------- chapter cards (8 different designs)
+CHAPTERS = [
+    ("The friend", hx("FF70A6"), hx("FFD6E7")), ("The app", hx("3A86FF"), hx("CFE3FF")),
+    ("The climb", hx("3DDC97"), hx("D3F8E6")), ("The butchering", hx("F0384D"), hx("FFD3D8")),
+    ("Who was typing", hx("8338EC"), hx("E6D6FF")), ("The prince", hx("FFB703"), hx("FFF0C2")),
+    ("The scale", hx("0FA3B1"), hx("C9F2F5")), ("The tells", hx("FB5607"), hx("FFE0CF")),
+]
+
+
+def chapter(ctx, t, d, n=1):
+    """chapter card n (1..8): each has its own moving pattern"""
+    title, col, pale = CHAPTERS[n - 1]
+    camera(ctx, t, d, 1.0, 1.04)
+    sky(ctx, pale, mix(pale, col, 0.35))
+    rgb(ctx, col, 0.35)
+    if n == 1:      # floating hearts
+        for k in range(18):
+            x = (k * 137 + 40 * math.sin(t + k)) % 2000 - 40
+            y = 1100 - ((t * 160 + k * 97) % 1300)
+            ctx.save(); ctx.translate(x, y); ctx.scale(1.6, 1.6)
+            ctx.move_to(0, 12); ctx.curve_to(-30, -12, -12, -34, 0, -18); ctx.curve_to(12, -34, 30, -12, 0, 12)
+            ctx.fill(); ctx.restore()
+    elif n == 2:    # sliding grid of app tiles
+        for i in range(-1, 12):
+            for j in range(-1, 7):
+                rrect(ctx, i * 180 + (t * 60) % 180, j * 180 + 30, 120, 120, 30)
+                ctx.fill()
+    elif n == 3:    # rising rockets of line chart
+        for k in range(6):
+            ctx.move_to(-50, 1000 - k * 120)
+            for x in range(0, 2000, 40):
+                ctx.line_to(x, 1000 - k * 120 - x * 0.25 - 30 * math.sin(x / 90 + t * 3 + k))
+            ctx.set_line_width(14); ctx.stroke()
+    elif n == 4:    # cracks spreading
+        rnd = random.Random(4)
+        for k in range(14):
+            x, y = 960, 540
+            ctx.move_to(x, y)
+            a = rnd.uniform(0, 2 * math.pi)
+            for s in range(int(10 * ramp(t, 0, d * 0.7))):
+                x += 70 * math.cos(a); y += 70 * math.sin(a); a += rnd.uniform(-0.6, 0.6)
+                ctx.line_to(x, y)
+            ctx.set_line_width(10); ctx.stroke()
+    elif n == 5:    # scrolling typed lines
+        for j in range(14):
+            w = 300 + (j * 211) % 900
+            rrect(ctx, 120 + (j % 3) * 60, 80 + j * 80 - (t * 80) % 80, w * min(1, (t * 2 + j * 0.3) % 3), 34, 17)
+            ctx.fill()
+    elif n == 6:    # crown sparkles
+        for k in range(30):
+            a = k / 30 * 2 * math.pi + t * 0.5
+            r = 380 + 120 * math.sin(t * 2 + k)
+            ctx.arc(960 + r * math.cos(a) * 1.6, 540 + r * math.sin(a), 14 + 6 * math.sin(t * 4 + k), 0, 2 * math.pi)
+            ctx.fill()
+    elif n == 7:    # multiplying dots
+        m = int(20 + 400 * ease(t / d))
+        rnd = random.Random(7)
+        for k in range(m):
+            ctx.arc(rnd.uniform(0, 1920), rnd.uniform(0, 1080), 12, 0, 2 * math.pi)
+            ctx.fill()
+    else:           # flashing red flags
+        for k in range(8):
+            x = 140 + k * 240
+            ctx.save(); ctx.translate(x, 900); ctx.rotate(0.15 * math.sin(t * 3 + k))
+            ctx.rectangle(-6, -260, 12, 260); ctx.fill()
+            ctx.move_to(6, -260); ctx.line_to(130, -220 + 20 * math.sin(t * 6 + k)); ctx.line_to(6, -180); ctx.fill()
+            ctx.restore()
+    k = pop(t, 0.05, 0.45)
+    ctx.save()
+    ctx.translate(960, 520)
+    ctx.scale(k, k)
+    ctx.rotate(math.radians(-3 + 1.5 * math.sin(t * 2)))
+    ctx.arc(0, -150, 70, 0, 2 * math.pi)
+    fill_line(ctx, col, 8)
+    text(ctx, str(n), 0, -118, 90, WHITE)
+    text(ctx, title.upper(), 0, 90, 130, WHITE, 1, "center", True, 16, INK)
+    ctx.restore()

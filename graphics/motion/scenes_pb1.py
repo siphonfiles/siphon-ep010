@@ -140,7 +140,6 @@ def t_prisoner(ctx, t, d):
         x = 260 + k * 600
         rrect(ctx, x, 140, 240, 200, 10)
         fill_line(ctx, hx("12102A"))
-        stars(ctx, t + k, 4, k, 1080) if False else None
         for b in range(5):
             ctx.move_to(x + 30 + b * 45, 140)
             ctx.line_to(x + 30 + b * 45, 340)
