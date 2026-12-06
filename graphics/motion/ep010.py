@@ -103,7 +103,7 @@ def build(tl):
     add(cards[7], s("s1"), Q.chapter_toon, n=7, title="The scoreboard", kicker="LAPTOP VS QUANTUM")
     b0 = s("s1")
     sb = dict(rows=[(s("s2") - b0, "Browsing, spreadsheets, video, games", "L", None),
-                    (s("s3") - b0, "Searching a huge, unsorted list", "Q~", "1,000,000 steps → about 1,000"),
+                    (s("s3") - b0, "Searching a huge, unsorted list", "Q~", "1,000,000 steps vs about 1,000"),
                     (s("s4") - b0, "Simulating molecules", "Q", "new medicines and batteries"),
                     (s("s5") - b0, "Breaking certain encryption", "Q!", "in theory, with a large machine")])
     # the board, with the illustrations cut in after each row appears (the board's clock keeps running)

@@ -611,6 +611,7 @@ def _render_frame(i):
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
+            ctx.new_path()
             fn(ctx, t - start, end - start, **params)
             ctx.restore()
     finish(ctx, i)

@@ -98,8 +98,18 @@ def ttext(ctx, s, x, y, size=80, fill=WHITE, a=1.0, align="center", stroke=10, f
     return w
 
 
+def power(ctx, base, exp, x, y, size, col, a):
+    """base with a raised exponent, centred on x (Fredoka has no superscript digits)."""
+    w = text_width(ctx, base, HEAD, size) + 4 + text_width(ctx, exp, HEAD, size * 0.55)
+    x0 = x - w / 2
+    x0 += text(ctx, base, x0, y, col, a, face=HEAD, size=size, bold=True)
+    text(ctx, exp, x0 + 4, y - size * 0.45, col, a, face=HEAD, size=size * 0.55, bold=True)
+
+
 def ptext(ctx, s, x, y, size=40, col=INK, a=1.0, align="center"):
-    return text(ctx, s, x, y, col, a, align=align, face=HEAD, size=size, bold=True)
+    w = text(ctx, s, x, y, col, a, align=align, face=HEAD, size=size, bold=True)
+    ctx.new_path()
+    return w
 
 
 def scaled(ctx, cx, cy, k):
@@ -128,6 +138,7 @@ def src_pill(ctx, s, a=1.0, x=60, y=H - 92):
 def coin(ctx, cx, cy, r, phase=0.0, a=1.0, face=None, fill=YEL, outline=LW):
     """A gold coin seen edge-on as it spins: width = |cos(phase)|. face: letter shown when it faces us."""
     sx = math.cos(phase)
+    ctx.new_path()
     ctx.save()
     ctx.translate(cx, cy)
     ctx.save()
@@ -482,9 +493,9 @@ def doubling(ctx, t, d, at=(0.3, 1.6, 2.9), big_at=None, source=None):
             scaled(ctx, 1640, 430, kk)
             sticker(ctx, 1450, 200, 380, 480, YEL, a, r=30)
             ptext(ctx, "300 COINS", 1640, 290, 48, INK, a)
-            ptext(ctx, "2³⁰⁰", 1640, 410, 100, INK, a)
-            ptext(ctx, "≈ 10⁹⁰", 1640, 520, 70, RED, a)
-            ptext(ctx, "atoms: ~10⁸⁰", 1640, 620, 40, GREY, a)
+            power(ctx, "2", "300", 1640, 410, 100, INK, a)
+            power(ctx, "~10", "90", 1640, 520, 70, RED, a)
+            power(ctx, "atoms: ~10", "80", 1640, 620, 40, GREY, a)
             ctx.restore()
     ptext(ctx, "EVERY COIN YOU ADD DOUBLES IT", W / 2, 820, 54, INK, a * prog(t, at[1] + 0.3, 0.4))
     src_pill(ctx, source, a)
@@ -744,6 +755,7 @@ def thermo(ctx, t, d, marks):
     ctx.save()
     scaled(ctx, x, 540, k)
     sticker(ctx, x - 50, y0, 100, y1 - y0, WHITE, a, r=50)
+    ctx.new_path()
     ctx.arc(x, y1 + 30, 80, 0, 2 * math.pi)
     rgba(ctx, SKY, a)
     ctx.fill_preserve()
@@ -806,7 +818,7 @@ def today_counts(ctx, t, d, source=None):
     a = fade_io(t, d, 0.2, 0.3)
     ptext(ctx, "AS OF DECEMBER 2026 · THE BEST MACHINES", W / 2, 200, 44, GREY, a)
     for k, (num, lab, col, x, at) in enumerate((("~1,000", "PHYSICAL QUBITS", SKY, 560, 0.3),
-                                                 ("≤ ~100", "LOGICAL QUBITS", GREEN, W - 560, 1.4))):
+                                                 ("UP TO ~100", "LOGICAL QUBITS", GREEN, W - 560, 1.4))):
         kk = pop(t, at, 0.45)
         if kk <= 0:
             continue
@@ -821,18 +833,27 @@ def today_counts(ctx, t, d, source=None):
 
 def headline_vs(ctx, t, d, stamp_at=None, source=None):
     a = fade_io(t, d, 0.2, 0.3)
-    for k, (big, small, col, x, at) in enumerate((("5 MIN", "GOOGLE'S WILLOW CHIP", YEL, 520, 0.0),
-                                                  ("10²⁵ YEARS", "A SUPERCOMPUTER", SKY, W - 560, 0.5))):
+    for k, (big, small, col, x, at) in enumerate((("5 MIN", "GOOGLE'S WILLOW CHIP", YEL, 500, 0.0),
+                                                  ("10^25 YEARS", "A SUPERCOMPUTER", SKY, W - 500, 0.5))):
         kk = pop(t, at, 0.45)
         if kk <= 0:
             continue
         ctx.save()
         scaled(ctx, x, 480, kk)
         sticker(ctx, x - 380, 280, 760, 380, col, a, r=36, shadow=14)
-        ttext(ctx, big, x, 500, 130, WHITE, a, stroke=14)
+        if "^" in big:
+            b_, e_ = big.split("^")
+            e_, rest = e_.split(" ", 1)
+            w1 = text_width(ctx, b_, HEAD, 120) + text_width(ctx, e_, HEAD, 64) + text_width(ctx, " " + rest, HEAD, 120)
+            x1 = x - w1 / 2
+            x1 += ttext(ctx, b_, x1, 500, 120, WHITE, a, "left", stroke=14)
+            x1 += ttext(ctx, e_, x1 + 4, 440, 64, WHITE, a, "left", stroke=10) + 4
+            ttext(ctx, " " + rest, x1, 500, 120, WHITE, a, "left", stroke=14)
+        else:
+            ttext(ctx, big, x, 500, 130, WHITE, a, stroke=14)
         ptext(ctx, small, x, 600, 44, INK, a)
         ctx.restore()
-    ttext(ctx, "VS", W / 2 - 20, 500, 90, RED, a * pop(t, 0.3, 0.3), stroke=12)
+    ttext(ctx, "VS", W / 2, 500, 90, RED, a * pop(t, 0.3, 0.3), stroke=12)
     ptext(ctx, "RANDOM CIRCUIT SAMPLING · A BENCHMARK", W / 2, 780, 40, GREY, a * prog(t, 1.0, 0.4))
     if stamp_at is not None:
         kk = pop(t, stamp_at, 0.35)
@@ -848,12 +869,13 @@ def headline_vs(ctx, t, d, stamp_at=None, source=None):
             rgba(ctx, RED, a)
             ctx.set_line_width(10)
             ctx.stroke()
-            ptext(ctx, "NO PRACTICAL USE YET — GOOGLE", W / 2, 920, 52, RED, a)
+            ptext(ctx, "NO PRACTICAL USE YET · GOOGLE", W / 2, 920, 52, RED, a)
             ctx.restore()
     src_pill(ctx, source, a, y=40)
 
 
 def key_icon(ctx, cx, cy, s, a, col):
+    ctx.new_path()
     ctx.save()
     ctx.translate(cx, cy)
     ctx.scale(s, s)
@@ -908,8 +930,8 @@ def gap_bars(ctx, t, d, today_at, shrink_at=None, source=None):
     full = 1100
     x0 = 560
     ptext(ctx, "QUBITS NEEDED TO BREAK A BITCOIN KEY (GOOGLE, MARCH 2026) VS TODAY", W / 2, 150, 34, GREY, a)
-    rows = [("LOGICAL", 1200, 100, "≈ 1,200", "≈ 100", 300),
-            ("PHYSICAL", 500_000, 1000, "< 500,000", "≈ 1,000", 640)]
+    rows = [("LOGICAL", 1200, 100, "~1,200", "~100", 300),
+            ("PHYSICAL", 500_000, 1000, "under 500,000", "~1,000", 640)]
     for i, (lab, need, now, ns, nows, y) in enumerate(rows):
         kk = pop(t, 0.3 + 0.4 * i, 0.4)
         if kk <= 0:
@@ -917,11 +939,11 @@ def gap_bars(ctx, t, d, today_at, shrink_at=None, source=None):
         ptext(ctx, lab, x0 - 40, y + 90, 50, INK, a, "right")
         q = ease_out(prog(t, 0.3 + 0.4 * i, 0.8))
         sticker(ctx, x0, y, full * L(need) * q, 90, RED, a, r=20, shadow=8)
-        ptext(ctx, "NEEDED " + ns, x0 + 24, y + 62, 40, WHITE, a * q, "left")
+        ptext(ctx, "NEEDED: " + ns, x0 + 24, y + 62, 40, WHITE, a * q, "left")
         q2 = ease_out(prog(t, today_at + 0.3 * i, 0.8))
         if q2 > 0:
             sticker(ctx, x0, y + 120, full * L(now) * q2, 90, GREEN, a, r=20, shadow=8)
-            ptext(ctx, "TODAY " + nows, x0 + full * L(now) * q2 + 24, y + 182, 40, INK, a * q2, "left")
+            ptext(ctx, "TODAY: " + nows, x0 + full * L(now) * q2 + 24, y + 182, 40, INK, a * q2, "left")
     ptext(ctx, "each step on the bar = 10×", W - 120, 1000, 28, GREY, a, "right")
     if shrink_at is not None:
         kk = pop(t, shrink_at, 0.45)
@@ -977,13 +999,13 @@ def exposed_bar(ctx, t, d, source=None):
     q = ease_out(prog(t, 0.8, 1.0))
     if q > 0:
         sticker(ctx, x0, y, full * 0.302 * q, 180, RED, a, r=30, shadow=0)
-        ttext(ctx, "≈ 30%", x0 + full * 0.151, y + 118, 90, WHITE, a * q, stroke=12)
+        ttext(ctx, "~30%", x0 + full * 0.151, y + 118, 90, WHITE, a * q, stroke=12)
     kk = pop(t, 1.5, 0.45)
     if kk > 0:
         ctx.save()
         scaled(ctx, W / 2, 790, kk)
         sticker(ctx, 360, 700, 1200, 180, YEL, a, r=36, shadow=14)
-        ttext(ctx, "≈ 6 MILLION BTC", W / 2, 790, 90, WHITE, a, stroke=12)
+        ttext(ctx, "~6 MILLION BTC", W / 2, 790, 90, WHITE, a, stroke=12)
         ptext(ctx, "public key already visible on the blockchain", W / 2, 855, 36, INK, a)
         ctx.restore()
     src_pill(ctx, source, a)
@@ -1040,16 +1062,16 @@ def verdict(ctx, t, d, at2):
         ctx.save()
         scaled(ctx, W / 2, y + 140, kk)
         sticker(ctx, 200, y, 1520, 300, WHITE, a, r=36, shadow=14)
-        ptext(ctx, when, 260, y + 120, 56, GREY, a, "left")
-        ttext(ctx, ans, 260, y + 230, 120, col, a, "left", stroke=14)
-        ptext(ctx, note, 1660, y + 225, 34, INK, a, "right")
+        ptext(ctx, when, 260, y + 100, 56, GREY, a, "left")
+        ttext(ctx, ans, 260, y + 215, 120, col, a, "left", stroke=14)
+        ptext(ctx, note, 260, y + 272, 34, INK, a, "left")
         ctx.restore()
 
 
 def still_spinning(ctx, t, d):
     a = fade_io(t, d, 0.2, 0.4)
     cy = 420 + 18 * math.sin(t * 1.5)
-    coin(ctx, W / 2, cy, 200, t * 5, a, face="₿")
+    coin(ctx, W / 2, cy, 200, t * 5, a, face="B")
     blur_lines(ctx, W / 2, cy, 200, a * 0.6)
     kk = pop(t, 0.6, 0.45)
     if kk > 0:
