@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:07,063
+Vineri seara. 4 decembrie. Bitcoin se tranzacționează în jur de 47.500 $.
+
+2
+00:00:07,963 --> 00:00:11,231
+35 de minute mai târziu, e sub 42.000 $.
+
+3
+00:00:13,731 --> 00:00:16,945
+Într-o singură oră, pariuri de peste 2 miliarde $ sunt închise.
+
+4
+00:00:16,985 --> 00:00:18,950
+Nu de oamenii care le-au făcut.
+
+5
+00:00:19,850 --> 00:00:22,173
+Aproape nimeni în acea oră nu a ales să vândă.
+
+6
+00:00:22,872 --> 00:00:23,611
+Au fost forțați.
+
+7
+00:00:24,512 --> 00:00:29,141
+De împrumuturi. De fonduri. De mașini care vând singure când un preț e depășit.
+
+8
+00:00:29,941 --> 00:00:32,992
+Aceasta e povestea celor care au fost forțați să vândă Bitcoin săptămâna asta.
+
+9
+00:00:33,032 --> 00:00:35,425
+Și a oamenilor care le spuseseră tuturor să țină.
+
+10
+00:00:41,675 --> 00:00:45,204
+Tot ce e aici e valabil la 5 decembrie 2026.
+
+11
+00:00:49,203 --> 00:00:51,030
+Frica a început cu un avertisment.
+
+12
+00:00:51,070 --> 00:00:54,514
+Pe 2 decembrie, agențiile cibernetice ale Americii au spus că laboratoarele de AI
+
+13
+00:00:54,554 --> 00:00:58,225
+au găsit ceva nou în criptografie. N-au spus ce.
+
+14
+00:00:58,926 --> 00:01:00,682
+Frica îi face pe oameni să vrea să vândă.
+
+15
+00:01:00,722 --> 00:01:03,444
+Dar frica singură nu mișcă un preț atât de repede.
+
+16
+00:01:04,044 --> 00:01:05,607
+Altceva îi face să fie nevoiți.
+
+17
+00:01:06,506 --> 00:01:11,581
+Joi, 3 decembrie, deținătorii au vândut în pierdere la o scară nemaiîntâlnită.
+
+18
+00:01:11,621 --> 00:01:16,042
+Glassnode a numărat pierderi realizate de circa 4 miliarde $ într-o singură zi.
+
+19
+00:01:16,842 --> 00:01:19,735
+Vechiul record era de 3,2 miliarde $, din iunie 2022.
+
+20
+00:01:19,775 --> 00:01:24,601
+Și aproape toate pierderile de joi au venit din monede cumpărate în ultimii 2 ani.
+
+21
+00:01:25,501 --> 00:01:27,891
+Deci cine vindea? Începem cu mașinile.
+
+22
+00:01:31,891 --> 00:01:35,140
+Cea mai mare parte a tranzacțiilor cu Bitcoin nu e Bitcoin. Sunt pariuri pe Bitcoin.
+
+23
+00:01:35,180 --> 00:01:38,007
+Contracte care te lasă să tranzacționezi cu bani împrumutați.
+
+24
+00:01:38,607 --> 00:01:42,458
+Pui 10.000 $ și poți controla 100.000 $.
+
+25
+00:01:43,059 --> 00:01:45,688
+Dar bursa trage o linie sub pariul tău.
+
+26
+00:01:45,728 --> 00:01:49,959
+Dacă prețul o trece, poziția ți se închide singură. Fără niciun telefon.
+
+27
+00:01:50,000 --> 00:01:52,313
+Fără a doua șansă. Asta e o lichidare.
+
+28
+00:01:53,013 --> 00:01:56,916
+Iar când un pariu pe creștere e lichidat, bursa vinde.
+
+29
+00:01:57,516 --> 00:02:01,208
+Așa că fiecare poziție închisă împinge prețul mai jos. Spre linia următoare.
+
+30
+00:02:01,248 --> 00:02:03,008
+Unde așteaptă și mai multe poziții.
+
+31
+00:02:03,808 --> 00:02:06,997
+Vineri după-amiază, când Bitcoin a trecut sub 50.000 $,
+
+32
+00:02:07,037 --> 00:02:10,875
+poziții de circa 1 miliard $ au fost închise în aproximativ 5 minute.
+
+33
+00:02:11,675 --> 00:02:13,019
+Apoi a venit noaptea.
+
+34
+00:02:13,059 --> 00:02:17,628
+Între 47.000 $ și 42.000 $, liniile erau înghesuite una lângă alta.
+
+35
+00:02:18,328 --> 00:02:24,821
+Într-o singură oră, pariuri de 2,36 miliarde $ au fost lichidate. 448.000 de traderi.
+
+36
+00:02:27,321 --> 00:02:35,152
+Cel mai mare ordin a fost un pariu de 52 de milioane $ pe Binance. Închis la 43.162 $.
+
+37
+00:02:35,852 --> 00:02:39,892
+Pe Hyperliquid, o platformă de tranzacționare care rulează pe propriul blockchain,
+
+38
+00:02:39,932 --> 00:02:42,545
+53.000 de portofele au fost lichidate în 2 zile.
+
+39
+00:02:43,245 --> 00:02:47,826
+În acele 2 zile, o firmă de date a numărat peste 7 miliarde $.
+
+40
+00:02:47,866 --> 00:02:49,526
+Peste 800.000 de poziții.
+
+41
+00:02:50,425 --> 00:02:52,483
+Niciuna dintre acele vânzări nu a fost o decizie.
+
+42
+00:02:52,523 --> 00:02:54,561
+Fiecare a fost o linie depășită.
+
+43
+00:02:58,761 --> 00:03:00,586
+Mașinile au fost vânzătorii rapizi.
+
+44
+00:03:00,626 --> 00:03:02,239
+Cei mai lenți au fost companiile.
+
+45
+00:03:02,279 --> 00:03:04,144
+Și oamenii care le-au împrumutat bani.
+
+46
+00:03:04,844 --> 00:03:10,386
+La sfârșitul lui noiembrie, Trump Media a împrumutat 450 de milioane $ garantați cu Bitcoin.
+
+47
+00:03:10,426 --> 00:03:14,792
+250 de milioane $ de la Coinbase. 200 de milioane $ de la Blockchain.com.
+
+48
+00:03:15,393 --> 00:03:17,712
+Bitcoin se tranzacționa în jur de 60.000 $.
+
+49
+00:03:18,312 --> 00:03:22,255
+Împrumutul de la Blockchain.com a pornit la 74%. 74 de cenți datorie
+
+50
+00:03:22,295 --> 00:03:24,998
+pentru fiecare dolar de Bitcoin din spatele lui.
+
+51
+00:03:25,698 --> 00:03:28,868
+Documentul companiei spune ce urmează.
+
+52
+00:03:28,908 --> 00:03:33,722
+Dacă vine un margin call, are 12 ore să readucă raportul la 74%.
+
+53
+00:03:36,422 --> 00:03:39,567
+Iar la 87%, creditorul poate vinde Bitcoin-ul.
+
+54
+00:03:40,367 --> 00:03:42,872
+Vineri seara, Reuters a relatat,
+
+55
+00:03:42,912 --> 00:03:47,294
+citând o sursă, că margin call-ul venise. 25 de milioane $.
+
+56
+00:03:47,893 --> 00:03:49,152
+Compania a trimis banii.
+
+57
+00:03:50,052 --> 00:03:54,099
+Pe blockchain, portofele legate de Trump Media au mutat
+
+58
+00:03:54,139 --> 00:03:56,637
+575 de bitcoin. 150 au ajuns pe Binance.
+
+59
+00:03:57,238 --> 00:03:58,918
+A muta monede nu înseamnă a le vinde.
+
+60
+00:03:58,958 --> 00:04:00,783
+Nimic din ce e public nu arată o vânzare.
+
+61
+00:04:01,483 --> 00:04:04,493
+Dar împrumutul avea 5 zile când a venit primul apel.
+
+62
+00:04:05,493 --> 00:04:10,309
+Strategy, compania lui Michael Saylor, deține 852.500 de bitcoin.
+
+63
+00:04:10,349 --> 00:04:13,280
+A plătit circa 64 de miliarde $ pe ei.
+
+64
+00:04:13,880 --> 00:04:17,580
+Pe hârtie, acum e pe minus cu peste 25 de miliarde $.
+
+65
+00:04:18,380 --> 00:04:20,079
+Nimic nu o obligă să vândă.
+
+66
+00:04:20,119 --> 00:04:24,426
+Dar anul acesta a vândut deja Bitcoin de circa 430 de milioane $,
+
+67
+00:04:24,466 --> 00:04:27,476
+ca să plătească dividende și să-și răscumpere propriile acțiuni.
+
+68
+00:04:28,276 --> 00:04:31,775
+La Tokyo, pe 4 decembrie, Metaplanet și-a rescris regulile.
+
+69
+00:04:31,815 --> 00:04:35,182
+Acum poate vinde circa 15% din Bitcoin-ul său, în etape.
+
+70
+00:04:35,222 --> 00:04:39,416
+Și a renunțat la ținta de 100.000 de monede până la sfârșitul anului.
+
+71
+00:04:40,216 --> 00:04:43,343
+Un creditor, Maple Finance, a spus pentru CoinDesk că margin
+
+72
+00:04:43,383 --> 00:04:45,292
+call-urile plecau chiar atunci.
+
+73
+00:04:45,332 --> 00:04:47,342
+Către debitori din toată industria.
+
+74
+00:04:51,142 --> 00:04:54,439
+Al treilea vânzător nu a avut nevoie de margin call. Doar de clienții săi.
+
+75
+00:04:55,139 --> 00:04:58,171
+Când investitorii scot bani dintr-un fond spot de Bitcoin,
+
+76
+00:04:58,211 --> 00:05:00,587
+fondul trebuie să vândă Bitcoin ca să-i plătească.
+
+77
+00:05:01,287 --> 00:05:05,705
+Joi, fondurile spot de Bitcoin din America au pierdut 715 milioane $.
+
+78
+00:05:05,745 --> 00:05:08,345
+Cel mai mult într-o singură zi din mai.
+
+79
+00:05:09,045 --> 00:05:11,586
+Vineri, încă 535 de milioane $.
+
+80
+00:05:11,626 --> 00:05:15,176
+Aproape totul dintr-un singur fond. Al lui BlackRock.
+
+81
+00:05:15,876 --> 00:05:22,288
+În aceeași zi, urmăritorii on-chain au văzut BlackRock mutând 8.057 de bitcoin la Coinbase Prime.
+
+82
+00:05:22,328 --> 00:05:23,880
+Circa 418 milioane $.
+
+83
+00:05:24,579 --> 00:05:27,291
+Un astfel de transfer e felul în care un fond vinde de obicei.
+
+84
+00:05:27,331 --> 00:05:29,577
+Dar transferul singur nu o dovedește.
+
+85
+00:05:30,477 --> 00:05:36,200
+Standard Chartered și-a tăiat ținta de final de an pentru Bitcoin. De la 100.000 $ la 60.000 $.
+
+86
+00:05:39,800 --> 00:05:43,128
+Și apoi au fost oamenii fără creditor și fără clienți.
+
+87
+00:05:43,168 --> 00:05:44,549
+Doar un preț pe un ecran.
+
+88
+00:05:45,349 --> 00:05:51,927
+Un portofel a cumpărat 502 bitcoin aproape de minimul din 2022. La circa 15.400 $ bucata.
+
+89
+00:05:52,627 --> 00:05:56,292
+La un moment dat, avea un câștig de circa 55 de milioane $.
+
+90
+00:05:56,992 --> 00:06:01,442
+Vineri, cu Bitcoin aproape de 40.000 $, a trimis fiecare monedă pe Binance.
+
+91
+00:06:02,342 --> 00:06:04,984
+A prins un minim. Și a renunțat aproape de următorul.
+
+92
+00:06:05,984 --> 00:06:09,828
+Fiecare vânzător de până acum a avut un motiv pe care nu-l putea controla. Cu excepția unui grup.
+
+93
+00:06:09,868 --> 00:06:12,263
+Oamenii care le spun tuturor celorlalți ce să facă.
+
+94
+00:06:16,463 --> 00:06:20,839
+Luni la rând, unele dintre cele mai mari voci din crypto spuseseră același lucru. Țineți.
+
+95
+00:06:21,739 --> 00:06:25,379
+Willy Woo e unul dintre cei mai cunoscuți analiști on-chain.
+
+96
+00:06:25,419 --> 00:06:30,657
+Pe 16 septembrie, cu Bitcoin aproape de 75.000 $, a scris că minimul a fost atins.
+
+97
+00:06:30,697 --> 00:06:32,155
+Cu o probabilitate de 90%.
+
+98
+00:06:32,955 --> 00:06:36,554
+Pe 5 decembrie, investitorul Marc van der Chijs a scris că Woo
+
+99
+00:06:36,594 --> 00:06:38,821
+le trimisese abonaților săi o actualizare.
+
+100
+00:06:38,861 --> 00:06:40,969
+Că își vânduse 80% din Bitcoin.
+
+101
+00:06:41,009 --> 00:06:43,813
+Din cauza a ce urmează să facă AI-ul lumii.
+
+102
+00:06:44,613 --> 00:06:48,679
+La data la care a fost făcut acest video, Woo nu a confirmat public vânzarea.
+
+103
+00:06:49,579 --> 00:06:51,293
+Ki Young Ju conduce CryptoQuant.
+
+104
+00:06:51,333 --> 00:06:55,285
+Pe 4 decembrie, a scris că unii oameni cumpăraseră Bitcoin pe baza
+
+105
+00:06:55,325 --> 00:06:59,075
+previziunilor lui de piață în creștere și acum erau pe minus. Și și-a cerut scuze.
+
+106
+00:06:59,775 --> 00:07:03,788
+În aceeași postare, a scris că piața în creștere nu a fost anulată. Doar amânată.
+
+107
+00:07:04,689 --> 00:07:07,262
+Apoi e investitorul cunoscut ca British HODL.
+
+108
+00:07:07,302 --> 00:07:10,836
+Pe 1 decembrie, a scris că și-a mutat tot Bitcoin-ul din
+
+109
+00:07:10,876 --> 00:07:14,609
+propriile portofele în două dintre marile fonduri. A numit asta o ușurare.
+
+110
+00:07:15,308 --> 00:07:17,753
+Două zile mai târziu, în dimineața prăbușirii,
+
+111
+00:07:17,793 --> 00:07:20,730
+a scris că a vândut aproximativ 0% din Bitcoin-ul său.
+
+112
+00:07:21,430 --> 00:07:25,295
+În aceeași seară, a postat un video. Titlul: „Sold my Bitcoin.”
+
+113
+00:07:26,195 --> 00:07:28,070
+Mulți oameni au citit doar titlul.
+
+114
+00:07:28,110 --> 00:07:30,523
+Dar propriile lui postări spun altă poveste.
+
+115
+00:07:30,563 --> 00:07:34,034
+O schimbare a celui care îi ține monedele. Nu o ieșire din Bitcoin.
+
+116
+00:07:34,934 --> 00:07:37,728
+Thomas Kralow tranzacționează în fața unui public mare.
+
+117
+00:07:37,768 --> 00:07:40,959
+Vineri, a postat că Bitcoin îl va face să divorțeze.
+
+118
+00:07:40,999 --> 00:07:43,776
+Și că adaugă 1,6 milioane $ la tranzacția sa.
+
+119
+00:07:44,476 --> 00:07:48,104
+Câteva ore mai târziu, s-a răspândit un clip care părea să arate o poziție de 6,6 milioane $
+
+120
+00:07:48,144 --> 00:07:50,265
+a lui fiind lichidată.
+
+121
+00:07:50,305 --> 00:07:52,794
+A fost vizionat de peste 300.000 de ori.
+
+122
+00:07:53,493 --> 00:07:56,922
+Alții au susținut că era un cont demo sau o platformă proprie.
+
+123
+00:07:56,962 --> 00:08:01,203
+La data la care a fost făcut acest video, niciuna dintre afirmații nu a fost dovedită, în niciun sens.
+
+124
+00:08:02,104 --> 00:08:07,474
+Iar Ran Neuner, fondatorul Crypto Banter, pariase pe scădere.
+
+125
+00:08:07,514 --> 00:08:11,769
+Pe 5 decembrie, a scris: „Shorts closed $43,500. Now long.”
+
+126
+00:08:16,269 --> 00:08:17,918
+Deci cine a vândut Bitcoin săptămâna asta?
+
+127
+00:08:18,818 --> 00:08:23,258
+Mașini care închid un pariu când o linie e depășită. Creditori cu un ceas de 12 ore.
+
+128
+00:08:23,298 --> 00:08:25,073
+Fonduri care își plătesc clienții.
+
+129
+00:08:25,113 --> 00:08:27,495
+Și oameni care au cumpărat în ultimii 2 ani.
+
+130
+00:08:28,295 --> 00:08:32,384
+Unele dintre cele mai puternice voci le spuseseră tuturor să țină. Unul și-a cerut scuze.
+
+131
+00:08:32,424 --> 00:08:35,159
+Unul a fost citit greșit. Unul pariase împotriva lor.
+
+132
+00:08:36,059 --> 00:08:38,408
+Și în timp ce ei vindeau, cineva cumpăra.
+
+133
+00:08:38,448 --> 00:08:42,349
+CryptoQuant a numărat peste 120.000 de bitcoin adăugați de cele mai mari
+
+134
+00:08:42,389 --> 00:08:45,733
+portofele, între sfârșitul lui septembrie și sfârșitul lui noiembrie.
+
+135
+00:08:46,533 --> 00:08:50,250
+Alte date arată unii deținători mari vânzând. Cifrele nu se potrivesc.
+
+136
+00:08:50,290 --> 00:08:53,665
+La data la care a fost făcut acest video, nimeni nu știe cine are dreptate.
+
+137
+00:08:54,564 --> 00:08:58,120
+Fiecare preț sub acesta are propriile împrumuturi și propriile linii.
+
+138
+00:08:58,160 --> 00:09:00,801
+Cu cât coboară mai mult, cu atât atinge mai multe dintre ele.
+
+139
+00:09:01,801 --> 00:09:05,788
+Vineri seara. 35 de minute. Aproape nimeni nu a ales să vândă.
+
+140
+00:09:06,789 --> 00:09:09,162
+Întrebarea acum e cine va fi forțat următorul.
+
+141
+00:09:10,362 --> 00:09:11,549
+Acesta e Siphon Files.

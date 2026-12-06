@@ -1,0 +1,122 @@
+[
+ {
+  "id": "d9",
+  "text": "Elon Musk posts that your bitcoin is safe. For now. With a laughing emoji."
+ },
+ {
+  "id": "d10",
+  "text": "Michael Saylor writes that no practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated."
+ },
+ {
+  "id": "d11",
+  "text": "Peter Schiff asks how that digital gold is working out."
+ },
+ {
+  "id": "d12",
+  "text": "That day, the Financial Times reports that the discoveries came from OpenAI and Anthropic. And that, according to two people familiar with them, they did not break RSA two thousand and forty-eight."
+ },
+ {
+  "id": "d13",
+  "text": "That evening, nine Bitcoin developers publish a joint statement. Post-quantum signatures are now their top priority."
+ },
+ {
+  "id": "e1",
+  "text": "Friday. Bitcoin breaks below fifty thousand dollars."
+ },
+ {
+  "id": "e2",
+  "text": "In the evening, New York time, it falls about thirteen percent in roughly thirty-five minutes. Under forty-two thousand."
+ },
+ {
+  "id": "e3",
+  "text": "Close to four billion dollars of leveraged bets are liquidated in a day."
+ },
+ {
+  "id": "e4",
+  "text": "Saturday morning, one more alert. A wallet labelled Satoshi Nakamoto by the analytics firm Arkham moves fifty bitcoin. The price drops again."
+ },
+ {
+  "id": "e5",
+  "text": "It wasn't Satoshi. A developer traced the coins to an early miner. And Cointelegraph reported that Arkham said its system had been hacked, to add fake Satoshi labels."
+ },
+ {
+  "id": "e6",
+  "text": "The same day, the analyst Willy Woo told his subscribers he had sold eighty percent of his bitcoin."
+ },
+ {
+  "id": "f1",
+  "text": "So what is Bitcoin actually doing about it?"
+ },
+ {
+  "id": "f2",
+  "text": "BIP three-sixty, Hunter Beast's proposal, adds a new kind of output that does not reveal a public key until it is spent. It was added to Bitcoin's proposal repository in February. It is still a draft."
+ },
+ {
+  "id": "f3",
+  "text": "The nine developers, among them Pieter Wuille and Matt Corallo, promised drafts by the end of January twenty twenty-seven. A post-quantum signature. A way to use it in Bitcoin's scripts. And at least one new type of output."
+ },
+ {
+  "id": "f4",
+  "text": "They are looking at hash-based signatures. The same family of maths that already secures Bitcoin mining."
+ },
+ {
+  "id": "f5",
+  "text": "The catch is size. Today's signature is sixty-four bytes. The standard hash-based ones run to thousands."
+ },
+ {
+  "id": "f6",
+  "text": "And no upgrade can move a coin by itself. Its owner has to move it."
+ },
+ {
+  "id": "f7",
+  "text": "By different estimates, six and a half to seven million bitcoin already have their public key on the blockchain. About a third of all coins. Around a million of them are attributed to Satoshi."
+ },
+ {
+  "id": "f8",
+  "text": "Nobody knows how many of their owners will ever move them."
+ },
+ {
+  "id": "f9",
+  "text": "Adoption, the developers wrote, will depend on Bitcoin's users. Like any other proposal."
+ },
+ {
+  "id": "g1",
+  "text": "So, is this time the same?"
+ },
+ {
+  "id": "g2",
+  "text": "Here is what's on the record, as of the date this video was made."
+ },
+ {
+  "id": "g3",
+  "text": "No one has publicly shown a way to recover a Bitcoin private key. Not with AI. Not with a quantum computer."
+ },
+ {
+  "id": "g4",
+  "text": "The US government says the discoveries are not an immediate and widespread threat. It has not said what they are."
+ },
+ {
+  "id": "g5",
+  "text": "The fix exists on paper. It does not exist on the network yet."
+ },
+ {
+  "id": "g6",
+  "text": "Every crash before this one was about trust in people. Exchanges, governments, founders. Bitcoin outlived all of them."
+ },
+ {
+  "id": "g7",
+  "text": "This one is about trust in mathematics. And the people who know the most about the new maths aren't saying."
+ },
+ {
+  "id": "g8",
+  "text": "Friday night, Bitcoin fell under forty-two thousand dollars. And no lock had been opened."
+ },
+ {
+  "id": "g9",
+  "text": "If that changes, we'll update the description below."
+ },
+ {
+  "id": "g10",
+  "text": "I'm Thomas Archer. This is Siphon Files."
+ }
+]

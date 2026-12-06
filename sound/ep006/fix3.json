@@ -1,0 +1,62 @@
+[
+ {
+  "id": "c10_s3",
+  "text": "Bitcoin's signatures use elliptic curves.",
+  "seed": 3
+ },
+ {
+  "id": "f3_s3",
+  "text": "The nine developers, among them some of Bitcoin's best-known contributors, promised drafts by the end of January twenty twenty-seven. A post-quantum signature. A way to use it in Bitcoin's scripts. And at least one new type of output.",
+  "seed": 3
+ },
+ {
+  "id": "b7_s3",
+  "text": "Two days later, the investor Chamath Palihapitiya, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 3
+ },
+ {
+  "id": "b7r_s3",
+  "text": "Two days later, the investor Chah-mahth Pah-lee-hah-pee-tee-yah, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 3
+ },
+ {
+  "id": "c10_s7",
+  "text": "Bitcoin's signatures use elliptic curves.",
+  "seed": 7
+ },
+ {
+  "id": "f3_s7",
+  "text": "The nine developers, among them some of Bitcoin's best-known contributors, promised drafts by the end of January twenty twenty-seven. A post-quantum signature. A way to use it in Bitcoin's scripts. And at least one new type of output.",
+  "seed": 7
+ },
+ {
+  "id": "b7_s7",
+  "text": "Two days later, the investor Chamath Palihapitiya, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 7
+ },
+ {
+  "id": "b7r_s7",
+  "text": "Two days later, the investor Chah-mahth Pah-lee-hah-pee-tee-yah, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 7
+ },
+ {
+  "id": "c10_s11",
+  "text": "Bitcoin's signatures use elliptic curves.",
+  "seed": 11
+ },
+ {
+  "id": "f3_s11",
+  "text": "The nine developers, among them some of Bitcoin's best-known contributors, promised drafts by the end of January twenty twenty-seven. A post-quantum signature. A way to use it in Bitcoin's scripts. And at least one new type of output.",
+  "seed": 11
+ },
+ {
+  "id": "b7_s11",
+  "text": "Two days later, the investor Chamath Palihapitiya, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 11
+ },
+ {
+  "id": "b7r_s11",
+  "text": "Two days later, the investor Chah-mahth Pah-lee-hah-pee-tee-yah, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero.",
+  "seed": 11
+ }
+]

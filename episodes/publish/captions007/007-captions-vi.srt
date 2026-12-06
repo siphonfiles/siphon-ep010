@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:07,063
+Tối thứ Sáu. Ngày 4 tháng 12. Bitcoin đang giao dịch quanh $47.500.
+
+2
+00:00:07,963 --> 00:00:11,231
+35 phút sau, nó ở dưới $42.000.
+
+3
+00:00:13,731 --> 00:00:16,945
+Trong một giờ, hơn $2 tỷ tiền cược bị đóng.
+
+4
+00:00:16,985 --> 00:00:18,950
+Không phải bởi những người đã đặt chúng.
+
+5
+00:00:19,850 --> 00:00:22,173
+Gần như không ai trong giờ đó chọn bán.
+
+6
+00:00:22,872 --> 00:00:23,611
+Họ bị buộc phải bán.
+
+7
+00:00:24,512 --> 00:00:29,141
+Bởi các khoản vay. Bởi các quỹ. Bởi những cỗ máy tự bán khi một mức giá bị vượt qua.
+
+8
+00:00:29,941 --> 00:00:32,992
+Đây là câu chuyện về những ai bị buộc phải bán Bitcoin tuần này.
+
+9
+00:00:33,032 --> 00:00:35,425
+Và về những người đã bảo mọi người hãy giữ.
+
+10
+00:00:41,675 --> 00:00:45,204
+Mọi thông tin ở đây tính đến ngày 5 tháng 12 năm 2026.
+
+11
+00:00:49,203 --> 00:00:51,030
+Nỗi sợ bắt đầu từ một lời cảnh báo.
+
+12
+00:00:51,070 --> 00:00:54,514
+Ngày 2 tháng 12, các cơ quan an ninh mạng Hoa Kỳ cho biết các phòng thí nghiệm AI
+
+13
+00:00:54,554 --> 00:00:58,225
+đã tìm ra điều gì đó mới trong mật mã học. Họ không nói là gì.
+
+14
+00:00:58,926 --> 00:01:00,682
+Nỗi sợ khiến người ta muốn bán.
+
+15
+00:01:00,722 --> 00:01:03,444
+Nhưng chỉ nỗi sợ thì không làm giá di chuyển nhanh như vậy.
+
+16
+00:01:04,044 --> 00:01:05,607
+Phải có thứ khác buộc họ phải bán.
+
+17
+00:01:06,506 --> 00:01:11,581
+Thứ Năm, ngày 3 tháng 12, những người nắm giữ đã bán lỗ ở quy mô chưa từng được ghi nhận.
+
+18
+00:01:11,621 --> 00:01:16,042
+Glassnode đếm được khoảng $4 tỷ lỗ đã hiện thực hóa chỉ trong một ngày.
+
+19
+00:01:16,842 --> 00:01:19,735
+Kỷ lục cũ là $3,2 tỷ, vào tháng 6 năm 2022.
+
+20
+00:01:19,775 --> 00:01:24,601
+Và gần như toàn bộ khoản lỗ ngày thứ Năm đến từ những đồng coin mua trong 2 năm qua.
+
+21
+00:01:25,501 --> 00:01:27,891
+Vậy ai đã bán? Bắt đầu với những cỗ máy.
+
+22
+00:01:31,891 --> 00:01:35,140
+Phần lớn giao dịch Bitcoin không phải là Bitcoin. Đó là các khoản cược vào Bitcoin.
+
+23
+00:01:35,180 --> 00:01:38,007
+Những hợp đồng cho phép bạn giao dịch bằng tiền vay.
+
+24
+00:01:38,607 --> 00:01:42,458
+Bỏ ra $10.000, bạn có thể kiểm soát $100.000.
+
+25
+00:01:43,059 --> 00:01:45,688
+Nhưng sàn giao dịch vạch một đường bên dưới khoản cược của bạn.
+
+26
+00:01:45,728 --> 00:01:49,959
+Nếu giá vượt qua đường đó, vị thế của bạn bị đóng thay cho bạn. Không có cuộc gọi.
+
+27
+00:01:50,000 --> 00:01:52,313
+Không có cơ hội thứ hai. Đó là thanh lý.
+
+28
+00:01:53,013 --> 00:01:56,916
+Và khi một khoản cược tăng giá bị thanh lý, sàn sẽ bán.
+
+29
+00:01:57,516 --> 00:02:01,208
+Vì vậy mỗi vị thế bị đóng lại đẩy giá xuống thấp hơn. Về phía đường kế tiếp.
+
+30
+00:02:01,248 --> 00:02:03,008
+Nơi có thêm nhiều vị thế đang chờ.
+
+31
+00:02:03,808 --> 00:02:06,997
+Chiều thứ Sáu, khi Bitcoin rơi xuống dưới $50.000,
+
+32
+00:02:07,037 --> 00:02:10,875
+khoảng $1 tỷ vị thế đã bị đóng trong khoảng 5 phút.
+
+33
+00:02:11,675 --> 00:02:13,019
+Rồi màn đêm đến.
+
+34
+00:02:13,059 --> 00:02:17,628
+Giữa $47.000 và $42.000, các đường nằm sát nhau.
+
+35
+00:02:18,328 --> 00:02:24,821
+Chỉ trong một giờ, $2,36 tỷ tiền cược bị thanh lý. 448.000 nhà giao dịch.
+
+36
+00:02:27,321 --> 00:02:35,152
+Lệnh đơn lớn nhất là một khoản cược $52 triệu trên Binance. Bị đóng ở $43.162.
+
+37
+00:02:35,852 --> 00:02:39,892
+Trên Hyperliquid, một nền tảng giao dịch chạy trên blockchain riêng,
+
+38
+00:02:39,932 --> 00:02:42,545
+53.000 ví bị thanh lý trong 2 ngày.
+
+39
+00:02:43,245 --> 00:02:47,826
+Trong 2 ngày đó, một công ty dữ liệu đếm được hơn $7 tỷ.
+
+40
+00:02:47,866 --> 00:02:49,526
+Hơn 800.000 vị thế.
+
+41
+00:02:50,425 --> 00:02:52,483
+Không lần bán nào trong số đó là một quyết định.
+
+42
+00:02:52,523 --> 00:02:54,561
+Mỗi lần là một đường bị vượt qua.
+
+43
+00:02:58,761 --> 00:03:00,586
+Những cỗ máy là người bán nhanh.
+
+44
+00:03:00,626 --> 00:03:02,239
+Chậm hơn là các công ty.
+
+45
+00:03:02,279 --> 00:03:04,144
+Và những người đã cho họ vay tiền.
+
+46
+00:03:04,844 --> 00:03:10,386
+Cuối tháng 11, Trump Media vay $450 triệu, thế chấp bằng Bitcoin của mình.
+
+47
+00:03:10,426 --> 00:03:14,792
+$250 triệu từ Coinbase. $200 triệu từ Blockchain.com.
+
+48
+00:03:15,393 --> 00:03:17,712
+Lúc đó Bitcoin ở quanh $60.000.
+
+49
+00:03:18,312 --> 00:03:22,255
+Khoản vay từ Blockchain.com bắt đầu ở mức 74%. 74 xu nợ
+
+50
+00:03:22,295 --> 00:03:24,998
+cho mỗi đô la Bitcoin đứng sau nó.
+
+51
+00:03:25,698 --> 00:03:28,868
+Hồ sơ của công ty quy định điều xảy ra tiếp theo.
+
+52
+00:03:28,908 --> 00:03:33,722
+Nếu có lệnh gọi ký quỹ, công ty có 12 giờ để đưa tỷ lệ đó về lại 74%.
+
+53
+00:03:36,422 --> 00:03:39,567
+Và ở mức 87%, bên cho vay được phép bán số Bitcoin.
+
+54
+00:03:40,367 --> 00:03:42,872
+Tối thứ Sáu, Reuters đưa tin,
+
+55
+00:03:42,912 --> 00:03:47,294
+dẫn một nguồn tin, rằng lệnh gọi ký quỹ đã đến. $25 triệu.
+
+56
+00:03:47,893 --> 00:03:49,152
+Công ty đã gửi tiền.
+
+57
+00:03:50,052 --> 00:03:54,099
+Trên blockchain, các ví liên quan đến Trump Media đã chuyển
+
+58
+00:03:54,139 --> 00:03:56,637
+575 bitcoin. 150 đi đến Binance.
+
+59
+00:03:57,238 --> 00:03:58,918
+Chuyển coin không có nghĩa là bán chúng.
+
+60
+00:03:58,958 --> 00:04:00,783
+Không có dữ liệu công khai nào cho thấy một vụ bán.
+
+61
+00:04:01,483 --> 00:04:04,493
+Nhưng khoản vay mới được 5 ngày khi lệnh gọi đầu tiên đến.
+
+62
+00:04:05,493 --> 00:04:10,309
+Strategy, công ty của Michael Saylor, nắm giữ 852.500 bitcoin.
+
+63
+00:04:10,349 --> 00:04:13,280
+Công ty đã trả khoảng $64 tỷ cho số đó.
+
+64
+00:04:13,880 --> 00:04:17,580
+Trên giấy tờ, hiện công ty đang lỗ hơn $25 tỷ.
+
+65
+00:04:18,380 --> 00:04:20,079
+Không có gì buộc công ty phải bán.
+
+66
+00:04:20,119 --> 00:04:24,426
+Nhưng năm nay công ty đã bán khoảng $430 triệu Bitcoin,
+
+67
+00:04:24,466 --> 00:04:27,476
+để trả cổ tức và mua lại cổ phiếu của chính mình.
+
+68
+00:04:28,276 --> 00:04:31,775
+Tại Tokyo, ngày 4 tháng 12, Metaplanet viết lại quy định của mình.
+
+69
+00:04:31,815 --> 00:04:35,182
+Giờ công ty có thể bán khoảng 15% số Bitcoin, theo từng giai đoạn.
+
+70
+00:04:35,222 --> 00:04:39,416
+Và từ bỏ mục tiêu 100.000 coin trước cuối năm.
+
+71
+00:04:40,216 --> 00:04:43,343
+Một bên cho vay, Maple Finance, nói với CoinDesk rằng các lệnh gọi
+
+72
+00:04:43,383 --> 00:04:45,292
+ký quỹ đang được gửi đi ngay lúc đó.
+
+73
+00:04:45,332 --> 00:04:47,342
+Đến những bên vay trên khắp ngành.
+
+74
+00:04:51,142 --> 00:04:54,439
+Người bán thứ ba không cần lệnh gọi ký quỹ. Chỉ cần khách hàng của mình.
+
+75
+00:04:55,139 --> 00:04:58,171
+Khi nhà đầu tư rút tiền khỏi một quỹ Bitcoin giao ngay,
+
+76
+00:04:58,211 --> 00:05:00,587
+quỹ phải bán Bitcoin để trả cho họ.
+
+77
+00:05:01,287 --> 00:05:05,705
+Thứ Năm, các quỹ Bitcoin giao ngay của Hoa Kỳ mất $715 triệu.
+
+78
+00:05:05,745 --> 00:05:08,345
+Nhiều nhất trong một ngày kể từ tháng 5.
+
+79
+00:05:09,045 --> 00:05:11,586
+Thứ Sáu, thêm $535 triệu.
+
+80
+00:05:11,626 --> 00:05:15,176
+Gần như toàn bộ từ một quỹ. Quỹ của BlackRock.
+
+81
+00:05:15,876 --> 00:05:22,288
+Hôm đó, các công cụ theo dõi on-chain thấy BlackRock chuyển 8.057 bitcoin đến Coinbase Prime.
+
+82
+00:05:22,328 --> 00:05:23,880
+Khoảng $418 triệu.
+
+83
+00:05:24,579 --> 00:05:27,291
+Một giao dịch chuyển như vậy thường là cách một quỹ bán.
+
+84
+00:05:27,331 --> 00:05:29,577
+Nhưng riêng giao dịch chuyển thì không chứng minh được điều đó.
+
+85
+00:05:30,477 --> 00:05:36,200
+Standard Chartered hạ mục tiêu cuối năm cho Bitcoin. Từ $100.000 xuống $60.000.
+
+86
+00:05:39,800 --> 00:05:43,128
+Và rồi có những người không có bên cho vay cũng không có khách hàng.
+
+87
+00:05:43,168 --> 00:05:44,549
+Chỉ có một mức giá trên màn hình.
+
+88
+00:05:45,349 --> 00:05:51,927
+Một ví đã mua 502 bitcoin gần đáy năm 2022. Khoảng $15.400 mỗi đồng.
+
+89
+00:05:52,627 --> 00:05:56,292
+Có lúc, ví đó lãi khoảng $55 triệu.
+
+90
+00:05:56,992 --> 00:06:01,442
+Thứ Sáu, khi Bitcoin ở gần $40.000, ví đó gửi toàn bộ số coin đến Binance.
+
+91
+00:06:02,342 --> 00:06:04,984
+Nó đã mua ở một đáy. Và buông tay gần đáy tiếp theo.
+
+92
+00:06:05,984 --> 00:06:09,828
+Mỗi người bán cho đến giờ đều có lý do họ không kiểm soát được. Trừ một nhóm.
+
+93
+00:06:09,868 --> 00:06:12,263
+Những người bảo mọi người khác phải làm gì.
+
+94
+00:06:16,463 --> 00:06:20,839
+Suốt nhiều tháng, một số tiếng nói lớn nhất trong crypto đã nói cùng một điều. Hãy giữ.
+
+95
+00:06:21,739 --> 00:06:25,379
+Willy Woo là một trong những nhà phân tích on-chain nổi tiếng nhất.
+
+96
+00:06:25,419 --> 00:06:30,657
+Ngày 16 tháng 9, khi Bitcoin ở gần $75.000, ông viết rằng đáy đã qua.
+
+97
+00:06:30,697 --> 00:06:32,155
+Với xác suất 90%.
+
+98
+00:06:32,955 --> 00:06:36,554
+Ngày 5 tháng 12, nhà đầu tư Marc van der Chijs viết rằng Woo
+
+99
+00:06:36,594 --> 00:06:38,821
+đã gửi một bản cập nhật cho người đăng ký.
+
+100
+00:06:38,861 --> 00:06:40,969
+Rằng ông đã bán 80% số Bitcoin của mình.
+
+101
+00:06:41,009 --> 00:06:43,813
+Vì những gì AI sắp làm với thế giới.
+
+102
+00:06:44,613 --> 00:06:48,679
+Tính đến ngày làm video này, Woo chưa xác nhận công khai vụ bán đó.
+
+103
+00:06:49,579 --> 00:06:51,293
+Ki Young Ju điều hành CryptoQuant.
+
+104
+00:06:51,333 --> 00:06:55,285
+Ngày 4 tháng 12, ông viết rằng một số người đã mua Bitcoin vì những
+
+105
+00:06:55,325 --> 00:06:59,075
+dự báo thị trường tăng giá của ông và giờ đang lỗ. Và ông xin lỗi.
+
+106
+00:06:59,775 --> 00:07:03,788
+Trong cùng bài đăng, ông viết rằng thị trường tăng giá không bị hủy. Chỉ bị hoãn.
+
+107
+00:07:04,689 --> 00:07:07,262
+Rồi có nhà đầu tư được biết đến với tên British HODL.
+
+108
+00:07:07,302 --> 00:07:10,836
+Ngày 1 tháng 12, anh viết rằng đã chuyển toàn bộ Bitcoin từ
+
+109
+00:07:10,876 --> 00:07:14,609
+ví riêng sang hai quỹ lớn. Anh gọi đó là sự nhẹ nhõm.
+
+110
+00:07:15,308 --> 00:07:17,753
+Hai ngày sau, vào buổi sáng xảy ra cú sập,
+
+111
+00:07:17,793 --> 00:07:20,730
+anh viết rằng mình đã bán khoảng 0% số Bitcoin.
+
+112
+00:07:21,430 --> 00:07:25,295
+Tối hôm đó, anh đăng một video. Tiêu đề: "Sold my Bitcoin."
+
+113
+00:07:26,195 --> 00:07:28,070
+Nhiều người chỉ đọc tiêu đề.
+
+114
+00:07:28,110 --> 00:07:30,523
+Nhưng chính các bài đăng của anh kể một câu chuyện khác.
+
+115
+00:07:30,563 --> 00:07:34,034
+Một sự thay đổi người giữ coin của anh. Không phải rời bỏ Bitcoin.
+
+116
+00:07:34,934 --> 00:07:37,728
+Thomas Kralow giao dịch trước một lượng khán giả lớn.
+
+117
+00:07:37,768 --> 00:07:40,959
+Thứ Sáu, anh đăng rằng Bitcoin sẽ khiến anh ly hôn.
+
+118
+00:07:40,999 --> 00:07:43,776
+Và rằng anh đang thêm $1,6 triệu vào lệnh của mình.
+
+119
+00:07:44,476 --> 00:07:48,104
+Vài giờ sau, một đoạn clip lan truyền, dường như cho thấy một vị thế $6,6 triệu của anh
+
+120
+00:07:48,144 --> 00:07:50,265
+bị thanh lý.
+
+121
+00:07:50,305 --> 00:07:52,794
+Nó được xem hơn 300.000 lần.
+
+122
+00:07:53,493 --> 00:07:56,922
+Những người khác cho rằng đó là tài khoản demo, hoặc nền tảng của chính anh.
+
+123
+00:07:56,962 --> 00:08:01,203
+Tính đến ngày làm video này, chưa có tuyên bố nào được chứng minh.
+
+124
+00:08:02,104 --> 00:08:07,474
+Và Ran Neuner, nhà sáng lập Crypto Banter, đã cược giá giảm.
+
+125
+00:08:07,514 --> 00:08:11,769
+Ngày 5 tháng 12, ông viết: "Shorts closed $43,500. Now long."
+
+126
+00:08:16,269 --> 00:08:17,918
+Vậy ai đã bán Bitcoin tuần này?
+
+127
+00:08:18,818 --> 00:08:23,258
+Những cỗ máy đóng khoản cược khi một đường bị vượt qua. Những bên cho vay với chiếc đồng hồ 12 giờ.
+
+128
+00:08:23,298 --> 00:08:25,073
+Những quỹ trả tiền lại cho khách hàng.
+
+129
+00:08:25,113 --> 00:08:27,495
+Và những người đã mua trong 2 năm qua.
+
+130
+00:08:28,295 --> 00:08:32,384
+Một số tiếng nói lớn nhất đã bảo tất cả họ hãy giữ. Một người xin lỗi.
+
+131
+00:08:32,424 --> 00:08:35,159
+Một người bị hiểu sai. Một người đã cược ngược lại họ.
+
+132
+00:08:36,059 --> 00:08:38,408
+Và trong khi họ bán, có ai đó đang mua.
+
+133
+00:08:38,448 --> 00:08:42,349
+CryptoQuant đếm được hơn 120.000 bitcoin được các ví lớn nhất
+
+134
+00:08:42,389 --> 00:08:45,733
+thêm vào, từ cuối tháng 9 đến cuối tháng 11.
+
+135
+00:08:46,533 --> 00:08:50,250
+Dữ liệu khác cho thấy một số nhà nắm giữ lớn đang bán. Các con số không khớp.
+
+136
+00:08:50,290 --> 00:08:53,665
+Tính đến ngày làm video này, không ai biết ai đúng.
+
+137
+00:08:54,564 --> 00:08:58,120
+Mỗi mức giá dưới mức này có những khoản vay riêng, và những đường riêng.
+
+138
+00:08:58,160 --> 00:09:00,801
+Giá càng xuống sâu, càng chạm đến nhiều trong số đó.
+
+139
+00:09:01,801 --> 00:09:05,788
+Tối thứ Sáu. 35 phút. Gần như không ai chọn bán.
+
+140
+00:09:06,789 --> 00:09:09,162
+Câu hỏi bây giờ là ai sẽ bị buộc tiếp theo.
+
+141
+00:09:10,362 --> 00:09:11,549
+Đây là Siphon Files.

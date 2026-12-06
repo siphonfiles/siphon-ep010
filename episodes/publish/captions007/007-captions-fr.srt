@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:07,063
+Vendredi soir. 4 décembre. Le bitcoin s'échange autour de 47 500 $.
+
+2
+00:00:07,963 --> 00:00:11,231
+35 minutes plus tard, il est sous les 42 000 $.
+
+3
+00:00:13,731 --> 00:00:16,945
+En une heure, plus de 2 milliards $ de paris sont clôturés.
+
+4
+00:00:16,985 --> 00:00:18,950
+Pas par ceux qui les avaient pris.
+
+5
+00:00:19,850 --> 00:00:22,173
+Presque personne, dans cette heure-là, n'a choisi de vendre.
+
+6
+00:00:22,872 --> 00:00:23,611
+Ils y ont été forcés.
+
+7
+00:00:24,512 --> 00:00:29,141
+Par des prêts. Par des fonds. Par des machines qui vendent seules quand un prix est franchi.
+
+8
+00:00:29,941 --> 00:00:32,992
+Voici l'histoire de ceux qui ont été forcés de vendre du Bitcoin cette semaine.
+
+9
+00:00:33,032 --> 00:00:35,425
+Et des gens qui avaient dit à tout le monde de tenir.
+
+10
+00:00:41,675 --> 00:00:45,204
+Tout ce qui suit est à jour au 5 décembre 2026.
+
+11
+00:00:49,203 --> 00:00:51,030
+La peur a commencé par un avertissement.
+
+12
+00:00:51,070 --> 00:00:54,514
+Le 2 décembre, les agences américaines de cybersécurité ont dit que des laboratoires d'AI
+
+13
+00:00:54,554 --> 00:00:58,225
+avaient trouvé quelque chose de nouveau en cryptographie. Sans dire quoi.
+
+14
+00:00:58,926 --> 00:01:00,682
+La peur donne envie de vendre.
+
+15
+00:01:00,722 --> 00:01:03,444
+Mais la peur seule ne fait pas bouger un prix aussi vite.
+
+16
+00:01:04,044 --> 00:01:05,607
+Autre chose les oblige à le faire.
+
+17
+00:01:06,506 --> 00:01:11,581
+Le jeudi 3 décembre, des détenteurs ont vendu à perte à une échelle jamais enregistrée.
+
+18
+00:01:11,621 --> 00:01:16,042
+Glassnode a compté environ 4 milliards $ de pertes réalisées en une seule journée.
+
+19
+00:01:16,842 --> 00:01:19,735
+L'ancien record était de 3,2 milliards $, en juin 2022.
+
+20
+00:01:19,775 --> 00:01:24,601
+Et presque toutes les pertes de jeudi venaient de coins achetés ces 2 dernières années.
+
+21
+00:01:25,501 --> 00:01:27,891
+Alors, qui vendait ? Commençons par les machines.
+
+22
+00:01:31,891 --> 00:01:35,140
+L'essentiel du trading de Bitcoin, ce n'est pas du Bitcoin. Ce sont des paris sur le Bitcoin.
+
+23
+00:01:35,180 --> 00:01:38,007
+Des contrats qui permettent de trader avec de l'argent emprunté.
+
+24
+00:01:38,607 --> 00:01:42,458
+Vous mettez 10 000 $, et vous pouvez contrôler 100 000 $.
+
+25
+00:01:43,059 --> 00:01:45,688
+Mais la plateforme trace une ligne sous votre pari.
+
+26
+00:01:45,728 --> 00:01:49,959
+Si le prix la franchit, votre position est fermée pour vous. Pas d'appel.
+
+27
+00:01:50,000 --> 00:01:52,313
+Pas de seconde chance. C'est une liquidation.
+
+28
+00:01:53,013 --> 00:01:56,916
+Et quand un pari à la hausse est liquidé, la plateforme vend.
+
+29
+00:01:57,516 --> 00:02:01,208
+Chaque position fermée pousse donc le prix plus bas. Vers la ligne suivante.
+
+30
+00:02:01,248 --> 00:02:03,008
+Où d'autres positions attendent.
+
+31
+00:02:03,808 --> 00:02:06,997
+Vendredi après-midi, quand le bitcoin est passé sous les 50 000 $,
+
+32
+00:02:07,037 --> 00:02:10,875
+environ 1 milliard $ de positions ont été fermées en à peu près 5 minutes.
+
+33
+00:02:11,675 --> 00:02:13,019
+Puis la nuit est arrivée.
+
+34
+00:02:13,059 --> 00:02:17,628
+Entre 47 000 $ et 42 000 $, les lignes étaient serrées les unes contre les autres.
+
+35
+00:02:18,328 --> 00:02:24,821
+En une seule heure, 2,36 milliards $ de paris ont été liquidés. 448 000 traders.
+
+36
+00:02:27,321 --> 00:02:35,152
+Le plus gros ordre était un pari de 52 millions $ sur Binance. Fermé à 43 162 $.
+
+37
+00:02:35,852 --> 00:02:39,892
+Sur Hyperliquid, une plateforme de trading qui tourne sur sa propre blockchain,
+
+38
+00:02:39,932 --> 00:02:42,545
+53 000 portefeuilles ont été liquidés en 2 jours.
+
+39
+00:02:43,245 --> 00:02:47,826
+Sur ces 2 jours, une société de données a compté plus de 7 milliards $.
+
+40
+00:02:47,866 --> 00:02:49,526
+Plus de 800 000 positions.
+
+41
+00:02:50,425 --> 00:02:52,483
+Aucune de ces ventes n'était une décision.
+
+42
+00:02:52,523 --> 00:02:54,561
+Chacune était une ligne franchie.
+
+43
+00:02:58,761 --> 00:03:00,586
+Les machines étaient les vendeurs rapides.
+
+44
+00:03:00,626 --> 00:03:02,239
+Les plus lents, c'étaient les entreprises.
+
+45
+00:03:02,279 --> 00:03:04,144
+Et ceux qui leur avaient prêté de l'argent.
+
+46
+00:03:04,844 --> 00:03:10,386
+Fin novembre, Trump Media a emprunté 450 millions $ en gageant son Bitcoin.
+
+47
+00:03:10,426 --> 00:03:14,792
+250 millions $ auprès de Coinbase. 200 millions $ auprès de Blockchain.com.
+
+48
+00:03:15,393 --> 00:03:17,712
+Le bitcoin s'échangeait alors autour de 60 000 $.
+
+49
+00:03:18,312 --> 00:03:22,255
+Le prêt de Blockchain.com a démarré à 74 %. 74 cents de dette
+
+50
+00:03:22,295 --> 00:03:24,998
+pour chaque dollar de Bitcoin en garantie.
+
+51
+00:03:25,698 --> 00:03:28,868
+Le document déposé par l'entreprise prévoit la suite.
+
+52
+00:03:28,908 --> 00:03:33,722
+En cas d'appel de marge, elle a 12 heures pour ramener ce ratio à 74 %.
+
+53
+00:03:36,422 --> 00:03:39,567
+Et à 87 %, le prêteur peut vendre le Bitcoin.
+
+54
+00:03:40,367 --> 00:03:42,872
+Vendredi soir, Reuters a rapporté,
+
+55
+00:03:42,912 --> 00:03:47,294
+citant une source, que l'appel de marge était arrivé. 25 millions $.
+
+56
+00:03:47,893 --> 00:03:49,152
+L'entreprise a envoyé l'argent.
+
+57
+00:03:50,052 --> 00:03:54,099
+Sur la blockchain, des portefeuilles liés à Trump Media ont déplacé
+
+58
+00:03:54,139 --> 00:03:56,637
+575 bitcoins. 150 sont allés sur Binance.
+
+59
+00:03:57,238 --> 00:03:58,918
+Déplacer des coins, ce n'est pas les vendre.
+
+60
+00:03:58,958 --> 00:04:00,783
+Rien de public ne montre une vente.
+
+61
+00:04:01,483 --> 00:04:04,493
+Mais le prêt avait 5 jours quand le premier appel est arrivé.
+
+62
+00:04:05,493 --> 00:04:10,309
+Strategy, l'entreprise de Michael Saylor, détient 852 500 bitcoins.
+
+63
+00:04:10,349 --> 00:04:13,280
+Elle les a payés environ 64 milliards $.
+
+64
+00:04:13,880 --> 00:04:17,580
+Sur le papier, elle perd aujourd'hui plus de 25 milliards $.
+
+65
+00:04:18,380 --> 00:04:20,079
+Rien ne l'oblige à vendre.
+
+66
+00:04:20,119 --> 00:04:24,426
+Mais cette année, elle a déjà vendu environ 430 millions $ de Bitcoin,
+
+67
+00:04:24,466 --> 00:04:27,476
+pour payer des dividendes et racheter ses propres actions.
+
+68
+00:04:28,276 --> 00:04:31,775
+À Tokyo, le 4 décembre, Metaplanet a réécrit ses règles.
+
+69
+00:04:31,815 --> 00:04:35,182
+Elle peut désormais vendre environ 15 % de son Bitcoin, par étapes.
+
+70
+00:04:35,222 --> 00:04:39,416
+Et elle a abandonné son objectif de 100 000 coins d'ici la fin de l'année.
+
+71
+00:04:40,216 --> 00:04:43,343
+Un prêteur, Maple Finance, a dit à CoinDesk que des appels
+
+72
+00:04:43,383 --> 00:04:45,292
+de marge partaient à ce moment même.
+
+73
+00:04:45,332 --> 00:04:47,342
+Vers des emprunteurs de tout le secteur.
+
+74
+00:04:51,142 --> 00:04:54,439
+Le troisième vendeur n'a eu besoin d'aucun appel de marge. Seulement de ses clients.
+
+75
+00:04:55,139 --> 00:04:58,171
+Quand des investisseurs retirent de l'argent d'un fonds spot Bitcoin,
+
+76
+00:04:58,211 --> 00:05:00,587
+le fonds doit vendre du Bitcoin pour les payer.
+
+77
+00:05:01,287 --> 00:05:05,705
+Jeudi, les fonds spot Bitcoin américains ont perdu 715 millions $.
+
+78
+00:05:05,745 --> 00:05:08,345
+Le plus en une seule journée depuis mai.
+
+79
+00:05:09,045 --> 00:05:11,586
+Vendredi, encore 535 millions $.
+
+80
+00:05:11,626 --> 00:05:15,176
+Presque tout venant d'un seul fonds. Celui de BlackRock.
+
+81
+00:05:15,876 --> 00:05:22,288
+Ce jour-là, des traqueurs on-chain ont vu BlackRock déplacer 8 057 bitcoins vers Coinbase Prime.
+
+82
+00:05:22,328 --> 00:05:23,880
+Environ 418 millions $.
+
+83
+00:05:24,579 --> 00:05:27,291
+C'est en général ainsi qu'un fonds vend.
+
+84
+00:05:27,331 --> 00:05:29,577
+Mais le transfert seul ne le prouve pas.
+
+85
+00:05:30,477 --> 00:05:36,200
+Standard Chartered a abaissé son objectif de fin d'année pour le Bitcoin. De 100 000 $ à 60 000 $.
+
+86
+00:05:39,800 --> 00:05:43,128
+Et puis il y avait ceux qui n'avaient ni prêteur ni clients.
+
+87
+00:05:43,168 --> 00:05:44,549
+Juste un prix sur un écran.
+
+88
+00:05:45,349 --> 00:05:51,927
+Un portefeuille a acheté 502 bitcoins près du plus bas de 2022. À environ 15 400 $ pièce.
+
+89
+00:05:52,627 --> 00:05:56,292
+À un moment, il affichait un gain d'environ 55 millions $.
+
+90
+00:05:56,992 --> 00:06:01,442
+Vendredi, avec le bitcoin autour de 40 000 $, il a envoyé chaque coin sur Binance.
+
+91
+00:06:02,342 --> 00:06:04,984
+Il avait acheté un plus bas. Et a lâché près du suivant.
+
+92
+00:06:05,984 --> 00:06:09,828
+Chaque vendeur jusqu'ici avait une raison qu'il ne contrôlait pas. Sauf un groupe.
+
+93
+00:06:09,868 --> 00:06:12,263
+Ceux qui disent à tous les autres quoi faire.
+
+94
+00:06:16,463 --> 00:06:20,839
+Pendant des mois, certaines des plus grandes voix de la crypto avaient dit la même chose. Tenez.
+
+95
+00:06:21,739 --> 00:06:25,379
+Willy Woo est l'un des analystes on-chain les plus connus.
+
+96
+00:06:25,419 --> 00:06:30,657
+Le 16 septembre, avec le bitcoin autour de 75 000 $, il a écrit que le plus bas était atteint.
+
+97
+00:06:30,697 --> 00:06:32,155
+Avec 90 % de probabilité.
+
+98
+00:06:32,955 --> 00:06:36,554
+Le 5 décembre, l'investisseur Marc van der Chijs a écrit que Woo
+
+99
+00:06:36,594 --> 00:06:38,821
+avait envoyé une mise à jour à ses abonnés.
+
+100
+00:06:38,861 --> 00:06:40,969
+Qu'il avait vendu 80 % de son Bitcoin.
+
+101
+00:06:41,009 --> 00:06:43,813
+À cause de ce que l'AI s'apprête à faire au monde.
+
+102
+00:06:44,613 --> 00:06:48,679
+À la date de réalisation de cette vidéo, Woo n'a pas confirmé publiquement cette vente.
+
+103
+00:06:49,579 --> 00:06:51,293
+Ki Young Ju dirige CryptoQuant.
+
+104
+00:06:51,333 --> 00:06:55,285
+Le 4 décembre, il a écrit que certains avaient acheté du Bitcoin sur la foi
+
+105
+00:06:55,325 --> 00:06:59,075
+de ses prévisions haussières et étaient maintenant en perte. Et il s'est excusé.
+
+106
+00:06:59,775 --> 00:07:03,788
+Dans le même message, il a écrit que le marché haussier n'était pas annulé. Seulement retardé.
+
+107
+00:07:04,689 --> 00:07:07,262
+Puis il y a l'investisseur connu sous le nom de British HODL.
+
+108
+00:07:07,302 --> 00:07:10,836
+Le 1er décembre, il a écrit qu'il avait sorti tout son Bitcoin de
+
+109
+00:07:10,876 --> 00:07:14,609
+ses propres portefeuilles pour le placer dans deux des grands fonds. Il a parlé de soulagement.
+
+110
+00:07:15,308 --> 00:07:17,753
+Deux jours plus tard, le matin du krach,
+
+111
+00:07:17,793 --> 00:07:20,730
+il a écrit qu'il avait vendu à peu près 0 % de son Bitcoin.
+
+112
+00:07:21,430 --> 00:07:25,295
+Le soir même, il a publié une vidéo. Son titre : « Sold my Bitcoin. »
+
+113
+00:07:26,195 --> 00:07:28,070
+Beaucoup n'ont lu que le titre.
+
+114
+00:07:28,110 --> 00:07:30,523
+Mais ses propres messages racontent autre chose.
+
+115
+00:07:30,563 --> 00:07:34,034
+Un changement de qui garde ses coins. Pas une sortie du Bitcoin.
+
+116
+00:07:34,934 --> 00:07:37,728
+Thomas Kralow trade devant un large public.
+
+117
+00:07:37,768 --> 00:07:40,959
+Vendredi, il a écrit que le Bitcoin allait lui coûter son mariage.
+
+118
+00:07:40,999 --> 00:07:43,776
+Et qu'il ajoutait 1,6 million $ à sa position.
+
+119
+00:07:44,476 --> 00:07:48,104
+Quelques heures plus tard, un clip a circulé, semblant montrer une position de 6,6 millions $
+
+120
+00:07:48,144 --> 00:07:50,265
+à lui en train d'être liquidée.
+
+121
+00:07:50,305 --> 00:07:52,794
+Il a été vu plus de 300 000 fois.
+
+122
+00:07:53,493 --> 00:07:56,922
+D'autres ont affirmé qu'il s'agissait d'un compte démo, ou de sa propre plateforme.
+
+123
+00:07:56,962 --> 00:08:01,203
+À la date de réalisation de cette vidéo, aucune des deux affirmations n'a été démontrée.
+
+124
+00:08:02,104 --> 00:08:07,474
+Et Ran Neuner, le fondateur de Crypto Banter, pariait sur la baisse.
+
+125
+00:08:07,514 --> 00:08:11,769
+Le 5 décembre, il a écrit : « Shorts closed $43,500. Now long. »
+
+126
+00:08:16,269 --> 00:08:17,918
+Alors, qui a vendu du Bitcoin cette semaine ?
+
+127
+00:08:18,818 --> 00:08:23,258
+Des machines qui ferment un pari quand une ligne est franchie. Des prêteurs avec une horloge de 12 heures.
+
+128
+00:08:23,298 --> 00:08:25,073
+Des fonds qui remboursent leurs clients.
+
+129
+00:08:25,113 --> 00:08:27,495
+Et des gens qui ont acheté ces 2 dernières années.
+
+130
+00:08:28,295 --> 00:08:32,384
+Certaines des voix les plus fortes leur avaient dit à tous de tenir. L'une s'est excusée.
+
+131
+00:08:32,424 --> 00:08:35,159
+Une autre a été mal lue. Une autre pariait contre eux.
+
+132
+00:08:36,059 --> 00:08:38,408
+Et pendant qu'ils vendaient, quelqu'un achetait.
+
+133
+00:08:38,448 --> 00:08:42,349
+CryptoQuant a compté plus de 120 000 bitcoins ajoutés par les plus gros
+
+134
+00:08:42,389 --> 00:08:45,733
+portefeuilles, entre fin septembre et fin novembre.
+
+135
+00:08:46,533 --> 00:08:50,250
+D'autres données montrent de gros détenteurs en train de vendre. Les chiffres ne concordent pas.
+
+136
+00:08:50,290 --> 00:08:53,665
+À la date de réalisation de cette vidéo, personne ne sait qui a raison.
+
+137
+00:08:54,564 --> 00:08:58,120
+Chaque prix en dessous de celui-ci a ses propres prêts, et ses propres lignes.
+
+138
+00:08:58,160 --> 00:09:00,801
+Plus il descend, plus il en atteint.
+
+139
+00:09:01,801 --> 00:09:05,788
+Vendredi soir. 35 minutes. Presque personne n'a choisi de vendre.
+
+140
+00:09:06,789 --> 00:09:09,162
+La question, maintenant, c'est qui sera forcé ensuite.
+
+141
+00:09:10,362 --> 00:09:11,549
+Ici Siphon Files.

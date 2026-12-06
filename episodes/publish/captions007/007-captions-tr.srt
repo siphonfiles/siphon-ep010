@@ -1,0 +1,563 @@
+1
+00:00:01,200 --> 00:00:07,063
+Cuma gecesi. 4 Aralık. Bitcoin 47.500 $ civarında işlem görüyor.
+
+2
+00:00:07,963 --> 00:00:11,231
+35 dakika sonra 42.000 $'ın altında.
+
+3
+00:00:13,731 --> 00:00:16,945
+Bir saat içinde 2 milyar $'dan fazla bahis kapatılıyor.
+
+4
+00:00:16,985 --> 00:00:18,950
+Bahsi yapanlar tarafından değil.
+
+5
+00:00:19,850 --> 00:00:22,173
+O saatte neredeyse hiç kimse satmayı seçmedi.
+
+6
+00:00:22,872 --> 00:00:23,611
+Zorlandılar.
+
+7
+00:00:24,512 --> 00:00:29,141
+Kredilerle. Fonlarla. Bir fiyat aşıldığında kendiliğinden satan makinelerle.
+
+8
+00:00:29,941 --> 00:00:32,992
+Bu, bu hafta Bitcoin satmaya kimin zorlandığının hikâyesi.
+
+9
+00:00:33,032 --> 00:00:35,425
+Ve herkese elde tutun diyen insanların.
+
+10
+00:00:41,675 --> 00:00:45,204
+Buradaki her şey 5 Aralık 2026 itibarıyladır.
+
+11
+00:00:49,203 --> 00:00:51,030
+Korku bir uyarıyla başladı.
+
+12
+00:00:51,070 --> 00:00:54,514
+2 Aralık'ta ABD'nin siber ajansları, AI laboratuvarlarının
+
+13
+00:00:54,554 --> 00:00:58,225
+kriptografide yeni bir şey bulduğunu söyledi. Ne olduğunu söylemediler.
+
+14
+00:00:58,926 --> 00:01:00,682
+Korku insanlara satma isteği verir.
+
+15
+00:01:00,722 --> 00:01:03,444
+Ama korku tek başına bir fiyatı bu kadar hızlı hareket ettirmez.
+
+16
+00:01:04,044 --> 00:01:05,607
+Başka bir şey onları satmak zorunda bırakır.
+
+17
+00:01:06,506 --> 00:01:11,581
+3 Aralık Perşembe günü, yatırımcılar daha önce hiç görülmemiş bir ölçekte zararına sattı.
+
+18
+00:01:11,621 --> 00:01:16,042
+Glassnode tek bir günde yaklaşık 4 milyar $ gerçekleşmiş zarar saydı.
+
+19
+00:01:16,842 --> 00:01:19,735
+Eski rekor Haziran 2022'den 3,2 milyar $'dı.
+
+20
+00:01:19,775 --> 00:01:24,601
+Ve perşembe günkü zararların neredeyse tamamı son 2 yılda alınan coinlerden geldi.
+
+21
+00:01:25,501 --> 00:01:27,891
+Peki kim satıyordu? Makinelerle başlayalım.
+
+22
+00:01:31,891 --> 00:01:35,140
+Bitcoin işlemlerinin çoğu Bitcoin değil. Bitcoin üzerine bahisler.
+
+23
+00:01:35,180 --> 00:01:38,007
+Borç alınmış parayla işlem yapmanı sağlayan kontratlar.
+
+24
+00:01:38,607 --> 00:01:42,458
+10.000 $ koyarsın ve 100.000 $'ı kontrol edebilirsin.
+
+25
+00:01:43,059 --> 00:01:45,688
+Ama borsa bahsinin altına bir çizgi çeker.
+
+26
+00:01:45,728 --> 00:01:49,959
+Fiyat onu geçerse pozisyonun senin yerine kapatılır. Telefon yok.
+
+27
+00:01:50,000 --> 00:01:52,313
+İkinci şans yok. Buna likidasyon denir.
+
+28
+00:01:53,013 --> 00:01:56,916
+Ve yükselişe yapılan bir bahis likide edildiğinde, borsa satar.
+
+29
+00:01:57,516 --> 00:02:01,208
+Yani kapanan her pozisyon fiyatı daha aşağı iter. Bir sonraki çizgiye doğru.
+
+30
+00:02:01,248 --> 00:02:03,008
+Daha fazla pozisyonun beklediği yere.
+
+31
+00:02:03,808 --> 00:02:06,997
+Cuma öğleden sonra, Bitcoin 50.000 $'ın altına düşerken,
+
+32
+00:02:07,037 --> 00:02:10,875
+yaklaşık 5 dakikada yaklaşık 1 milyar $'lık pozisyon kapatıldı.
+
+33
+00:02:11,675 --> 00:02:13,019
+Sonra gece geldi.
+
+34
+00:02:13,059 --> 00:02:17,628
+47.000 $ ile 42.000 $ arasında çizgiler birbirine çok yakındı.
+
+35
+00:02:18,328 --> 00:02:24,821
+Tek bir saatte 2,36 milyar $'lık bahis likide edildi. 448.000 trader.
+
+36
+00:02:27,321 --> 00:02:35,152
+En büyük tek emir Binance'te 52 milyon $'lık bir bahisti. 43.162 $'dan kapatıldı.
+
+37
+00:02:35,852 --> 00:02:39,892
+Kendi blockchain'i üzerinde çalışan bir işlem platformu olan Hyperliquid'de,
+
+38
+00:02:39,932 --> 00:02:42,545
+2 günde 53.000 cüzdan likide edildi.
+
+39
+00:02:43,245 --> 00:02:47,826
+O 2 günde bir veri şirketi 7 milyar $'dan fazlasını saydı.
+
+40
+00:02:47,866 --> 00:02:49,526
+800.000'den fazla pozisyon.
+
+41
+00:02:50,425 --> 00:02:52,483
+Bu satışların hiçbiri bir karar değildi.
+
+42
+00:02:52,523 --> 00:02:54,561
+Her biri aşılan bir çizgiydi.
+
+43
+00:02:58,761 --> 00:03:00,586
+Makineler hızlı satıcılardı.
+
+44
+00:03:00,626 --> 00:03:02,239
+Daha yavaş olanlar şirketlerdi.
+
+45
+00:03:02,279 --> 00:03:04,144
+Ve onlara borç verenler.
+
+46
+00:03:04,844 --> 00:03:10,386
+Kasım sonunda Trump Media, Bitcoin'ini teminat göstererek 450 milyon $ borç aldı.
+
+47
+00:03:10,426 --> 00:03:14,792
+Coinbase'den 250 milyon $. Blockchain.com'dan 200 milyon $.
+
+48
+00:03:15,393 --> 00:03:17,712
+Bitcoin 60.000 $ civarında işlem görüyordu.
+
+49
+00:03:18,312 --> 00:03:22,255
+Blockchain.com kredisi %74'ten başladı. Arkasındaki her bir dolarlık Bitcoin için
+
+50
+00:03:22,295 --> 00:03:24,998
+74 sent borç.
+
+51
+00:03:25,698 --> 00:03:28,868
+Şirketin bildirimi sonrasında ne olacağını anlatıyor.
+
+52
+00:03:28,908 --> 00:03:33,722
+Teminat çağrısı gelirse, bu oranı yeniden %74'e indirmek için 12 saati var.
+
+53
+00:03:36,422 --> 00:03:39,567
+Ve %87'de borç veren Bitcoin'i satabilir.
+
+54
+00:03:40,367 --> 00:03:42,872
+Cuma akşamı Reuters,
+
+55
+00:03:42,912 --> 00:03:47,294
+tek bir kaynağa dayanarak, teminat çağrısının geldiğini bildirdi. 25 milyon $.
+
+56
+00:03:47,893 --> 00:03:49,152
+Şirket parayı gönderdi.
+
+57
+00:03:50,052 --> 00:03:54,099
+Blockchain'de Trump Media ile bağlantılı cüzdanlar
+
+58
+00:03:54,139 --> 00:03:56,637
+575 bitcoin taşıdı. 150'si Binance'e gitti.
+
+59
+00:03:57,238 --> 00:03:58,918
+Coin taşımak onları satmak değildir.
+
+60
+00:03:58,958 --> 00:04:00,783
+Kamuya açık hiçbir kayıt bir satış göstermiyor.
+
+61
+00:04:01,483 --> 00:04:04,493
+Ama ilk çağrı geldiğinde kredi 5 günlüktü.
+
+62
+00:04:05,493 --> 00:04:10,309
+Michael Saylor'ın şirketi Strategy, 852.500 bitcoin tutuyor.
+
+63
+00:04:10,349 --> 00:04:13,280
+Bunlar için yaklaşık 64 milyar $ ödedi.
+
+64
+00:04:13,880 --> 00:04:17,580
+Kâğıt üzerinde şu an 25 milyar $'dan fazla zararda.
+
+65
+00:04:18,380 --> 00:04:20,079
+Hiçbir şey onu satmaya zorlamıyor.
+
+66
+00:04:20,119 --> 00:04:24,426
+Ama bu yıl temettü ödemek ve kendi hisselerini geri almak için
+
+67
+00:04:24,466 --> 00:04:27,476
+şimdiden yaklaşık 430 milyon $'lık Bitcoin sattı.
+
+68
+00:04:28,276 --> 00:04:31,775
+Tokyo'da, 4 Aralık'ta Metaplanet kurallarını yeniden yazdı.
+
+69
+00:04:31,815 --> 00:04:35,182
+Artık Bitcoin'inin yaklaşık %15'ini aşamalı olarak satabilir.
+
+70
+00:04:35,222 --> 00:04:39,416
+Ve yıl sonuna kadar 100.000 coin hedefinden vazgeçti.
+
+71
+00:04:40,216 --> 00:04:43,343
+Bir borç veren, Maple Finance, CoinDesk'e teminat
+
+72
+00:04:43,383 --> 00:04:45,292
+çağrılarının tam o anda gönderildiğini söyledi.
+
+73
+00:04:45,332 --> 00:04:47,342
+Sektörün her yerindeki borçlulara.
+
+74
+00:04:51,142 --> 00:04:54,439
+Üçüncü satıcının teminat çağrısına ihtiyacı yoktu. Sadece müşterilerine.
+
+75
+00:04:55,139 --> 00:04:58,171
+Yatırımcılar spot Bitcoin fonundan para çektiğinde,
+
+76
+00:04:58,211 --> 00:05:00,587
+fon onlara ödemek için Bitcoin satmak zorundadır.
+
+77
+00:05:01,287 --> 00:05:05,705
+Perşembe günü ABD'nin spot Bitcoin fonları 715 milyon $ kaybetti.
+
+78
+00:05:05,745 --> 00:05:08,345
+Mayıs'tan bu yana tek günde görülen en büyük rakam.
+
+79
+00:05:09,045 --> 00:05:11,586
+Cuma günü bir 535 milyon $ daha.
+
+80
+00:05:11,626 --> 00:05:15,176
+Neredeyse tamamı tek bir fondan. BlackRock'unkinden.
+
+81
+00:05:15,876 --> 00:05:22,288
+O gün on-chain takipçiler BlackRock'un Coinbase Prime'a 8.057 bitcoin taşıdığını gördü.
+
+82
+00:05:22,328 --> 00:05:23,880
+Yaklaşık 418 milyon $.
+
+83
+00:05:24,579 --> 00:05:27,291
+Bir fon genellikle böyle bir transferle satar.
+
+84
+00:05:27,331 --> 00:05:29,577
+Ama transfer tek başına bunu kanıtlamaz.
+
+85
+00:05:30,477 --> 00:05:36,200
+Standard Chartered, Bitcoin için yıl sonu hedefini düşürdü. 100.000 $'dan 60.000 $'a.
+
+86
+00:05:39,800 --> 00:05:43,128
+Ve sonra ne borç vereni ne müşterisi olan insanlar vardı.
+
+87
+00:05:43,168 --> 00:05:44,549
+Sadece ekranda bir fiyat.
+
+88
+00:05:45,349 --> 00:05:51,927
+Bir cüzdan 2022'nin dibine yakın 502 bitcoin aldı. Tanesi yaklaşık 15.400 $'dan.
+
+89
+00:05:52,627 --> 00:05:56,292
+Bir noktada yaklaşık 55 milyon $ kârdaydı.
+
+90
+00:05:56,992 --> 00:06:01,442
+Cuma günü, Bitcoin 40.000 $ civarındayken, her bir coin'i Binance'e gönderdi.
+
+91
+00:06:02,342 --> 00:06:04,984
+Bir dipten aldı. Ve bir sonrakine yakın bıraktı.
+
+92
+00:06:05,984 --> 00:06:09,828
+Şimdiye kadarki her satıcının kontrol edemediği bir nedeni vardı. Bir grup hariç.
+
+93
+00:06:09,868 --> 00:06:12,263
+Herkese ne yapması gerektiğini söyleyen insanlar.
+
+94
+00:06:16,463 --> 00:06:20,839
+Aylarca kriptonun en büyük seslerinden bazıları aynı şeyi söylemişti. Elde tutun.
+
+95
+00:06:21,739 --> 00:06:25,379
+Willy Woo en tanınmış on-chain analistlerinden biri.
+
+96
+00:06:25,419 --> 00:06:30,657
+16 Eylül'de, Bitcoin 75.000 $ civarındayken, dibin görüldüğünü yazdı.
+
+97
+00:06:30,697 --> 00:06:32,155
+%90 olasılıkla.
+
+98
+00:06:32,955 --> 00:06:36,554
+5 Aralık'ta yatırımcı Marc van der Chijs, Woo'nun
+
+99
+00:06:36,594 --> 00:06:38,821
+abonelerine bir güncelleme gönderdiğini yazdı.
+
+100
+00:06:38,861 --> 00:06:40,969
+Bitcoin'inin %80'ini sattığını.
+
+101
+00:06:41,009 --> 00:06:43,813
+AI'ın dünyaya yapmak üzere olduğu şey yüzünden.
+
+102
+00:06:44,613 --> 00:06:48,679
+Bu videonun yapıldığı tarih itibarıyla Woo bu satışı kamuoyu önünde doğrulamadı.
+
+103
+00:06:49,579 --> 00:06:51,293
+Ki Young Ju, CryptoQuant'ı yönetiyor.
+
+104
+00:06:51,333 --> 00:06:55,285
+4 Aralık'ta, bazı insanların onun boğa piyasası
+
+105
+00:06:55,325 --> 00:06:59,075
+tahminlerine güvenerek Bitcoin aldığını ve şimdi zararda olduklarını yazdı. Ve özür diledi.
+
+106
+00:06:59,775 --> 00:07:03,788
+Aynı paylaşımda boğa piyasasının iptal edilmediğini yazdı. Sadece ertelendi.
+
+107
+00:07:04,689 --> 00:07:07,262
+Sonra British HODL olarak bilinen yatırımcı var.
+
+108
+00:07:07,302 --> 00:07:10,836
+1 Aralık'ta tüm Bitcoin'ini kendi
+
+109
+00:07:10,876 --> 00:07:14,609
+cüzdanlarından çıkarıp büyük fonlardan ikisine taşıdığını yazdı. Buna rahatlama dedi.
+
+110
+00:07:15,308 --> 00:07:17,753
+İki gün sonra, çöküşün sabahında,
+
+111
+00:07:17,793 --> 00:07:20,730
+Bitcoin'inin yaklaşık %0'ını sattığını yazdı.
+
+112
+00:07:21,430 --> 00:07:25,295
+O akşam bir video paylaştı. Başlığı: "Sold my Bitcoin."
+
+113
+00:07:26,195 --> 00:07:28,070
+Pek çok kişi sadece başlığı okudu.
+
+114
+00:07:28,110 --> 00:07:30,523
+Ama kendi paylaşımları başka bir hikâye anlatıyor.
+
+115
+00:07:30,563 --> 00:07:34,034
+Coin'lerini kimin tuttuğunda bir değişiklik. Bitcoin'den çıkış değil.
+
+116
+00:07:34,934 --> 00:07:37,728
+Thomas Kralow büyük bir izleyici kitlesi önünde işlem yapıyor.
+
+117
+00:07:37,768 --> 00:07:40,959
+Cuma günü Bitcoin'in onu boşandıracağını paylaştı.
+
+118
+00:07:40,999 --> 00:07:43,776
+Ve işlemine 1,6 milyon $ eklediğini.
+
+119
+00:07:44,476 --> 00:07:48,104
+Saatler sonra, ona ait 6,6 milyon $'lık bir pozisyonun
+
+120
+00:07:48,144 --> 00:07:50,265
+likide edildiğini gösteriyor gibi görünen bir klip yayıldı.
+
+121
+00:07:50,305 --> 00:07:52,794
+300.000'den fazla kez izlendi.
+
+122
+00:07:53,493 --> 00:07:56,922
+Diğerleri bunun bir demo hesap ya da kendi platformu olduğunu iddia etti.
+
+123
+00:07:56,962 --> 00:08:01,203
+Bu videonun yapıldığı tarih itibarıyla iki iddiadan hiçbiri kanıtlanmadı.
+
+124
+00:08:02,104 --> 00:08:07,474
+Ve Crypto Banter'ın kurucusu Ran Neuner düşüşe oynuyordu.
+
+125
+00:08:07,514 --> 00:08:11,769
+5 Aralık'ta şunu yazdı: "Shorts closed $43,500. Now long."
+
+126
+00:08:16,269 --> 00:08:17,918
+Peki bu hafta Bitcoin'i kim sattı?
+
+127
+00:08:18,818 --> 00:08:23,258
+Bir çizgi aşıldığında bahsi kapatan makineler. 12 saatlik saati olan borç verenler.
+
+128
+00:08:23,298 --> 00:08:25,073
+Müşterilerine geri ödeme yapan fonlar.
+
+129
+00:08:25,113 --> 00:08:27,495
+Ve son 2 yılda alan insanlar.
+
+130
+00:08:28,295 --> 00:08:32,384
+En yüksek seslerden bazıları hepsine elde tutun demişti. Biri özür diledi.
+
+131
+00:08:32,424 --> 00:08:35,159
+Biri yanlış anlaşıldı. Biri onlara karşı oynuyordu.
+
+132
+00:08:36,059 --> 00:08:38,408
+Ve onlar satarken biri alıyordu.
+
+133
+00:08:38,448 --> 00:08:42,349
+CryptoQuant, en büyük cüzdanların eylül sonu ile kasım sonu arasında
+
+134
+00:08:42,389 --> 00:08:45,733
+120.000'den fazla bitcoin eklediğini saydı.
+
+135
+00:08:46,533 --> 00:08:50,250
+Başka veriler bazı büyük yatırımcıların sattığını gösteriyor. Rakamlar uyuşmuyor.
+
+136
+00:08:50,290 --> 00:08:53,665
+Bu videonun yapıldığı tarih itibarıyla kimin haklı olduğunu kimse bilmiyor.
+
+137
+00:08:54,564 --> 00:08:58,120
+Bunun altındaki her fiyatın kendi kredileri ve kendi çizgileri var.
+
+138
+00:08:58,160 --> 00:09:00,801
+Ne kadar düşerse o kadar çoğuna ulaşır.
+
+139
+00:09:01,801 --> 00:09:05,788
+Cuma gecesi. 35 dakika. Neredeyse hiç kimse satmayı seçmedi.
+
+140
+00:09:06,789 --> 00:09:09,162
+Şimdi soru, sırada kimin zorlanacağı.
+
+141
+00:09:10,362 --> 00:09:11,549
+Burası Siphon Files.

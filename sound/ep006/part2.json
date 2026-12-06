@@ -1,0 +1,122 @@
+[
+ {
+  "id": "a20",
+  "text": "Every crash before this one hit something around Bitcoin. An exchange. A government. A fraud. This time, the fear was about the maths that guards every coin."
+ },
+ {
+  "id": "b1",
+  "text": "To spend a bitcoin, you sign with a private key. Anyone can check that signature against your public key."
+ },
+ {
+  "id": "b2",
+  "text": "Going from the private key to the public key is easy. Going back is believed to be impossible. Bitcoin's security rests on that one-way door."
+ },
+ {
+  "id": "b3",
+  "text": "For years, the threat to that door had one name. Quantum computers. Machines that don't yet exist at the size needed."
+ },
+ {
+  "id": "b4",
+  "text": "In the autumn of twenty twenty-six, a second name appeared. AI."
+ },
+ {
+  "id": "b5",
+  "text": "In November, Anthropic and OpenAI each published a claimed proof of a problem mathematicians had worked on since the nineteen seventies."
+ },
+ {
+  "id": "b6",
+  "text": "On November the twenty-fifth, the computer scientist Scott Aaronson wrote that he was virtually certain the AI labs were sitting on bombshells. In cryptography."
+ },
+ {
+  "id": "b7",
+  "text": "Two days later, the investor Chamath Palihapitiya, who once predicted a million-dollar Bitcoin, asked in an essay whether it would inevitably go to zero."
+ },
+ {
+  "id": "b8",
+  "text": "Adam Back, whose work is cited in the Bitcoin white paper, answered in six words."
+ },
+ {
+  "id": "b9",
+  "text": "On November the thirtieth, Anthropic published four papers. A theoretical attack on the maths behind the new post-quantum standards."
+ },
+ {
+  "id": "b10",
+  "text": "In its own words, the results do not have practical, real-world consequences for today's security systems."
+ },
+ {
+  "id": "b11",
+  "text": "Almost nobody quoted that sentence."
+ },
+ {
+  "id": "c1",
+  "text": "December the second. The NSA, CISA and the White House's cyber office publish a joint statement."
+ },
+ {
+  "id": "c2",
+  "text": "American AI companies, it says, have disclosed discoveries that impact the security of some cryptography currently in use."
+ },
+ {
+  "id": "c3",
+  "text": "It names no algorithm. And it adds that these advances do not present an immediate and widespread threat."
+ },
+ {
+  "id": "c4",
+  "text": "The NSA tells the owners of national security systems to move to post-quantum cryptography. Immediately."
+ },
+ {
+  "id": "c5",
+  "text": "Eight of the biggest technology companies back the guidance in a joint statement."
+ },
+ {
+  "id": "c6",
+  "text": "That evening, California time, Cloudflare's chief executive, Matthew Prince, starts answering questions on X."
+ },
+ {
+  "id": "c7",
+  "text": "Asked whether AI had cracked RSA, the encryption behind the padlock in your browser, he replies: there are things worse than that. He later deleted it."
+ },
+ {
+  "id": "c8",
+  "text": "Then he writes: do not ignore this. Yes, we were briefed on something. Yes, it's a big deal."
+ },
+ {
+  "id": "c9",
+  "text": "Asked which systems were affected, he wrote: assume anything that uses RSA or elliptic curve cryptography."
+ },
+ {
+  "id": "c10",
+  "text": "Bitcoin's signatures use elliptic curves."
+ },
+ {
+  "id": "d1",
+  "text": "Thursday, December the third. Bitcoin falls as much as fourteen percent, to about fifty thousand eight hundred dollars."
+ },
+ {
+  "id": "d2",
+  "text": "Bit Paine, a well-known Bitcoin advocate, writes that he has sold roughly half of his bitcoin. He says he feels morally obligated to tell his followers."
+ },
+ {
+  "id": "d3",
+  "text": "Minutes later, Hunter Beast replies."
+ },
+ {
+  "id": "d4",
+  "text": "He is a co-author of BIP three-sixty. The proposal written to protect Bitcoin from exactly this kind of attack."
+ },
+ {
+  "id": "d5",
+  "text": "I'll be honest, he writes. I just sold also. I live on bitcoin, and I can't risk the volatility."
+ },
+ {
+  "id": "d6",
+  "text": "Two days later, he added that he had no secret information. Markets are irrational, he wrote, and his bills are priced in dollars."
+ },
+ {
+  "id": "d7",
+  "text": "On the blockchain, something else starts to move. Coins mined in Bitcoin's earliest days. Untouched for about seventeen years."
+ },
+ {
+  "id": "d8",
+  "text": "Their owners shift them to addresses that keep the public key hidden. Nearly three thousand coins in a day, by Hunter Beast's count. Why now, he asks."
+ }
+]

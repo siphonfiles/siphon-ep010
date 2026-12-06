@@ -1,0 +1,39 @@
+Friday night, 4 December 2026: Bitcoin went from about $47,500 to under $42,000 in roughly 35 minutes. In one hour, more than $2 billion of bets were closed. Almost nobody in that hour chose to sell.
+
+This video follows the forced sellers: the liquidation machines on the exchanges, the companies with Bitcoin-backed loans (Trump Media, Strategy, Metaplanet) and their lenders, the spot Bitcoin funds paying back their clients, and the holders who bought in the last two years. Then it looks at what the loudest voices on X said before and during the fall, using only their own posts.
+
+STATUS AS OF 5 DECEMBER 2026 (the date this video was made): Trump Media's wallets moved coins, but nothing on the record shows a sale. Willy Woo has not publicly confirmed the reported sale of 80% of his bitcoin. The claims about Thomas Kralow's liquidation clip (demo account / own platform) have not been shown either way. On-chain data on whether large holders were buying or selling disagree. If any of this changes, we will update this description.
+
+This is not financial advice. Nothing here is a recommendation to buy, sell or hold anything.
+
+AI tools helped create this video (narration voice, graphics and research support).
+
+CHAPTERS
+0:00 Friday night
+0:48 The spark
+1:30 The machines
+2:56 The loans
+4:49 The funds
+5:38 One wallet
+6:14 The voices
+8:14 Who will be forced next?
+
+SOURCES
+[S1] Bitcoin price, 4–5 December 2026: CoinDesk; Bitstamp and Coinbase market data
+[S2] Glassnode, realised losses on 3 December 2026 (~$4B, previous record ~$3.2B, June 2022)
+[S3] CoinGlass liquidation data, 4–5 December 2026 (one-hour total $2.36B, 448,000 traders; largest single liquidation, Binance BTCUSDT)
+[S4] Hyperliquid liquidations (53,663 wallets) and two-day totals (more than $7B, 800,000+ positions, Alphractal), 3–4 December 2026
+[S5] Trump Media & Technology Group, SEC Form 8-K, 1 December 2026 (Coinbase and Blockchain.com loans, 74% initial LTV, 12-hour cure, 87% liquidation threshold)
+[S6] Reuters, Trump Media met a $25 million margin call, 4 December 2026 (citing one source)
+[S7] Arkham Intelligence, wallets linked to Trump Media, 4 December 2026
+[S8] Strategy (MSTR), SEC filings and holdings disclosures, 2026
+[S9] Metaplanet, revised capital allocation policy, 4 December 2026
+[S10] CoinDesk, Maple Finance on margin calls, 4–5 December 2026
+[S11] Farside Investors, US spot Bitcoin ETF flows, 3–4 December 2026
+[S12] Lookonchain, BlackRock transfer of 8,057 BTC to Coinbase Prime, 4 December 2026
+[S13] Standard Chartered, Bitcoin year-end target cut to $60,000, December 2026
+[S14] CryptoQuant (wallets with 1,000–10,000 BTC, 30 September – 21 November 2026); Glassnode and other on-chain data; Bitcoin.com News (the 502 BTC wallet)
+[S15] Posts on X: Willy Woo x.com/willywoo/status/2100120751575843170 · Marc van der Chijs x.com/marcvanderchijs/status/2129056748950741266 · Ki Young Ju x.com/ki_young_ju/status/2128956280018546798 · British HODL x.com/BritishHodl/status/2127721748258844821, x.com/BritishHodl/status/2128393407772975386, x.com/BritishHodl/status/2128563845878972459 · Thomas Kralow x.com/TKralow/status/2128947011970089217 · Ran Neuner x.com/cryptomanran/status/2129229955477201080
+[S16] ONCD, NSA and CISA, joint statement on cryptography, 2 December 2026
+
+#Bitcoin #Crypto #BitcoinCrash #Liquidations #BTC

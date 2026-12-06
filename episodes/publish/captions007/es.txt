@@ -1,0 +1,141 @@
+Viernes por la noche. 4 de diciembre. Bitcoin cotiza cerca de 47.500 $.
+35 minutos después, está por debajo de 42.000 $.
+En una hora, se cierran apuestas por más de 2.000 millones $.
+No las cierran quienes las hicieron.
+Casi nadie en esa hora eligió vender.
+Fueron obligados.
+Por préstamos. Por fondos. Por máquinas que venden solas cuando se cruza un precio.
+Esta es la historia de quién fue obligado a vender Bitcoin esta semana.
+Y de las personas que le habían dicho a todos que aguantaran.
+Todo lo que aquí se cuenta es a fecha de 5 de diciembre de 2026.
+El miedo empezó con una advertencia.
+El 2 de diciembre, las agencias cibernéticas de EE. UU. dijeron que los laboratorios de AI
+habían encontrado algo nuevo en criptografía. No dijeron qué.
+El miedo hace que la gente quiera vender.
+Pero el miedo por sí solo no mueve un precio tan rápido.
+Algo más los obliga a hacerlo.
+El jueves 3 de diciembre, los tenedores vendieron con pérdidas a una escala nunca registrada.
+Glassnode contó unos 4.000 millones $ en pérdidas realizadas en un solo día.
+El récord anterior era de 3.200 millones $, de junio de 2022.
+Y casi todas las pérdidas del jueves vinieron de monedas compradas en los últimos 2 años.
+Entonces, ¿quién vendía? Empecemos por las máquinas.
+La mayor parte del trading de Bitcoin no es Bitcoin. Son apuestas sobre Bitcoin.
+Contratos que te permiten operar con dinero prestado.
+Pones 10.000 $ y puedes controlar 100.000 $.
+Pero el exchange traza una línea bajo tu apuesta.
+Si el precio la cruza, tu posición se cierra sola. Sin llamada.
+Sin segunda oportunidad. Eso es una liquidación.
+Y cuando se liquida una apuesta al alza, el exchange vende.
+Así que cada posición cerrada empuja el precio más abajo. Hacia la siguiente línea.
+Donde esperan más posiciones.
+El viernes por la tarde, cuando Bitcoin cayó por debajo de 50.000 $,
+se cerraron posiciones por unos 1.000 millones $ en unos 5 minutos.
+Luego llegó la noche.
+Entre 47.000 $ y 42.000 $, las líneas estaban muy juntas.
+En una sola hora, se liquidaron apuestas por 2.360 millones $. 448.000 traders.
+La mayor orden fue una apuesta de 52 millones $ en Binance. Cerrada a 43.162 $.
+En Hyperliquid, una plataforma de trading que funciona en su propia blockchain,
+53.000 carteras fueron liquidadas en 2 días.
+En esos 2 días, una empresa de datos contó más de 7.000 millones $.
+Más de 800.000 posiciones.
+Ninguna de esas ventas fue una decisión.
+Cada una fue una línea cruzada.
+Las máquinas fueron los vendedores rápidos.
+Los más lentos fueron las empresas.
+Y quienes les prestaron dinero.
+A finales de noviembre, Trump Media pidió prestados 450 millones $ con su Bitcoin como garantía.
+250 millones $ de Coinbase. 200 millones $ de Blockchain.com.
+Bitcoin cotizaba cerca de 60.000 $.
+El préstamo de Blockchain.com empezó en el 74%. 74 centavos de deuda
+por cada dólar de Bitcoin que lo respalda.
+El documento de la empresa explica qué pasa después.
+Si llega un margin call, tiene 12 horas para devolver esa ratio al 74%.
+Y al 87%, el prestamista puede vender el Bitcoin.
+El viernes por la noche, Reuters informó,
+citando una fuente, que el margin call había llegado. 25 millones $.
+La empresa envió el dinero.
+En la blockchain, carteras vinculadas a Trump Media movieron
+575 bitcoin. 150 fueron a Binance.
+Mover monedas no es venderlas.
+Nada de lo que consta públicamente muestra una venta.
+Pero el préstamo tenía 5 días cuando llegó la primera llamada.
+Strategy, la empresa de Michael Saylor, tiene 852.500 bitcoin.
+Pagó unos 64.000 millones $ por ellos.
+Sobre el papel, ahora pierde más de 25.000 millones $.
+Nada la obliga a vender.
+Pero este año ya ha vendido Bitcoin por unos 430 millones $,
+para pagar dividendos y recomprar sus propias acciones.
+En Tokio, el 4 de diciembre, Metaplanet reescribió sus reglas.
+Ahora puede vender cerca del 15% de su Bitcoin, por etapas.
+Y abandonó su objetivo de 100.000 monedas para fin de año.
+Un prestamista, Maple Finance, dijo a CoinDesk que los margin
+calls se estaban enviando en ese mismo momento.
+A prestatarios de toda la industria.
+El tercer vendedor no necesitó ningún margin call. Solo a sus clientes.
+Cuando los inversores retiran dinero de un fondo spot de Bitcoin,
+el fondo tiene que vender Bitcoin para pagarles.
+El jueves, los fondos spot de Bitcoin de EE. UU. perdieron 715 millones $.
+Lo máximo en un solo día desde mayo.
+El viernes, otros 535 millones $.
+Casi todo de un solo fondo. El de BlackRock.
+Ese día, los rastreadores on-chain vieron a BlackRock mover 8.057 bitcoin a Coinbase Prime.
+Unos 418 millones $.
+Una transferencia así es como suele vender un fondo.
+Pero la transferencia por sí sola no lo demuestra.
+Standard Chartered recortó su objetivo de fin de año para Bitcoin. De 100.000 $ a 60.000 $.
+Y luego estaban las personas sin prestamista y sin clientes.
+Solo un precio en una pantalla.
+Una cartera compró 502 bitcoin cerca del mínimo de 2022. A unos 15.400 $ cada uno.
+En un momento dado, acumulaba una ganancia de unos 55 millones $.
+El viernes, con Bitcoin cerca de 40.000 $, envió cada moneda a Binance.
+Compró en un mínimo. Y soltó cerca del siguiente.
+Cada vendedor hasta ahora tenía un motivo que no podía controlar. Salvo un grupo.
+Las personas que le dicen a todos los demás qué hacer.
+Durante meses, algunas de las voces más grandes del crypto dijeron lo mismo. Aguantad.
+Willy Woo es uno de los analistas on-chain más conocidos.
+El 16 de septiembre, con Bitcoin cerca de 75.000 $, escribió que el mínimo ya había llegado.
+Con un 90% de probabilidad.
+El 5 de diciembre, el inversor Marc van der Chijs escribió que Woo
+había enviado una actualización a sus suscriptores.
+Que había vendido el 80% de su Bitcoin.
+Por lo que la AI está a punto de hacerle al mundo.
+A la fecha en que se hizo este video, Woo no ha confirmado públicamente esa venta.
+Ki Young Ju dirige CryptoQuant.
+El 4 de diciembre, escribió que algunas personas habían comprado Bitcoin por sus
+predicciones alcistas y ahora estaban en pérdidas. Y pidió disculpas.
+En la misma publicación, escribió que el mercado alcista no estaba cancelado. Solo retrasado.
+Luego está el inversor conocido como British HODL.
+El 1 de diciembre, escribió que había sacado todo su Bitcoin de
+sus propias carteras y lo había pasado a dos de los grandes fondos. Lo llamó un alivio.
+Dos días después, la mañana del desplome,
+escribió que había vendido aproximadamente el 0% de su Bitcoin.
+Esa noche publicó un video. Su título: «Sold my Bitcoin.»
+Mucha gente solo leyó el título.
+Pero sus propias publicaciones cuentan otra historia.
+Un cambio de quién guarda sus monedas. No una salida de Bitcoin.
+Thomas Kralow opera ante una gran audiencia.
+El viernes, publicó que Bitcoin le haría divorciarse.
+Y que estaba añadiendo 1,6 millones $ a su operación.
+Horas después, se difundió un clip que parecía mostrar una posición suya de 6,6 millones $
+siendo liquidada.
+Se vio más de 300.000 veces.
+Otros afirmaron que era una cuenta demo, o una plataforma propia.
+A la fecha en que se hizo este video, ninguna de las dos afirmaciones se ha demostrado.
+Y Ran Neuner, fundador de Crypto Banter, había apostado a la caída.
+El 5 de diciembre, escribió: «Shorts closed $43,500. Now long.»
+Entonces, ¿quién vendió Bitcoin esta semana?
+Máquinas que cierran una apuesta cuando se cruza una línea. Prestamistas con un reloj de 12 horas.
+Fondos que devuelven dinero a sus clientes.
+Y personas que compraron en los últimos 2 años.
+Algunas de las voces más fuertes les habían dicho a todos que aguantaran. Uno pidió disculpas.
+A otro lo leyeron mal. Otro había apostado en su contra.
+Y mientras ellos vendían, alguien compraba.
+CryptoQuant contó más de 120.000 bitcoin añadidos por las mayores
+carteras, entre finales de septiembre y finales de noviembre.
+Otros datos muestran a algunos grandes tenedores vendiendo. Las cifras no coinciden.
+A la fecha en que se hizo este video, nadie sabe quién tiene razón.
+Cada precio por debajo de este tiene sus propios préstamos, y sus propias líneas.
+Cuanto más baja, a más de ellos alcanza.
+Viernes por la noche. 35 minutos. Casi nadie eligió vender.
+La pregunta ahora es quién será el siguiente obligado.
+Esto es Siphon Files.

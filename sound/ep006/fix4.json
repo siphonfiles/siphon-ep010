@@ -1,0 +1,22 @@
+[
+ {
+  "id": "c10_s3",
+  "text": "Bitcoin signs every transaction with elliptic curves.",
+  "seed": 3
+ },
+ {
+  "id": "c10_s7",
+  "text": "Bitcoin signs every transaction with elliptic curves.",
+  "seed": 7
+ },
+ {
+  "id": "c10_s11",
+  "text": "Bitcoin signs every transaction with elliptic curves.",
+  "seed": 11
+ },
+ {
+  "id": "c10_s5",
+  "text": "Bitcoin signs every transaction with elliptic curves.",
+  "seed": 5
+ }
+]

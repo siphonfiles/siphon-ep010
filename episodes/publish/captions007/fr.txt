@@ -1,0 +1,141 @@
+Vendredi soir. 4 décembre. Le bitcoin s'échange autour de 47 500 $.
+35 minutes plus tard, il est sous les 42 000 $.
+En une heure, plus de 2 milliards $ de paris sont clôturés.
+Pas par ceux qui les avaient pris.
+Presque personne, dans cette heure-là, n'a choisi de vendre.
+Ils y ont été forcés.
+Par des prêts. Par des fonds. Par des machines qui vendent seules quand un prix est franchi.
+Voici l'histoire de ceux qui ont été forcés de vendre du Bitcoin cette semaine.
+Et des gens qui avaient dit à tout le monde de tenir.
+Tout ce qui suit est à jour au 5 décembre 2026.
+La peur a commencé par un avertissement.
+Le 2 décembre, les agences américaines de cybersécurité ont dit que des laboratoires d'AI
+avaient trouvé quelque chose de nouveau en cryptographie. Sans dire quoi.
+La peur donne envie de vendre.
+Mais la peur seule ne fait pas bouger un prix aussi vite.
+Autre chose les oblige à le faire.
+Le jeudi 3 décembre, des détenteurs ont vendu à perte à une échelle jamais enregistrée.
+Glassnode a compté environ 4 milliards $ de pertes réalisées en une seule journée.
+L'ancien record était de 3,2 milliards $, en juin 2022.
+Et presque toutes les pertes de jeudi venaient de coins achetés ces 2 dernières années.
+Alors, qui vendait ? Commençons par les machines.
+L'essentiel du trading de Bitcoin, ce n'est pas du Bitcoin. Ce sont des paris sur le Bitcoin.
+Des contrats qui permettent de trader avec de l'argent emprunté.
+Vous mettez 10 000 $, et vous pouvez contrôler 100 000 $.
+Mais la plateforme trace une ligne sous votre pari.
+Si le prix la franchit, votre position est fermée pour vous. Pas d'appel.
+Pas de seconde chance. C'est une liquidation.
+Et quand un pari à la hausse est liquidé, la plateforme vend.
+Chaque position fermée pousse donc le prix plus bas. Vers la ligne suivante.
+Où d'autres positions attendent.
+Vendredi après-midi, quand le bitcoin est passé sous les 50 000 $,
+environ 1 milliard $ de positions ont été fermées en à peu près 5 minutes.
+Puis la nuit est arrivée.
+Entre 47 000 $ et 42 000 $, les lignes étaient serrées les unes contre les autres.
+En une seule heure, 2,36 milliards $ de paris ont été liquidés. 448 000 traders.
+Le plus gros ordre était un pari de 52 millions $ sur Binance. Fermé à 43 162 $.
+Sur Hyperliquid, une plateforme de trading qui tourne sur sa propre blockchain,
+53 000 portefeuilles ont été liquidés en 2 jours.
+Sur ces 2 jours, une société de données a compté plus de 7 milliards $.
+Plus de 800 000 positions.
+Aucune de ces ventes n'était une décision.
+Chacune était une ligne franchie.
+Les machines étaient les vendeurs rapides.
+Les plus lents, c'étaient les entreprises.
+Et ceux qui leur avaient prêté de l'argent.
+Fin novembre, Trump Media a emprunté 450 millions $ en gageant son Bitcoin.
+250 millions $ auprès de Coinbase. 200 millions $ auprès de Blockchain.com.
+Le bitcoin s'échangeait alors autour de 60 000 $.
+Le prêt de Blockchain.com a démarré à 74 %. 74 cents de dette
+pour chaque dollar de Bitcoin en garantie.
+Le document déposé par l'entreprise prévoit la suite.
+En cas d'appel de marge, elle a 12 heures pour ramener ce ratio à 74 %.
+Et à 87 %, le prêteur peut vendre le Bitcoin.
+Vendredi soir, Reuters a rapporté,
+citant une source, que l'appel de marge était arrivé. 25 millions $.
+L'entreprise a envoyé l'argent.
+Sur la blockchain, des portefeuilles liés à Trump Media ont déplacé
+575 bitcoins. 150 sont allés sur Binance.
+Déplacer des coins, ce n'est pas les vendre.
+Rien de public ne montre une vente.
+Mais le prêt avait 5 jours quand le premier appel est arrivé.
+Strategy, l'entreprise de Michael Saylor, détient 852 500 bitcoins.
+Elle les a payés environ 64 milliards $.
+Sur le papier, elle perd aujourd'hui plus de 25 milliards $.
+Rien ne l'oblige à vendre.
+Mais cette année, elle a déjà vendu environ 430 millions $ de Bitcoin,
+pour payer des dividendes et racheter ses propres actions.
+À Tokyo, le 4 décembre, Metaplanet a réécrit ses règles.
+Elle peut désormais vendre environ 15 % de son Bitcoin, par étapes.
+Et elle a abandonné son objectif de 100 000 coins d'ici la fin de l'année.
+Un prêteur, Maple Finance, a dit à CoinDesk que des appels
+de marge partaient à ce moment même.
+Vers des emprunteurs de tout le secteur.
+Le troisième vendeur n'a eu besoin d'aucun appel de marge. Seulement de ses clients.
+Quand des investisseurs retirent de l'argent d'un fonds spot Bitcoin,
+le fonds doit vendre du Bitcoin pour les payer.
+Jeudi, les fonds spot Bitcoin américains ont perdu 715 millions $.
+Le plus en une seule journée depuis mai.
+Vendredi, encore 535 millions $.
+Presque tout venant d'un seul fonds. Celui de BlackRock.
+Ce jour-là, des traqueurs on-chain ont vu BlackRock déplacer 8 057 bitcoins vers Coinbase Prime.
+Environ 418 millions $.
+C'est en général ainsi qu'un fonds vend.
+Mais le transfert seul ne le prouve pas.
+Standard Chartered a abaissé son objectif de fin d'année pour le Bitcoin. De 100 000 $ à 60 000 $.
+Et puis il y avait ceux qui n'avaient ni prêteur ni clients.
+Juste un prix sur un écran.
+Un portefeuille a acheté 502 bitcoins près du plus bas de 2022. À environ 15 400 $ pièce.
+À un moment, il affichait un gain d'environ 55 millions $.
+Vendredi, avec le bitcoin autour de 40 000 $, il a envoyé chaque coin sur Binance.
+Il avait acheté un plus bas. Et a lâché près du suivant.
+Chaque vendeur jusqu'ici avait une raison qu'il ne contrôlait pas. Sauf un groupe.
+Ceux qui disent à tous les autres quoi faire.
+Pendant des mois, certaines des plus grandes voix de la crypto avaient dit la même chose. Tenez.
+Willy Woo est l'un des analystes on-chain les plus connus.
+Le 16 septembre, avec le bitcoin autour de 75 000 $, il a écrit que le plus bas était atteint.
+Avec 90 % de probabilité.
+Le 5 décembre, l'investisseur Marc van der Chijs a écrit que Woo
+avait envoyé une mise à jour à ses abonnés.
+Qu'il avait vendu 80 % de son Bitcoin.
+À cause de ce que l'AI s'apprête à faire au monde.
+À la date de réalisation de cette vidéo, Woo n'a pas confirmé publiquement cette vente.
+Ki Young Ju dirige CryptoQuant.
+Le 4 décembre, il a écrit que certains avaient acheté du Bitcoin sur la foi
+de ses prévisions haussières et étaient maintenant en perte. Et il s'est excusé.
+Dans le même message, il a écrit que le marché haussier n'était pas annulé. Seulement retardé.
+Puis il y a l'investisseur connu sous le nom de British HODL.
+Le 1er décembre, il a écrit qu'il avait sorti tout son Bitcoin de
+ses propres portefeuilles pour le placer dans deux des grands fonds. Il a parlé de soulagement.
+Deux jours plus tard, le matin du krach,
+il a écrit qu'il avait vendu à peu près 0 % de son Bitcoin.
+Le soir même, il a publié une vidéo. Son titre : « Sold my Bitcoin. »
+Beaucoup n'ont lu que le titre.
+Mais ses propres messages racontent autre chose.
+Un changement de qui garde ses coins. Pas une sortie du Bitcoin.
+Thomas Kralow trade devant un large public.
+Vendredi, il a écrit que le Bitcoin allait lui coûter son mariage.
+Et qu'il ajoutait 1,6 million $ à sa position.
+Quelques heures plus tard, un clip a circulé, semblant montrer une position de 6,6 millions $
+à lui en train d'être liquidée.
+Il a été vu plus de 300 000 fois.
+D'autres ont affirmé qu'il s'agissait d'un compte démo, ou de sa propre plateforme.
+À la date de réalisation de cette vidéo, aucune des deux affirmations n'a été démontrée.
+Et Ran Neuner, le fondateur de Crypto Banter, pariait sur la baisse.
+Le 5 décembre, il a écrit : « Shorts closed $43,500. Now long. »
+Alors, qui a vendu du Bitcoin cette semaine ?
+Des machines qui ferment un pari quand une ligne est franchie. Des prêteurs avec une horloge de 12 heures.
+Des fonds qui remboursent leurs clients.
+Et des gens qui ont acheté ces 2 dernières années.
+Certaines des voix les plus fortes leur avaient dit à tous de tenir. L'une s'est excusée.
+Une autre a été mal lue. Une autre pariait contre eux.
+Et pendant qu'ils vendaient, quelqu'un achetait.
+CryptoQuant a compté plus de 120 000 bitcoins ajoutés par les plus gros
+portefeuilles, entre fin septembre et fin novembre.
+D'autres données montrent de gros détenteurs en train de vendre. Les chiffres ne concordent pas.
+À la date de réalisation de cette vidéo, personne ne sait qui a raison.
+Chaque prix en dessous de celui-ci a ses propres prêts, et ses propres lignes.
+Plus il descend, plus il en atteint.
+Vendredi soir. 35 minutes. Presque personne n'a choisi de vendre.
+La question, maintenant, c'est qui sera forcé ensuite.
+Ici Siphon Files.

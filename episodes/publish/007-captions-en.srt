@@ -1,0 +1,564 @@
+1
+00:00:01,200 --> 00:00:07,063
+Friday night. 4 December. Bitcoin is trading near $47,500.
+
+2
+00:00:07,963 --> 00:00:11,231
+35 minutes later, it is under $42,000.
+
+3
+00:00:13,731 --> 00:00:16,945
+In one hour, more than $2 billion of bets are closed.
+
+4
+00:00:16,985 --> 00:00:18,950
+Not by the people who made them.
+
+5
+00:00:19,850 --> 00:00:22,173
+Almost nobody in that hour chose to sell.
+
+6
+00:00:22,872 --> 00:00:23,611
+They were forced.
+
+7
+00:00:24,512 --> 00:00:29,141
+By loans. By funds. By machines that sell on their own when a price is crossed.
+
+8
+00:00:29,941 --> 00:00:32,992
+This is the story of who was forced to sell Bitcoin this week.
+
+9
+00:00:33,032 --> 00:00:35,425
+And of the people who had told everyone to hold.
+
+10
+00:00:41,675 --> 00:00:45,204
+Everything here is as of 5 December 2026.
+
+11
+00:00:49,203 --> 00:00:51,030
+The fear began with a warning.
+
+12
+00:00:51,070 --> 00:00:54,514
+On 2 December, America's cyber agencies said AI labs had
+
+13
+00:00:54,554 --> 00:00:58,225
+found something new in cryptography. They did not say what.
+
+14
+00:00:58,926 --> 00:01:00,682
+Fear makes people want to sell.
+
+15
+00:01:00,722 --> 00:01:03,444
+But fear alone does not move a price this fast.
+
+16
+00:01:04,044 --> 00:01:05,607
+Something else makes them have to.
+
+17
+00:01:06,506 --> 00:01:11,581
+On Thursday, 3 December, holders sold at a loss on a scale never recorded before.
+
+18
+00:01:11,621 --> 00:01:16,042
+Glassnode counted about $4 billion in realised losses in a single day.
+
+19
+00:01:16,842 --> 00:01:19,735
+The old record was $3.2 billion, from June 2022.
+
+20
+00:01:19,775 --> 00:01:24,601
+And almost all of Thursday's losses came from coins bought in the last 2 years.
+
+21
+00:01:25,501 --> 00:01:27,891
+So who was selling? Start with the machines.
+
+22
+00:01:31,891 --> 00:01:35,140
+Most Bitcoin trading isn't Bitcoin. It's bets on Bitcoin.
+
+23
+00:01:35,180 --> 00:01:38,007
+Contracts that let you trade with borrowed money.
+
+24
+00:01:38,607 --> 00:01:42,458
+Put down $10,000, and you can control $100,000.
+
+25
+00:01:43,059 --> 00:01:45,688
+But the exchange draws a line under your bet.
+
+26
+00:01:45,728 --> 00:01:49,959
+If the price crosses it, your position is closed for you. No phone call.
+
+27
+00:01:50,000 --> 00:01:52,313
+No second chance. That's a liquidation.
+
+28
+00:01:53,013 --> 00:01:56,916
+And when a bet on a rising price is liquidated, the exchange sells.
+
+29
+00:01:57,516 --> 00:02:01,208
+So every closed position pushes the price lower. Toward the next line.
+
+30
+00:02:01,248 --> 00:02:03,008
+Where more positions are waiting.
+
+31
+00:02:03,808 --> 00:02:06,997
+On Friday afternoon, as Bitcoin fell through $50,000,
+
+32
+00:02:07,037 --> 00:02:10,875
+about $1 billion of positions were closed in roughly 5 minutes.
+
+33
+00:02:11,675 --> 00:02:13,019
+Then came the night.
+
+34
+00:02:13,059 --> 00:02:17,628
+Between $47,000 and $42,000, the lines were packed close together.
+
+35
+00:02:18,328 --> 00:02:24,821
+In a single hour, $2.36 billion of bets were liquidated. 448,000 traders.
+
+36
+00:02:27,321 --> 00:02:35,152
+The largest single order was a $52 million bet on Binance. Closed at $43,162.
+
+37
+00:02:35,852 --> 00:02:39,892
+On Hyperliquid, a trading venue that runs on its own blockchain,
+
+38
+00:02:39,932 --> 00:02:42,545
+53,000 wallets were liquidated in 2 days.
+
+39
+00:02:43,245 --> 00:02:47,826
+Across those 2 days, one data firm counted more than $7 billion.
+
+40
+00:02:47,866 --> 00:02:49,526
+Over 800,000 positions.
+
+41
+00:02:50,425 --> 00:02:52,483
+None of those sales was a decision.
+
+42
+00:02:52,523 --> 00:02:54,561
+Each one was a line being crossed.
+
+43
+00:02:58,761 --> 00:03:00,586
+The machines were the fast sellers.
+
+44
+00:03:00,626 --> 00:03:02,239
+The slower ones were companies.
+
+45
+00:03:02,279 --> 00:03:04,144
+And the people who lent them money.
+
+46
+00:03:04,844 --> 00:03:10,386
+At the end of November, Trump Media borrowed $450 million against its Bitcoin.
+
+47
+00:03:10,426 --> 00:03:14,792
+$250 million from Coinbase. $200 million from Blockchain.com.
+
+48
+00:03:15,393 --> 00:03:17,712
+Bitcoin was trading near $60,000.
+
+49
+00:03:18,312 --> 00:03:22,255
+The Blockchain.com loan started at 74%. 74 cents of debt
+
+50
+00:03:22,295 --> 00:03:24,998
+for every dollar of Bitcoin behind it.
+
+51
+00:03:25,698 --> 00:03:28,868
+The company's filing sets out what happens next.
+
+52
+00:03:28,908 --> 00:03:33,722
+If a margin call comes, it has 12 hours to bring that ratio back to 74%.
+
+53
+00:03:36,422 --> 00:03:39,567
+And at 87%, the lender can sell the Bitcoin.
+
+54
+00:03:40,367 --> 00:03:42,872
+On Friday evening, Reuters reported,
+
+55
+00:03:42,912 --> 00:03:47,294
+citing one source, that the margin call had come. $25 million.
+
+56
+00:03:47,893 --> 00:03:49,152
+The company sent the money.
+
+57
+00:03:50,052 --> 00:03:54,099
+On the blockchain, wallets linked to Trump Media moved
+
+58
+00:03:54,139 --> 00:03:56,637
+575 bitcoin. 150 went to Binance.
+
+59
+00:03:57,238 --> 00:03:58,918
+Moving coins is not selling them.
+
+60
+00:03:58,958 --> 00:04:00,783
+Nothing on the record shows a sale.
+
+61
+00:04:01,483 --> 00:04:04,493
+But the loan was 5 days old when the first call came.
+
+62
+00:04:05,493 --> 00:04:10,309
+Strategy, Michael Saylor's company, holds 852,500 bitcoin.
+
+63
+00:04:10,349 --> 00:04:13,280
+It paid about $64 billion for them.
+
+64
+00:04:13,880 --> 00:04:17,580
+On paper, it is now more than $25 billion down.
+
+65
+00:04:18,380 --> 00:04:20,079
+Nothing forces it to sell.
+
+66
+00:04:20,119 --> 00:04:24,426
+But this year, it has already sold about $430 million of Bitcoin,
+
+67
+00:04:24,466 --> 00:04:27,476
+to pay dividends and buy back its own shares.
+
+68
+00:04:28,276 --> 00:04:31,775
+In Tokyo, on 4 December, Metaplanet rewrote its rules.
+
+69
+00:04:31,815 --> 00:04:35,182
+It may now sell about 15% of its Bitcoin, in stages.
+
+70
+00:04:35,222 --> 00:04:39,416
+And it dropped its goal of 100,000 coins by the end of the year.
+
+71
+00:04:40,216 --> 00:04:43,343
+One lender, Maple Finance, told CoinDesk that margin
+
+72
+00:04:43,383 --> 00:04:45,292
+calls were going out right then.
+
+73
+00:04:45,332 --> 00:04:47,342
+To borrowers across the industry.
+
+74
+00:04:51,142 --> 00:04:54,439
+The third seller needed no margin call. Only its clients.
+
+75
+00:04:55,139 --> 00:04:58,171
+When investors pull money out of a spot Bitcoin fund,
+
+76
+00:04:58,211 --> 00:05:00,587
+the fund has to sell Bitcoin to pay them.
+
+77
+00:05:01,287 --> 00:05:05,705
+On Thursday, America's spot Bitcoin funds lost $715 million.
+
+78
+00:05:05,745 --> 00:05:08,345
+The most in a single day since May.
+
+79
+00:05:09,045 --> 00:05:11,586
+On Friday, another $535 million.
+
+80
+00:05:11,626 --> 00:05:15,176
+Almost all of it from one fund. BlackRock's.
+
+81
+00:05:15,876 --> 00:05:22,288
+That day, on-chain trackers saw BlackRock move 8,057 bitcoin to Coinbase Prime.
+
+82
+00:05:22,328 --> 00:05:23,880
+About $418 million.
+
+83
+00:05:24,579 --> 00:05:27,291
+A transfer like that is how a fund usually sells.
+
+84
+00:05:27,331 --> 00:05:29,577
+But the transfer alone doesn't prove it.
+
+85
+00:05:30,477 --> 00:05:36,200
+Standard Chartered cut its year-end target for Bitcoin. From $100,000 to $60,000.
+
+86
+00:05:39,800 --> 00:05:43,128
+And then there were the people with no lender and no clients.
+
+87
+00:05:43,168 --> 00:05:44,549
+Just a price on a screen.
+
+88
+00:05:45,349 --> 00:05:51,927
+One wallet bought 502 bitcoin near the bottom of 2022. At about $15,400 each.
+
+89
+00:05:52,627 --> 00:05:56,292
+At one point, it was sitting on a gain of about $55 million.
+
+90
+00:05:56,992 --> 00:06:01,442
+On Friday, with Bitcoin near $40,000, it sent every coin to Binance.
+
+91
+00:06:02,342 --> 00:06:04,984
+It bought one bottom. And let go near the next.
+
+92
+00:06:05,984 --> 00:06:09,828
+Every seller so far had a reason they couldn't control. Except one group.
+
+93
+00:06:09,868 --> 00:06:12,263
+The people who tell everyone else what to do.
+
+94
+00:06:16,463 --> 00:06:20,839
+For months, some of the biggest voices in crypto had said the same thing. Hold.
+
+95
+00:06:21,739 --> 00:06:25,379
+Willy Woo is one of the best-known on-chain analysts.
+
+96
+00:06:25,419 --> 00:06:30,657
+On 16 September, with Bitcoin near $75,000, he wrote that the bottom was in.
+
+97
+00:06:30,697 --> 00:06:32,155
+With 90% probability.
+
+98
+00:06:32,955 --> 00:06:36,554
+On 5 December, the investor Marc van der Chijs wrote that Woo
+
+99
+00:06:36,594 --> 00:06:38,821
+had sent an update to his subscribers.
+
+100
+00:06:38,861 --> 00:06:40,969
+That he had sold 80% of his Bitcoin.
+
+101
+00:06:41,009 --> 00:06:43,813
+Because of what AI is about to do to the world.
+
+102
+00:06:44,613 --> 00:06:48,679
+As of the date this video was made, Woo has not confirmed that sale publicly.
+
+103
+00:06:49,579 --> 00:06:51,293
+Ki Young Ju runs CryptoQuant.
+
+104
+00:06:51,333 --> 00:06:55,285
+On 4 December, he wrote that some people had bought Bitcoin on his
+
+105
+00:06:55,325 --> 00:06:59,075
+bull market calls, and were now underwater. And he apologised.
+
+106
+00:06:59,775 --> 00:07:03,788
+In the same post, he wrote that the bull market was not cancelled. Only delayed.
+
+107
+00:07:04,689 --> 00:07:07,262
+Then there is the investor known as British HODL.
+
+108
+00:07:07,302 --> 00:07:10,836
+On 1 December, he wrote that he had moved all of his Bitcoin out of
+
+109
+00:07:10,876 --> 00:07:14,609
+his own wallets, and into two of the big funds. He called it a relief.
+
+110
+00:07:15,308 --> 00:07:17,753
+Two days later, on the morning of the crash,
+
+111
+00:07:17,793 --> 00:07:20,730
+he wrote that he had sold roughly 0% of his Bitcoin.
+
+112
+00:07:21,430 --> 00:07:25,295
+That evening, he posted a video. Its title: "Sold my Bitcoin."
+
+113
+00:07:26,195 --> 00:07:28,070
+Many people read only the title.
+
+114
+00:07:28,110 --> 00:07:30,523
+But his own posts tell a different story.
+
+115
+00:07:30,563 --> 00:07:34,034
+A change of who holds his coins. Not a way out of Bitcoin.
+
+116
+00:07:34,934 --> 00:07:37,728
+Thomas Kralow trades in front of a large audience.
+
+117
+00:07:37,768 --> 00:07:40,959
+On Friday, he posted that Bitcoin would get him divorced.
+
+118
+00:07:40,999 --> 00:07:43,776
+And that he was adding $1.6 million to his trade.
+
+119
+00:07:44,476 --> 00:07:48,104
+Hours later, a clip spread that appeared to show a $6.6M
+
+120
+00:07:48,144 --> 00:07:50,265
+position of his being liquidated.
+
+121
+00:07:50,305 --> 00:07:52,794
+It was viewed more than 300,000 times.
+
+122
+00:07:53,493 --> 00:07:56,922
+Others claimed it was a demo account, or a platform of his own.
+
+123
+00:07:56,962 --> 00:08:01,203
+As of the date this video was made, neither claim has been shown, either way.
+
+124
+00:08:02,104 --> 00:08:07,474
+And Ran Neuner, the founder of Crypto Banter, had been betting on the fall.
+
+125
+00:08:07,514 --> 00:08:11,769
+On 5 December, he wrote: "Shorts closed $43,500. Now long."
+
+126
+00:08:16,269 --> 00:08:17,918
+So who sold Bitcoin this week?
+
+127
+00:08:18,818 --> 00:08:23,258
+Machines that close a bet when a line is crossed. Lenders with a 12-hour clock.
+
+128
+00:08:23,298 --> 00:08:25,073
+Funds paying back their clients.
+
+129
+00:08:25,113 --> 00:08:27,495
+And people who bought in the last 2 years.
+
+130
+00:08:28,295 --> 00:08:32,384
+Some of the loudest voices had told them all to hold. One of them apologised.
+
+131
+00:08:32,424 --> 00:08:35,159
+One was misread. One had been betting against them.
+
+132
+00:08:36,059 --> 00:08:38,408
+And while they sold, someone was buying.
+
+133
+00:08:38,448 --> 00:08:42,349
+CryptoQuant counted more than 120,000 bitcoin added by the largest
+
+134
+00:08:42,389 --> 00:08:45,733
+wallets, between the end of September and late November.
+
+135
+00:08:46,533 --> 00:08:50,250
+Other data shows some large holders selling. The numbers don't agree.
+
+136
+00:08:50,290 --> 00:08:53,665
+As of the date this video was made, nobody knows who is right.
+
+137
+00:08:54,564 --> 00:08:58,120
+Every price below this one has its own loans, and its own lines.
+
+138
+00:08:58,160 --> 00:09:00,801
+The lower it goes, the more of them it reaches.
+
+139
+00:09:01,801 --> 00:09:05,788
+Friday night. 35 minutes. Almost nobody chose to sell.
+
+140
+00:09:06,789 --> 00:09:09,162
+The question now is who will be forced next.
+
+141
+00:09:10,362 --> 00:09:11,549
+This is Siphon Files.
+

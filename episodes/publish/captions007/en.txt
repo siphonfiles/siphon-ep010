@@ -1,0 +1,141 @@
+Friday night. 4 December. Bitcoin is trading near $47,500.
+35 minutes later, it is under $42,000.
+In one hour, more than $2 billion of bets are closed.
+Not by the people who made them.
+Almost nobody in that hour chose to sell.
+They were forced.
+By loans. By funds. By machines that sell on their own when a price is crossed.
+This is the story of who was forced to sell Bitcoin this week.
+And of the people who had told everyone to hold.
+Everything here is as of 5 December 2026.
+The fear began with a warning.
+On 2 December, America's cyber agencies said AI labs had
+found something new in cryptography. They did not say what.
+Fear makes people want to sell.
+But fear alone does not move a price this fast.
+Something else makes them have to.
+On Thursday, 3 December, holders sold at a loss on a scale never recorded before.
+Glassnode counted about $4 billion in realised losses in a single day.
+The old record was $3.2 billion, from June 2022.
+And almost all of Thursday's losses came from coins bought in the last 2 years.
+So who was selling? Start with the machines.
+Most Bitcoin trading isn't Bitcoin. It's bets on Bitcoin.
+Contracts that let you trade with borrowed money.
+Put down $10,000, and you can control $100,000.
+But the exchange draws a line under your bet.
+If the price crosses it, your position is closed for you. No phone call.
+No second chance. That's a liquidation.
+And when a bet on a rising price is liquidated, the exchange sells.
+So every closed position pushes the price lower. Toward the next line.
+Where more positions are waiting.
+On Friday afternoon, as Bitcoin fell through $50,000,
+about $1 billion of positions were closed in roughly 5 minutes.
+Then came the night.
+Between $47,000 and $42,000, the lines were packed close together.
+In a single hour, $2.36 billion of bets were liquidated. 448,000 traders.
+The largest single order was a $52 million bet on Binance. Closed at $43,162.
+On Hyperliquid, a trading venue that runs on its own blockchain,
+53,000 wallets were liquidated in 2 days.
+Across those 2 days, one data firm counted more than $7 billion.
+Over 800,000 positions.
+None of those sales was a decision.
+Each one was a line being crossed.
+The machines were the fast sellers.
+The slower ones were companies.
+And the people who lent them money.
+At the end of November, Trump Media borrowed $450 million against its Bitcoin.
+$250 million from Coinbase. $200 million from Blockchain.com.
+Bitcoin was trading near $60,000.
+The Blockchain.com loan started at 74%. 74 cents of debt
+for every dollar of Bitcoin behind it.
+The company's filing sets out what happens next.
+If a margin call comes, it has 12 hours to bring that ratio back to 74%.
+And at 87%, the lender can sell the Bitcoin.
+On Friday evening, Reuters reported,
+citing one source, that the margin call had come. $25 million.
+The company sent the money.
+On the blockchain, wallets linked to Trump Media moved
+575 bitcoin. 150 went to Binance.
+Moving coins is not selling them.
+Nothing on the record shows a sale.
+But the loan was 5 days old when the first call came.
+Strategy, Michael Saylor's company, holds 852,500 bitcoin.
+It paid about $64 billion for them.
+On paper, it is now more than $25 billion down.
+Nothing forces it to sell.
+But this year, it has already sold about $430 million of Bitcoin,
+to pay dividends and buy back its own shares.
+In Tokyo, on 4 December, Metaplanet rewrote its rules.
+It may now sell about 15% of its Bitcoin, in stages.
+And it dropped its goal of 100,000 coins by the end of the year.
+One lender, Maple Finance, told CoinDesk that margin
+calls were going out right then.
+To borrowers across the industry.
+The third seller needed no margin call. Only its clients.
+When investors pull money out of a spot Bitcoin fund,
+the fund has to sell Bitcoin to pay them.
+On Thursday, America's spot Bitcoin funds lost $715 million.
+The most in a single day since May.
+On Friday, another $535 million.
+Almost all of it from one fund. BlackRock's.
+That day, on-chain trackers saw BlackRock move 8,057 bitcoin to Coinbase Prime.
+About $418 million.
+A transfer like that is how a fund usually sells.
+But the transfer alone doesn't prove it.
+Standard Chartered cut its year-end target for Bitcoin. From $100,000 to $60,000.
+And then there were the people with no lender and no clients.
+Just a price on a screen.
+One wallet bought 502 bitcoin near the bottom of 2022. At about $15,400 each.
+At one point, it was sitting on a gain of about $55 million.
+On Friday, with Bitcoin near $40,000, it sent every coin to Binance.
+It bought one bottom. And let go near the next.
+Every seller so far had a reason they couldn't control. Except one group.
+The people who tell everyone else what to do.
+For months, some of the biggest voices in crypto had said the same thing. Hold.
+Willy Woo is one of the best-known on-chain analysts.
+On 16 September, with Bitcoin near $75,000, he wrote that the bottom was in.
+With 90% probability.
+On 5 December, the investor Marc van der Chijs wrote that Woo
+had sent an update to his subscribers.
+That he had sold 80% of his Bitcoin.
+Because of what AI is about to do to the world.
+As of the date this video was made, Woo has not confirmed that sale publicly.
+Ki Young Ju runs CryptoQuant.
+On 4 December, he wrote that some people had bought Bitcoin on his
+bull market calls, and were now underwater. And he apologised.
+In the same post, he wrote that the bull market was not cancelled. Only delayed.
+Then there is the investor known as British HODL.
+On 1 December, he wrote that he had moved all of his Bitcoin out of
+his own wallets, and into two of the big funds. He called it a relief.
+Two days later, on the morning of the crash,
+he wrote that he had sold roughly 0% of his Bitcoin.
+That evening, he posted a video. Its title: "Sold my Bitcoin."
+Many people read only the title.
+But his own posts tell a different story.
+A change of who holds his coins. Not a way out of Bitcoin.
+Thomas Kralow trades in front of a large audience.
+On Friday, he posted that Bitcoin would get him divorced.
+And that he was adding $1.6 million to his trade.
+Hours later, a clip spread that appeared to show a $6.6M
+position of his being liquidated.
+It was viewed more than 300,000 times.
+Others claimed it was a demo account, or a platform of his own.
+As of the date this video was made, neither claim has been shown, either way.
+And Ran Neuner, the founder of Crypto Banter, had been betting on the fall.
+On 5 December, he wrote: "Shorts closed $43,500. Now long."
+So who sold Bitcoin this week?
+Machines that close a bet when a line is crossed. Lenders with a 12-hour clock.
+Funds paying back their clients.
+And people who bought in the last 2 years.
+Some of the loudest voices had told them all to hold. One of them apologised.
+One was misread. One had been betting against them.
+And while they sold, someone was buying.
+CryptoQuant counted more than 120,000 bitcoin added by the largest
+wallets, between the end of September and late November.
+Other data shows some large holders selling. The numbers don't agree.
+As of the date this video was made, nobody knows who is right.
+Every price below this one has its own loans, and its own lines.
+The lower it goes, the more of them it reaches.
+Friday night. 35 minutes. Almost nobody chose to sell.
+The question now is who will be forced next.
+This is Siphon Files.
