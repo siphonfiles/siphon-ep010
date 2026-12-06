@@ -1,0 +1,20 @@
+[
+  {
+    "id": "th_a_hand_phone_bars",
+    "seed": 1101,
+    "seconds": 18.8,
+    "prompt": "On the right half of the frame a large cartoon hand in a simple glove-like shape holds up a big smartphone facing the viewer, the phone screen is a plain empty light cream rectangle glowing softly. Behind it, darker and smaller, a gloomy room seen through thick vertical prison bars, with rows of small identical simple round-headed cartoon workers sitting at long desks, each lit from below by a small phone. The left half of the frame is a plain dark purple wall with empty space. Flat 2D vector cartoon illustration, thick dark brown outlines of even weight, simple rounded shapes, muted limited palette of deep purple, dusty teal, warm cream and one strong yellow light, soft cel shading with at most two tones per colour, gentle grain, no text, no letters, no numbers, no logos, high contrast, bold readable silhouettes, YouTube thumbnail composition."
+  },
+  {
+    "id": "th_b_split_sofa_compound",
+    "seed": 1102,
+    "seconds": 14.8,
+    "prompt": "Split composition divided by a jagged diagonal line. Left side: a warm cosy living room at evening, a simple round-headed cartoon man seen from behind sitting on a sofa looking at a glowing smartphone in his hand, warm yellow lamp. Right side: a cold dark crowded room with barred window, a simple round-headed cartoon worker seen from behind at a desk holding an identical glowing smartphone, a guard silhouette in the doorway. Upper third of the frame kept as plain empty dark space. Flat 2D vector cartoon illustration, thick dark brown outlines of even weight, simple rounded shapes, muted limited palette of deep purple, dusty teal, warm cream and one strong yellow light, soft cel shading with at most two tones per colour, gentle grain, no text, no letters, no numbers, no logos, high contrast, bold readable silhouettes, YouTube thumbnail composition."
+  },
+  {
+    "id": "th_c_big_phone_shadow",
+    "seed": 1103,
+    "seconds": 14.8,
+    "prompt": "A giant smartphone standing upright in the centre right of the frame, its screen a plain empty light cream rectangle with one empty rounded chat bubble shape, glowing. The phone casts a long dark shadow across the floor, and the shadow has the shape of vertical prison bars with small round-headed figures behind them. A tiny simple round-headed cartoon man stands at the lower left looking up at the phone. Plain dark purple background with empty space on the left. Flat 2D vector cartoon illustration, thick dark brown outlines of even weight, simple rounded shapes, muted limited palette of deep purple, dusty teal, warm cream and one strong yellow light, soft cel shading with at most two tones per colour, gentle grain, no text, no letters, no numbers, no logos, high contrast, bold readable silhouettes, YouTube thumbnail composition."
+  }
+]
