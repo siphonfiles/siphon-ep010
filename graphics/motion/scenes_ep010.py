@@ -783,7 +783,7 @@ def thermo(ctx, t, d, marks):
         sticker(ctx, x + 120, yy - 44, w, 88, col, a, r=24, shadow=8)
         ptext(ctx, label, x + 150, yy + 15, 44, INK, a, "left")
         ctx.restore()
-    ptext(ctx, "TEMPERATURE · KELVIN · LOG SCALE", 200, 1010, 28, GREY, a, "left")
+    ptext(ctx, "TEMPERATURE · KELVIN · LOG SCALE", 1820, 1010, 28, GREY, a, "right")
 
 
 def logical_group(ctx, t, d, merge_at=1.2):
@@ -825,7 +825,7 @@ def today_counts(ctx, t, d, source=None):
         ctx.save()
         scaled(ctx, x, 560, kk)
         sticker(ctx, x - 360, 330, 720, 440, col, a, r=40, shadow=16)
-        ttext(ctx, num, x, 580, 170, WHITE, a, stroke=16)
+        ttext(ctx, num, x, 580, 170 if len(num) < 8 else 120, WHITE, a, stroke=16)
         ptext(ctx, lab, x, 700, 52, INK, a)
         ctx.restore()
     src_pill(ctx, source, a)
