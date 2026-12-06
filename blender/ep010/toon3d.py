@@ -329,7 +329,7 @@ class Character:
         ball(f"{name}_tongue", mouth, (0, -0.03, -0.5), (0.55, 0.2, 0.35), "E8505B", col, 20, mat=flat("E8505B"))
         J["teeth"] = teeth = empty(f"{name}_teethE", head, mc + Vector((0, -0.03, 0)), col)
         teeth.rotation_euler = (D(-24), 0, 0)
-        box(f"{name}_teeth", teeth, (0, 0, 0), (1.0, 0.25, 1.0), "FFFFFF", col, 0.0, mat=flat("FFFFFF"))
+        box(f"{name}_teeth", teeth, (0, 0, 0), (1.0, 0.25, 1.0), "FFFFFF", noink(), 0.0, mat=flat("FFFFFF"))
         self._hair(head, spec, col)
         if spec["glasses"]:
             for s in (1, -1):
@@ -428,7 +428,7 @@ class Character:
             w, hh, te, to = VISEME.get(mouth, VISEME["X"])
         k = self.hr[0] / 0.62
         key(J["mouth"], "scale", f, (w * k, 0.4, max(0.03, hh) * k))
-        key(J["teeth"], "scale", f, (w * k * 0.8, 0.02, (0.025 if te else 0.0005) * k))
+        key(J["teeth"], "scale", f, (w * k * 0.8 if te else 0.001, 0.02, (0.025 if te else 0.001) * k))
         key(J["teeth"], "location", f, J["mouth"].location + Vector((0, -0.075, hh * k * 0.62)))
         arms = arms or {}
         for n, s in (("L", 1), ("R", -1)):
