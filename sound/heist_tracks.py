@@ -208,7 +208,50 @@ def memory_piano(seconds=30):
     return finish(x, seconds, fade=3.0)
 
 
-TRACKS = {"vault_run": vault_run, "spy_wire": spy_wire, "clockwork": clockwork, "memory_piano": memory_piano}
+def marimba(m, dur=0.9, vel=1.0):
+    """Wooden mallet tone: fundamental + the marimba's ~4x partial, fast decay, soft attack."""
+    t = t_axis(dur)
+    f = midi_hz(m)
+    x = np.sin(2 * np.pi * f * t) * np.exp(-t * 5.5) + 0.35 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 16)
+    return x * np.minimum(1, t / 0.003) * vel
+
+
+def pizz(m, dur=0.35, vel=1.0):
+    """Plucked string: bright saw, quick low-pass decay."""
+    t = t_axis(dur)
+    x = 2 * ((t * midi_hz(m)) % 1) - 1
+    return lowpass(x * np.exp(-t * 11), 2600) * np.minimum(1, t / 0.002) * vel
+
+
+def curious_pluck(seconds=30):
+    """ep. 010 (quantum explainer, flat cartoon): light, curious, 100 BPM, F major / D minor colour.
+    Marimba ostinato, pizzicato bass on 1 and 3, soft kick, shaker 8ths. Built to sit low under the voice
+    for long stretches without tiring the ear (two-bar figure, chord moves every 2 bars)."""
+    bpm = 100
+    beat = 60 / bpm
+    bar = 4 * beat
+    n = int((seconds + 3) * SR)
+    mar, low, perc = np.zeros(n), np.zeros(n), np.zeros(n)
+    prog = [(41, [65, 69, 72, 77]), (38, [62, 65, 69, 74]), (34, [58, 62, 65, 70]), (36, [60, 64, 67, 72])]
+    fig = [(0.0, 0), (0.5, 2), (1.0, 1), (1.5, 3), (2.5, 2), (3.0, 1), (4.0, 0), (4.5, 3), (5.5, 2), (6.5, 1), (7.0, 2)]
+    bars = int(seconds / bar) + 2
+    for b in range(0, bars, 2):
+        root, ch = prog[(b // 2) % 4]
+        t0 = b * bar
+        for at, k in fig:
+            place(mar, 0.30 * marimba(ch[k], vel=0.8 if at % 1 else 1.0), t0 + at * beat)
+        for i in range(4):
+            place(low, 0.42 * pizz(root + (7 if i % 2 else 0), dur=0.45), t0 + i * 2 * beat)
+        for i in range(16):
+            place(perc, 0.07 * hat(dur=0.06, accent=1.0 if i % 2 else 0.5), t0 + i * beat / 2)
+        for i in (0, 4):
+            place(perc, 0.35 * kick(), t0 + i * beat)
+    x = room(mar, seconds=1.4, mix=0.3) + low + perc
+    return finish(x, seconds, fade=4.0)
+
+
+TRACKS = {"vault_run": vault_run, "spy_wire": spy_wire, "clockwork": clockwork, "memory_piano": memory_piano,
+          "curious_pluck": curious_pluck}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

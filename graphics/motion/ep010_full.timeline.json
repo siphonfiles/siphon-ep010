@@ -1,0 +1,774 @@
+{
+ "total": 522.389,
+ "events": [
+  {
+   "kind": "level",
+   "t": 0.0,
+   "value": "teaser"
+  },
+  {
+   "kind": "track",
+   "t": 0.0,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "music",
+   "t": 0.0,
+   "value": "full@1.5"
+  },
+  {
+   "kind": "voice",
+   "t": 1.0,
+   "id": "c1",
+   "dur": 3.394
+  },
+  {
+   "kind": "voice",
+   "t": 5.294,
+   "id": "c2",
+   "dur": 3.396
+  },
+  {
+   "kind": "voice",
+   "t": 9.291,
+   "id": "c3",
+   "dur": 4.653
+  },
+  {
+   "kind": "voice",
+   "t": 14.644,
+   "id": "c4",
+   "dur": 6.933
+  },
+  {
+   "kind": "hit",
+   "t": 21.576
+  },
+  {
+   "kind": "voice",
+   "t": 22.376,
+   "id": "c5",
+   "dur": 7.695
+  },
+  {
+   "kind": "music",
+   "t": 30.671,
+   "value": "fade:2.5"
+  },
+  {
+   "kind": "drop",
+   "t": 31.471
+  },
+  {
+   "kind": "card",
+   "t": 31.471
+  },
+  {
+   "kind": "voice",
+   "t": 35.471,
+   "id": "c6",
+   "dur": 6.242
+  },
+  {
+   "kind": "card",
+   "t": 42.713
+  },
+  {
+   "kind": "track",
+   "t": 44.913,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 44.913,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 44.913,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 44.913,
+   "id": "m1",
+   "dur": 1.306
+  },
+  {
+   "kind": "voice",
+   "t": 46.619,
+   "id": "m2",
+   "dur": 6.28
+  },
+  {
+   "kind": "voice",
+   "t": 53.399,
+   "id": "m3",
+   "dur": 9.278
+  },
+  {
+   "kind": "voice",
+   "t": 63.277,
+   "id": "m4",
+   "dur": 6.337
+  },
+  {
+   "kind": "voice",
+   "t": 70.214,
+   "id": "m5",
+   "dur": 4.51
+  },
+  {
+   "kind": "card",
+   "t": 75.724
+  },
+  {
+   "kind": "track",
+   "t": 77.924,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 77.924,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 77.924,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 77.924,
+   "id": "b1",
+   "dur": 6.839
+  },
+  {
+   "kind": "voice",
+   "t": 85.213,
+   "id": "b2",
+   "dur": 5.91
+  },
+  {
+   "kind": "voice",
+   "t": 91.572,
+   "id": "b3",
+   "dur": 5.13
+  },
+  {
+   "kind": "voice",
+   "t": 97.153,
+   "id": "b4",
+   "dur": 5.419
+  },
+  {
+   "kind": "voice",
+   "t": 103.171,
+   "id": "b5",
+   "dur": 1.901
+  },
+  {
+   "kind": "card",
+   "t": 106.072
+  },
+  {
+   "kind": "track",
+   "t": 108.272,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 108.272,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 108.272,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 108.272,
+   "id": "q1",
+   "dur": 1.647
+  },
+  {
+   "kind": "voice",
+   "t": 110.519,
+   "id": "q2",
+   "dur": 8.566
+  },
+  {
+   "kind": "voice",
+   "t": 119.536,
+   "id": "q3",
+   "dur": 7.314
+  },
+  {
+   "kind": "voice",
+   "t": 127.3,
+   "id": "q4",
+   "dur": 7.641
+  },
+  {
+   "kind": "hit",
+   "t": 134.94
+  },
+  {
+   "kind": "voice",
+   "t": 135.74,
+   "id": "q5",
+   "dur": 4.423
+  },
+  {
+   "kind": "music",
+   "t": 138.364,
+   "value": "fade:3.5"
+  },
+  {
+   "kind": "voice",
+   "t": 140.564,
+   "id": "q6",
+   "dur": 0.861
+  },
+  {
+   "kind": "card",
+   "t": 142.424
+  },
+  {
+   "kind": "track",
+   "t": 144.624,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 144.624,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 144.624,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 144.624,
+   "id": "l1",
+   "dur": 2.433
+  },
+  {
+   "kind": "voice",
+   "t": 147.658,
+   "id": "l2",
+   "dur": 4.279
+  },
+  {
+   "kind": "voice",
+   "t": 152.387,
+   "id": "l3",
+   "dur": 7.709
+  },
+  {
+   "kind": "voice",
+   "t": 160.545,
+   "id": "l4",
+   "dur": 7.541
+  },
+  {
+   "kind": "voice",
+   "t": 168.536,
+   "id": "l5",
+   "dur": 3.806
+  },
+  {
+   "kind": "card",
+   "t": 173.343
+  },
+  {
+   "kind": "track",
+   "t": 175.543,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 175.543,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 175.543,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 175.543,
+   "id": "e1",
+   "dur": 3.063
+  },
+  {
+   "kind": "voice",
+   "t": 179.106,
+   "id": "e2",
+   "dur": 7.8
+  },
+  {
+   "kind": "voice",
+   "t": 187.356,
+   "id": "e3",
+   "dur": 7.768
+  },
+  {
+   "kind": "voice",
+   "t": 195.574,
+   "id": "e4",
+   "dur": 7.237
+  },
+  {
+   "kind": "card",
+   "t": 203.811
+  },
+  {
+   "kind": "track",
+   "t": 206.011,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 206.011,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 206.011,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 206.011,
+   "id": "i1",
+   "dur": 1.86
+  },
+  {
+   "kind": "voice",
+   "t": 208.371,
+   "id": "i2",
+   "dur": 8.137
+  },
+  {
+   "kind": "voice",
+   "t": 216.957,
+   "id": "i3",
+   "dur": 7.151
+  },
+  {
+   "kind": "voice",
+   "t": 224.558,
+   "id": "i4",
+   "dur": 4.504
+  },
+  {
+   "kind": "voice",
+   "t": 229.663,
+   "id": "i5",
+   "dur": 5.346
+  },
+  {
+   "kind": "hit",
+   "t": 235.009
+  },
+  {
+   "kind": "voice",
+   "t": 235.709,
+   "id": "i6",
+   "dur": 4.989
+  },
+  {
+   "kind": "card",
+   "t": 241.698
+  },
+  {
+   "kind": "track",
+   "t": 243.898,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 243.898,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 243.898,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 243.898,
+   "id": "s1",
+   "dur": 2.198
+  },
+  {
+   "kind": "voice",
+   "t": 246.496,
+   "id": "s2",
+   "dur": 5.201
+  },
+  {
+   "kind": "voice",
+   "t": 252.296,
+   "id": "s3",
+   "dur": 10.987
+  },
+  {
+   "kind": "voice",
+   "t": 263.883,
+   "id": "s4",
+   "dur": 8.69
+  },
+  {
+   "kind": "voice",
+   "t": 273.173,
+   "id": "s5",
+   "dur": 5.386
+  },
+  {
+   "kind": "music",
+   "t": 276.359,
+   "value": "fade:3.5"
+  },
+  {
+   "kind": "voice",
+   "t": 279.259,
+   "id": "s6",
+   "dur": 2.868
+  },
+  {
+   "kind": "hit",
+   "t": 282.127
+  },
+  {
+   "kind": "card",
+   "t": 283.127
+  },
+  {
+   "kind": "track",
+   "t": 285.327,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 285.327,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 285.327,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 285.327,
+   "id": "h1",
+   "dur": 1.849
+  },
+  {
+   "kind": "voice",
+   "t": 287.676,
+   "id": "h2",
+   "dur": 4.844
+  },
+  {
+   "kind": "voice",
+   "t": 292.969,
+   "id": "h3",
+   "dur": 9.7
+  },
+  {
+   "kind": "voice",
+   "t": 303.27,
+   "id": "h4",
+   "dur": 7.657
+  },
+  {
+   "kind": "voice",
+   "t": 311.376,
+   "id": "h5",
+   "dur": 5.251
+  },
+  {
+   "kind": "voice",
+   "t": 317.077,
+   "id": "h6",
+   "dur": 6.987
+  },
+  {
+   "kind": "hit",
+   "t": 324.065
+  },
+  {
+   "kind": "voice",
+   "t": 324.765,
+   "id": "h7",
+   "dur": 8.146
+  },
+  {
+   "kind": "voice",
+   "t": 333.411,
+   "id": "h8",
+   "dur": 6.626
+  },
+  {
+   "kind": "hit",
+   "t": 341.037
+  },
+  {
+   "kind": "card",
+   "t": 341.037
+  },
+  {
+   "kind": "track",
+   "t": 343.637,
+   "value": "spy_wire"
+  },
+  {
+   "kind": "level",
+   "t": 343.637,
+   "value": "narration"
+  },
+  {
+   "kind": "music",
+   "t": 343.637,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 343.637,
+   "id": "w1",
+   "dur": 2.061
+  },
+  {
+   "kind": "voice",
+   "t": 346.197,
+   "id": "w2",
+   "dur": 6.334
+  },
+  {
+   "kind": "voice",
+   "t": 352.981,
+   "id": "w3",
+   "dur": 8.048
+  },
+  {
+   "kind": "voice",
+   "t": 361.629,
+   "id": "w4",
+   "dur": 2.484
+  },
+  {
+   "kind": "hit",
+   "t": 364.113
+  },
+  {
+   "kind": "voice",
+   "t": 364.813,
+   "id": "w5",
+   "dur": 8.768
+  },
+  {
+   "kind": "voice",
+   "t": 374.181,
+   "id": "w6",
+   "dur": 12.344
+  },
+  {
+   "kind": "voice",
+   "t": 387.125,
+   "id": "w7",
+   "dur": 9.592
+  },
+  {
+   "kind": "music",
+   "t": 394.518,
+   "value": "fade:3.5"
+  },
+  {
+   "kind": "card",
+   "t": 397.718
+  },
+  {
+   "kind": "track",
+   "t": 399.918,
+   "value": "spy_wire"
+  },
+  {
+   "kind": "level",
+   "t": 399.918,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 399.918,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 399.918,
+   "id": "x1",
+   "dur": 4.025
+  },
+  {
+   "kind": "voice",
+   "t": 404.442,
+   "id": "x2",
+   "dur": 11.815
+  },
+  {
+   "kind": "voice",
+   "t": 416.707,
+   "id": "x3",
+   "dur": 2.483
+  },
+  {
+   "kind": "voice",
+   "t": 419.79,
+   "id": "x4",
+   "dur": 10.112
+  },
+  {
+   "kind": "voice",
+   "t": 430.352,
+   "id": "x5",
+   "dur": 7.341
+  },
+  {
+   "kind": "hit",
+   "t": 437.693
+  },
+  {
+   "kind": "voice",
+   "t": 438.393,
+   "id": "x6",
+   "dur": 3.267
+  },
+  {
+   "kind": "card",
+   "t": 442.66
+  },
+  {
+   "kind": "track",
+   "t": 444.86,
+   "value": "curious_pluck"
+  },
+  {
+   "kind": "level",
+   "t": 444.86,
+   "value": "bed"
+  },
+  {
+   "kind": "music",
+   "t": 444.86,
+   "value": "full@2.5"
+  },
+  {
+   "kind": "voice",
+   "t": 444.86,
+   "id": "r1",
+   "dur": 1.41
+  },
+  {
+   "kind": "voice",
+   "t": 446.77,
+   "id": "r2",
+   "dur": 7.688
+  },
+  {
+   "kind": "voice",
+   "t": 454.907,
+   "id": "r3",
+   "dur": 3.477
+  },
+  {
+   "kind": "voice",
+   "t": 458.835,
+   "id": "r4",
+   "dur": 13.969
+  },
+  {
+   "kind": "voice",
+   "t": 473.404,
+   "id": "r5",
+   "dur": 5.857
+  },
+  {
+   "kind": "voice",
+   "t": 479.861,
+   "id": "r6",
+   "dur": 5.929
+  },
+  {
+   "kind": "music",
+   "t": 483.59,
+   "value": "fade:3.5"
+  },
+  {
+   "kind": "card",
+   "t": 486.79
+  },
+  {
+   "kind": "track",
+   "t": 488.39,
+   "value": "memory_piano"
+  },
+  {
+   "kind": "level",
+   "t": 488.39,
+   "value": "feature"
+  },
+  {
+   "kind": "music",
+   "t": 488.39,
+   "value": "full@3"
+  },
+  {
+   "kind": "voice",
+   "t": 488.39,
+   "id": "z1",
+   "dur": 2.775
+  },
+  {
+   "kind": "voice",
+   "t": 491.965,
+   "id": "z2",
+   "dur": 3.632
+  },
+  {
+   "kind": "voice",
+   "t": 496.297,
+   "id": "z3",
+   "dur": 6.901
+  },
+  {
+   "kind": "voice",
+   "t": 504.097,
+   "id": "z4",
+   "dur": 3.79
+  },
+  {
+   "kind": "voice",
+   "t": 508.788,
+   "id": "z5",
+   "dur": 2.81
+  },
+  {
+   "kind": "voice",
+   "t": 512.698,
+   "id": "z6",
+   "dur": 2.691
+  },
+  {
+   "kind": "music",
+   "t": 516.389,
+   "value": "fade"
+  }
+ ]
+}

@@ -123,6 +123,21 @@ elif THEME == "ep007":
     SERIF = os.environ.get("SIPHON_SERIF", "IBM Plex Serif")
 
 
+# SIPHON_THEME=ep010 (quantum computers explained, flat cartoon): warm cream paper, thick black outlines,
+# bright flat fills (orange like the character, teal, sunny yellow), red only for danger. Fredoka (OFL,
+# downloaded in the workflow; Archivo Black locally). Backdrop: a faint dot grid and a few slow spinning coins.
+elif THEME == "ep010":
+    BG = (0xFF / 255, 0xF3 / 255, 0xDC / 255)
+    AMBER = (0xFF / 255, 0x8A / 255, 0x2B / 255)
+    INK = (0x1C / 255, 0x1B / 255, 0x22 / 255)
+    GREY = (0x6E / 255, 0x67 / 255, 0x5C / 255)
+    DIM = (0xF2 / 255, 0xE2 / 255, 0xC2 / 255)
+    RED = (0xE8 / 255, 0x3F / 255, 0x4B / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Fredoka")
+    MONO = os.environ.get("SIPHON_MONO", "Fredoka")
+    SERIF = os.environ.get("SIPHON_SERIF", "Fredoka")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -278,8 +293,9 @@ def finish(ctx, frame_idx):
     f = _finish_layers()
     ctx.save()
     ctx.identity_matrix()
-    ctx.set_source_surface(f["vignette"], 0, 0)
-    ctx.paint()
+    if THEME != "ep010":   # no vignette on the bright cartoon paper
+        ctx.set_source_surface(f["vignette"], 0, 0)
+        ctx.paint()
     ctx.set_source_surface(f["dither"][frame_idx % len(f["dither"])], 0, 0)
     ctx.paint()
     ctx.restore()
@@ -542,6 +558,30 @@ def backdrop_lines(ctx, t):
     ctx.restore()
 
 
+def backdrop_toon(ctx, t):
+    """ep010 backdrop: faint dot grid on cream paper and three small coins spinning slowly in the margins."""
+    ctx.save()
+    rgba(ctx, DIM, 1.0)
+    for y in range(30, H, 60):
+        for x in range(30 + (30 if (y // 60) % 2 else 0), W, 60):
+            ctx.arc(x, y, 3.2, 0, 2 * math.pi)
+            ctx.fill()
+    for k, (cx, cy, r, sp) in enumerate(((140, 160, 34, 0.7), (1790, 930, 40, 0.55), (1760, 140, 26, 0.9))):
+        sx = abs(math.cos(t * sp * 2 + k))
+        cy2 = cy + 10 * math.sin(t * 0.8 + k * 2)
+        ctx.save()
+        ctx.translate(cx, cy2)
+        ctx.scale(max(sx, 0.08), 1)
+        ctx.arc(0, 0, r, 0, 2 * math.pi)
+        ctx.set_source_rgba(1.0, 0.79, 0.24, 0.35)
+        ctx.fill_preserve()
+        ctx.restore()
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.18)
+        ctx.set_line_width(4)
+        ctx.stroke()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -566,6 +606,8 @@ def _render_frame(i):
         backdrop_curve(ctx, t)
     elif THEME == "ep007":
         backdrop_lines(ctx, t)
+    elif THEME == "ep010":
+        backdrop_toon(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
