@@ -321,7 +321,7 @@ def a_grace_photos(ctx, t, d):
 
     def polaroid(x, y, ang, t0, draw_fn, label):
         k = pop(t, t0, 0.45)
-        if k <= 0:
+        if k <= 1e-3:
             return
         ctx.save()
         ctx.translate(x, y)

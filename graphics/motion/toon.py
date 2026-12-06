@@ -71,7 +71,8 @@ def back(u):
 
 
 def pop(t, t0, dur=0.35):
-    return back((t - t0) / dur) if t > t0 else 0.0
+    # never exactly 0: cairo refuses a zero scale; 1e-4 is invisible
+    return max(1e-4, back((t - t0) / dur)) if t > t0 else 1e-4
 
 
 def ramp(t, t0, dur):
@@ -175,7 +176,7 @@ def _screen(ctx):
 def caption(ctx, s, t, t0=0.15, y=980, size=46, col=INK, bg=YELLOW, tilt=-1.5):
     """sticker caption that pops in and wiggles gently (never static)"""
     k = pop(t, t0, 0.4)
-    if k <= 0:
+    if k <= 1e-3:
         return
     ctx.save()
     _screen(ctx)
@@ -1414,7 +1415,7 @@ def phone_rack(ctx, x, y, cols, rows, t, seed=8, cell=58):
 
 def stamp(ctx, x, y, s, t, t0, label, col=RED, ang=-12):
     k = pop(t, t0, 0.25)
-    if k <= 0:
+    if k <= 1e-3:
         return
     ctx.save()
     ctx.translate(x, y)

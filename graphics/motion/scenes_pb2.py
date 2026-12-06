@@ -10,7 +10,7 @@ from scenes_pb1 import BEN, GRACE, WORKER, GUARD, GOLF_TXT, living_room
 
 def popup(ctx, x, y, w, h, t, t0, title, body, col=RED):
     k = pop(t, t0, 0.4)
-    if k <= 0:
+    if k <= 1e-3:
         return
     ctx.save()
     ctx.translate(x, y)
