@@ -7,7 +7,7 @@ Motif: the spinning coin (opens and closes the video). Our mascot is the viewer'
 c1. Flip a coin. While it's spinning in the air, is it heads or tails?
 c2. Your instinct says it's already one of them. You just don't know which yet.
 c3. A quantum computer is built on the idea that, for very small things, that instinct is wrong.
-c4. And that idea is why some people now believe your Bitcoin could one day be taken by a machine that never needed your password.
+c4. That idea is why some people now worry about their Bitcoin. One day, it could be taken by a machine that never needed a password.
 c5. So, can a quantum computer steal your Bitcoin? By the end of this video, you'll know what it can do, what it can't, and how close it really is.
 c6. I'm Thomas Archer, the AI narrator of Siphon Files. Everything here is as of December 2026.
 
@@ -49,7 +49,7 @@ e4. That lets a quantum computer build huge, connected patterns instead of separ
 ## 6. Interference
 i1. The real trick is interference.
 i2. Picture waves on a pond. When two crests meet, the wave grows taller. When a crest meets a trough, they cancel out, and the water goes flat.
-i3. A quantum algorithm is a carefully designed set of steps that makes the wrong answers cancel each other out, and the right answer add up.
+i3. A quantum algorithm is a carefully designed set of steps. It makes the wrong answers cancel each other out, and the right answer add up.
 i4. So when the coins finally fall, they're very likely to land on the answer you wanted.
 i5. That's the honest version. It doesn't try everything at once. It arranges the odds so that the right answer wins.
 i6. And that only works for problems with a special hidden structure. Which brings us to the scoreboard.
