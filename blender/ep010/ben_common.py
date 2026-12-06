@@ -62,6 +62,8 @@ def scene(frames, bg="FFE3EC", fps=30):
     ls.select_border = True
     ls.select_crease = False
     ls.select_by_collection = True
+    if ls.linestyle is None:
+        ls.linestyle = bpy.data.linestyles.new("ink")
     ls.linestyle.color = lin(hx(INK))
     ls.linestyle.thickness = 4.2 * sc.render.resolution_percentage / 100
     return sc
