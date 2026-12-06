@@ -60,7 +60,7 @@ d2. The app says no. Withdrawals above a certain size need a twenty percent tax,
 d3. That makes no sense. But one point two million is on the screen, and two hundred and forty thousand to unlock it starts to feel reasonable.
 d4. He borrows it. He pays.
 d5. Then the account is frozen. Suspicious activity, says the support chat. A verification fee will release it.
-d6. And Grace? Grace is worried for him. Grace says she'll help pay part of the fee.
+d6. And Grace? Grace is worried about him. Grace says she'll help pay part of the fee.
 d7. That's the last thing she ever says.
 d8. Week fourteen. The app stops loading. The number is disconnected. The profile picture is gone.
 d9. Ben has lost everything he sent, and a good part of what he borrowed.
