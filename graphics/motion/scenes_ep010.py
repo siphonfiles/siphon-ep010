@@ -931,8 +931,8 @@ def gap_bars(ctx, t, d, today_at, shrink_at=None, source=None):
             ctx.translate(1500, 250)
             ctx.rotate(0.04)
             ctx.translate(-1500, -250)
-            sticker(ctx, 1180, 195, 640, 110, YEL, a)
-            ptext(ctx, "~20× FEWER THAN BEFORE", 1500, 268, 44, INK, a)
+            sticker(ctx, 1110, 195, 780, 110, YEL, a)
+            ptext(ctx, "~20× FEWER PHYSICAL QUBITS", 1500, 268, 44, INK, a)
             ctx.restore()
     src_pill(ctx, source, a)
 
