@@ -1,0 +1,12 @@
+{
+  "style": " Flat 2D cartoon illustration for an animated YouTube explainer, thick clean black outlines of even width, bold flat solid colours with no gradients and no texture, simple rounded shapes, rubber-hose arms and legs, big expressive cartoon face, clean vector look, plain flat pastel background, no text, no logos, no watermark.",
+  "resolution": "2048x1152 ( 16:9 )",
+  "images": [
+    {"id": "char_A_egg_glasses", "seed": 101,
+     "prompt": "Character model sheet of one original cartoon mascot shown three times side by side on a pale mint background: an egg-shaped head with a smooth light-beige face, two big round black-rimmed glasses, small dot eyes behind the lenses, a tiny tuft of dark hair on top, a mustard-yellow hoodie and dark blue trousers, thin black rubber-hose limbs and simple white gloves. Left pose: standing neutral with a friendly smile. Middle pose: shocked with mouth wide open and hands on cheeks. Right pose: thinking with one finger on the chin."},
+    {"id": "char_B_round_orange", "seed": 202,
+     "prompt": "Character model sheet of one original cartoon mascot shown three times side by side on a pale sky-blue background: a perfectly round head with warm orange skin, big oval white eyes with black pupils, thick black eyebrows, a wide expressive mouth, no hair, a navy blue crew-neck sweater, black rubber-hose arms and legs, round black shoes. Left pose: standing neutral with a grin. Middle pose: terrified with eyes huge and teeth showing. Right pose: puzzled, scratching his head."},
+    {"id": "char_C_messy_hair", "seed": 303,
+     "prompt": "Character model sheet of one original cartoon mascot shown three times side by side on a pale lilac background: a young adult with a big bean-shaped head, light olive skin, spiky messy black hair, huge round eyes, a small nose, a teal t-shirt under an open grey cardigan, simple brown trousers, noodle-like arms and legs with four-finger cartoon hands. Left pose: waving hello. Middle pose: mind blown, hands beside the head with little star shapes. Right pose: skeptical, arms crossed, one eyebrow raised."}
+  ]
+}
