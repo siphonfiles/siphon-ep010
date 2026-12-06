@@ -19,7 +19,7 @@ Q.ILL_DIR = os.path.join(ROOT, "illustrations", "ep010", "img")
 SRC_WILLOW = "Google Quantum AI · Willow · Dec 2024"
 SRC_EST = "Google Quantum AI · arXiv 2603.28846 · Mar 2026"
 SRC_TODAY = "arXiv 2606.14484 · public hardware records, 2026"
-SRC_GLASS = "Glassnode · coins with exposed public keys"
+SRC_GLASS = "Glassnode 6.0M · Project Eleven 6.9M · exposed public keys"
 SRC_RACE = "NIST FIPS 203–205 · Google · BIP-360 (draft) · J. Heilman"
 
 

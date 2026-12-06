@@ -25,7 +25,7 @@ headline_vs     5 minutes vs 10 septillion years, then the stamp: no practical u
 key_street      private -> public is easy; the way back is blocked
 gap_bars        needed vs today, logical and physical, log scale
 fingerprint     the public key hidden behind a hash; shows up when you spend
-exposed_bar     ~6.04M BTC, ~30% of all coins
+exposed_bar     6-7M BTC (~1/3 of all coins), by source
 race_timeline   NIST 2024, BIP-360 Feb 2026 (draft), Google 2029, ~7 years
 question_card   the opening question, asked again
 verdict         TODAY: NO / ONE DAY: POSSIBLY (with the two conditions)
@@ -998,14 +998,14 @@ def exposed_bar(ctx, t, d, source=None):
     sticker(ctx, x0, y, full * clamp(k), 180, WHITE, a, r=30)
     q = ease_out(prog(t, 0.8, 1.0))
     if q > 0:
-        sticker(ctx, x0, y, full * 0.302 * q, 180, RED, a, r=30, shadow=0)
-        ttext(ctx, "~30%", x0 + full * 0.151, y + 118, 90, WHITE, a * q, stroke=12)
+        sticker(ctx, x0, y, full * 0.333 * q, 180, RED, a, r=30, shadow=0)
+        ttext(ctx, "~1/3", x0 + full * 0.166, y + 118, 90, WHITE, a * q, stroke=12)
     kk = pop(t, 1.5, 0.45)
     if kk > 0:
         ctx.save()
         scaled(ctx, W / 2, 790, kk)
         sticker(ctx, 360, 700, 1200, 180, YEL, a, r=36, shadow=14)
-        ttext(ctx, "~6 MILLION BTC", W / 2, 790, 90, WHITE, a, stroke=12)
+        ttext(ctx, "6-7 MILLION BTC", W / 2, 790, 90, WHITE, a, stroke=12)
         ptext(ctx, "public key already visible on the blockchain", W / 2, 855, 36, INK, a)
         ctx.restore()
     src_pill(ctx, source, a)

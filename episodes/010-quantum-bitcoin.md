@@ -86,7 +86,7 @@ x1. Here's the part most people miss. Not every bitcoin is equally exposed.
 x2. If your public key has never appeared on the blockchain, a quantum computer has nothing to attack. Your key is hidden behind a kind of fingerprint, called a hash, and quantum computers can't reverse that in any useful way.
 x3. Your public key only shows up when you spend.
 x4. But some coins already show theirs: very old addresses from Bitcoin's early years, including coins attributed to Satoshi Nakamoto, and addresses that people have used more than once.
-x5. The analytics firm Glassnode counts about six million bitcoin in that situation. Roughly thirty percent of all the coins in existence.
+x5. Depending on who's counting, that's six to seven million bitcoin. Roughly a third of all the coins in existence.
 x6. Those are the coins a future quantum computer would go after first.
 
 ## 11. The race
