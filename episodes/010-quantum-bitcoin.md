@@ -94,7 +94,7 @@ r1. So is anyone fixing this?
 r2. In 2024, America's standards agency, NIST, published the first encryption standards designed to resist quantum computers.
 r3. Google says it will move its own systems over by 2029.
 r4. For Bitcoin, a proposal called BIP 360 would add a new kind of address built for this. It was accepted into Bitcoin's official list of proposals in February 2026. As of December 2026, it's still a draft.
-r5. One of its authors estimates that moving all of Bitcoin across could take about seven years, once people agree.
+r5. One of its authors estimates that moving every coin over could take about seven years, once people agree.
 r6. That's the real race. Not a machine that appears overnight, but whether the upgrade finishes before the machine is ready.
 
 ## Ending
