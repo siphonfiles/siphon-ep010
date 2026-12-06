@@ -7,6 +7,7 @@
 | Data | Decizie / stadiu |
 |---|---|
 | 2026-12-06 | **Subiect (Proprietarul, 13:45–14:00):** cum funcționează calculatoarele cuantice, pe înțelesul oricui, cu comparații calculator obișnuit ↔ cuantic, și ce înseamnă pentru Bitcoin. **Pe Siphon Files** (unghiul quantum vs Bitcoin); versiunea generală rămâne pentru un viitor canal nou. **Stil nou: desen animat 2D plat** (contur negru gros, culori pline, un personaj simplu cu mimică exagerată), după referința EverythingProfessor „Every Way To Get Rich In 2025 Explained in 12 Minutes” (doar stilul, personajul e al nostru). **Vocea lui Thomas, fără clipuri video.** Personajul: 3 variante, alege proprietarul înainte de toate scenele. **Exprimare impecabilă, cât mai umană:** scriptul trece prin mai multe verificări (LanguageTool, citire/stil, ASR pe două modele pe mixul final), idei și răspunsuri legate perfect |
+| 2026-12-06 | **Personajul ales: varianta B** (Proprietarul, 14:23): cap perfect rotund, piele portocaliu-cald, ochi ovali albi mari, sprâncene negre groase, gură largă expresivă, fără păr, pulover bleumarin cu guler rotund, brațe și picioare negre „de cauciuc”, pantofi negri rotunzi (`illustrations/ep010/characters/char_B_round_orange.png`, seed 202). Scriptul v1 (76 de replici, ~1.400 de cuvinte) trecut prin LanguageTool: o singură corectură (r5); fișa de fapte `research/ep010-quantum-facts.md` |
 ---
 
 Acesta e fișierul de context al proiectului. Orice sesiune Claude care deschide repo-ul îl citește primul.

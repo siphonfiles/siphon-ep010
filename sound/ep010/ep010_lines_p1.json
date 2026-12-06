@@ -1,0 +1,192 @@
+[
+ {
+  "id": "c1",
+  "text": "Flip a coin. While it's spinning in the air, is it heads or tails?",
+  "thomas": false
+ },
+ {
+  "id": "c2",
+  "text": "Your instinct says it's already one of them. You just don't know which yet.",
+  "thomas": false
+ },
+ {
+  "id": "c3",
+  "text": "A quantum computer is built on the idea that, for very small things, that instinct is wrong.",
+  "thomas": false
+ },
+ {
+  "id": "c4",
+  "text": "That idea is why some people now worry about their Bitcoin. One day, it could be taken by a machine that never needed a password.",
+  "thomas": false
+ },
+ {
+  "id": "c5",
+  "text": "So, can a quantum computer steal your Bitcoin? By the end of this video, you'll know what it can do, what it can't, and how close it really is.",
+  "thomas": false
+ },
+ {
+  "id": "c6",
+  "text": "I'm Thomas Archer, the AI narrator of Siphon Files. Everything here is as of December twenty twenty-six.",
+  "thomas": false
+ },
+ {
+  "id": "m1",
+  "text": "Let's start with the biggest myth.",
+  "thomas": false
+ },
+ {
+  "id": "m2",
+  "text": "You've probably heard that a quantum computer is just a much faster computer, one that tries every answer at the same time.",
+  "thomas": false
+ },
+ {
+  "id": "m3",
+  "text": "It isn't. For almost everything you do, your laptop is faster, cheaper and better. Email, games, this video: a quantum computer would be terrible at all of them.",
+  "thomas": false
+ },
+ {
+  "id": "m4",
+  "text": "It's not a faster car. It's more like a boat. Useless on a motorway, but there are places only a boat can reach.",
+  "thomas": false
+ },
+ {
+  "id": "m5",
+  "text": "To find those places, we first need to see how a normal computer thinks.",
+  "thomas": false
+ },
+ {
+  "id": "b1",
+  "text": "Inside your laptop there are billions of tiny switches. Each one is either off or on. Zero or one. That's a bit.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "Every photo, every message, everything you've ever seen on a screen, is just a very long row of those zeros and ones.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "A normal computer is brilliant at flipping them, billions of times a second, one step after another.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "Think of each bit as a coin lying flat on a table. Heads or tails. Nothing in between.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "Now pick the coin up and spin it.",
+  "thomas": false
+ },
+ {
+  "id": "q1",
+  "text": "A qubit is the spinning coin.",
+  "thomas": false
+ },
+ {
+  "id": "q2",
+  "text": "While it spins, it isn't heads and it isn't tails. It's a blend of both, with a certain chance of landing either way. Physicists call this superposition.",
+  "thomas": false
+ },
+ {
+  "id": "q3",
+  "text": "Here's where it gets interesting. One coin on the table holds one answer. Two spinning coins hold a blend of four. Three hold eight.",
+  "thomas": false
+ },
+ {
+  "id": "q4",
+  "text": "Every coin you add doubles it. With three hundred spinning coins, the blend covers more possibilities than there are atoms in the observable universe.",
+  "thomas": false
+ },
+ {
+  "id": "q5",
+  "text": "That's where the myth comes from. It sounds as if the machine is checking all of them at once.",
+  "thomas": false
+ },
+ {
+  "id": "q6",
+  "text": "But there's a catch.",
+  "thomas": false
+ },
+ {
+  "id": "l1",
+  "text": "The moment you look at a spinning coin, it falls.",
+  "thomas": false
+ },
+ {
+  "id": "l2",
+  "text": "Measure a qubit and you get a plain zero or a plain one. The blend is gone.",
+  "thomas": false
+ },
+ {
+  "id": "l3",
+  "text": "So if you load a quantum computer with every possible answer and simply look, you get one random answer. That's no better than guessing.",
+  "thomas": false
+ },
+ {
+  "id": "l4",
+  "text": "Your laptop can show you everything in its memory, as often as you like. A quantum computer gives you one result, and the rest is lost.",
+  "thomas": false
+ },
+ {
+  "id": "l5",
+  "text": "So how does it ever find the right answer? It needs two more tricks.",
+  "thomas": false
+ },
+ {
+  "id": "e1",
+  "text": "The first one is entanglement.",
+  "thomas": false
+ },
+ {
+  "id": "e2",
+  "text": "Imagine two coins linked in a very strange way. Spin them, carry them apart, and the moment one lands heads, you know how the other one landed.",
+  "thomas": false
+ },
+ {
+  "id": "e3",
+  "text": "In your laptop, two switches only affect each other if something connects them. Entangled qubits behave like a single system, even when they're apart.",
+  "thomas": false
+ },
+ {
+  "id": "e4",
+  "text": "That lets a quantum computer build huge, connected patterns instead of separate coins. But on its own, it still can't pick out the right answer.",
+  "thomas": false
+ },
+ {
+  "id": "i1",
+  "text": "The real trick is interference.",
+  "thomas": false
+ },
+ {
+  "id": "i2",
+  "text": "Picture waves on a pond. When two crests meet, the wave grows taller. When a crest meets a trough, they cancel out, and the water goes flat.",
+  "thomas": false
+ },
+ {
+  "id": "i3",
+  "text": "A quantum algorithm is a carefully designed set of steps. It makes the wrong answers cancel each other out, and the right answer add up.",
+  "thomas": false
+ },
+ {
+  "id": "i4",
+  "text": "So when the coins finally fall, they're very likely to land on the answer you wanted.",
+  "thomas": false
+ },
+ {
+  "id": "i5",
+  "text": "That's the honest version. It doesn't try everything at once. It arranges the odds so that the right answer wins.",
+  "thomas": false
+ },
+ {
+  "id": "i6",
+  "text": "And that only works for problems with a special hidden structure. Which brings us to the scoreboard.",
+  "thomas": false
+ },
+ {
+  "id": "s1",
+  "text": "Let's put the two machines side by side.",
+  "thomas": false
+ }
+]

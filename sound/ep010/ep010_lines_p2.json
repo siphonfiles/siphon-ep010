@@ -1,0 +1,192 @@
+[
+ {
+  "id": "s2",
+  "text": "Browsing, spreadsheets, video, games: your laptop wins, and it isn't close.",
+  "thomas": false
+ },
+ {
+  "id": "s3",
+  "text": "Searching a huge, unsorted list: the quantum computer is faster, but only a little. If your laptop needs a million steps, the quantum computer needs about a thousand. Useful, not magic.",
+  "thomas": false
+ },
+ {
+  "id": "s4",
+  "text": "Simulating molecules, to design new medicines and batteries: this is where quantum computers could genuinely win, because molecules follow the same quantum rules.",
+  "thomas": false
+ },
+ {
+  "id": "s5",
+  "text": "And breaking certain kinds of encryption: in theory, a large quantum computer wins by a mile.",
+  "thomas": false
+ },
+ {
+  "id": "s6",
+  "text": "That last one is why Bitcoin holders are nervous.",
+  "thomas": false
+ },
+ {
+  "id": "h1",
+  "text": "So how big are these machines today?",
+  "thomas": false
+ },
+ {
+  "id": "h2",
+  "text": "Your laptop holds billions of transistors, and it sits happily on your desk at room temperature.",
+  "thomas": false
+ },
+ {
+  "id": "h3",
+  "text": "A quantum computer looks like a golden chandelier hanging inside a giant fridge. The chip is cooled to about a hundredth of a degree above absolute zero. That's colder than outer space.",
+  "thomas": false
+ },
+ {
+  "id": "h4",
+  "text": "Even then, a tiny vibration or a stray bit of heat can knock the coins over mid-spin. Errors are the biggest problem in the whole field.",
+  "thomas": false
+ },
+ {
+  "id": "h5",
+  "text": "To fight them, engineers group many fragile physical qubits into one reliable logical qubit.",
+  "thomas": false
+ },
+ {
+  "id": "h6",
+  "text": "As of December twenty twenty-six, the best machines have around a thousand physical qubits, and at most about a hundred logical ones.",
+  "thomas": false
+ },
+ {
+  "id": "h7",
+  "text": "You may have seen the headline: five minutes for a quantum chip, ten septillion years for a supercomputer. That was Google's Willow chip, and the result is real.",
+  "thomas": false
+ },
+ {
+  "id": "h8",
+  "text": "But the task was a benchmark chosen to be hard for normal computers. Google itself says it has no practical use yet.",
+  "thomas": false
+ },
+ {
+  "id": "w1",
+  "text": "Now, Bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "w2",
+  "text": "Your coins are protected by a pair of keys: a private key that only you know, and a public key that can be shown to the world.",
+  "thomas": false
+ },
+ {
+  "id": "w3",
+  "text": "Going from the private key to the public key is easy. Going backwards would take every normal computer on Earth longer than the age of the universe.",
+  "thomas": false
+ },
+ {
+  "id": "w4",
+  "text": "That one-way street is the wall around your coins.",
+  "thomas": false
+ },
+ {
+  "id": "w5",
+  "text": "A quantum computer running something called Shor's algorithm could, in principle, drive the wrong way down that street. Give it a public key, and it works out the private key.",
+  "thomas": false
+ },
+ {
+  "id": "w6",
+  "text": "How big would it need to be? In March twenty twenty-six, researchers at Google estimated about twelve hundred logical qubits, and fewer than half a million physical ones. That's far fewer than earlier estimates.",
+  "thomas": false
+ },
+ {
+  "id": "w7",
+  "text": "Compare that with today: about a hundred logical qubits, and around a thousand physical ones. The gap is still huge. But it's shrinking, and the estimates keep falling.",
+  "thomas": false
+ },
+ {
+  "id": "x1",
+  "text": "Here's the part most people miss. Not every bitcoin is equally exposed.",
+  "thomas": false
+ },
+ {
+  "id": "x2",
+  "text": "If your public key has never appeared on the blockchain, a quantum computer has nothing to attack. Your key is hidden behind a kind of fingerprint, called a hash, and quantum computers can't reverse that in any useful way.",
+  "thomas": false
+ },
+ {
+  "id": "x3",
+  "text": "Your public key only shows up when you spend.",
+  "thomas": false
+ },
+ {
+  "id": "x4",
+  "text": "But some coins already show theirs: very old addresses from Bitcoin's early years, including coins attributed to Satoshi Nakamoto, and addresses that people have used more than once.",
+  "thomas": false
+ },
+ {
+  "id": "x5",
+  "text": "The analytics firm Glassnode counts about six million bitcoin in that situation. Roughly thirty percent of all the coins in existence.",
+  "thomas": false
+ },
+ {
+  "id": "x6",
+  "text": "Those are the coins a future quantum computer would go after first.",
+  "thomas": false
+ },
+ {
+  "id": "r1",
+  "text": "So is anyone fixing this?",
+  "thomas": false
+ },
+ {
+  "id": "r2",
+  "text": "In twenty twenty-four, America's standards agency, Nist, published the first encryption standards designed to resist quantum computers.",
+  "thomas": false
+ },
+ {
+  "id": "r3",
+  "text": "Google says it will move its own systems over by twenty twenty-nine.",
+  "thomas": false
+ },
+ {
+  "id": "r4",
+  "text": "For Bitcoin, a proposal called B I P three sixty would add a new kind of address built for this. It was accepted into Bitcoin's official list of proposals in February twenty twenty-six. As of December twenty twenty-six, it's still a draft.",
+  "thomas": false
+ },
+ {
+  "id": "r5",
+  "text": "One of its authors estimates that moving every coin over could take about seven years, once people agree.",
+  "thomas": false
+ },
+ {
+  "id": "r6",
+  "text": "That's the real race. Not a machine that appears overnight, but whether the upgrade finishes before the machine is ready.",
+  "thomas": false
+ },
+ {
+  "id": "z1",
+  "text": "So, can a quantum computer steal your Bitcoin?",
+  "thomas": false
+ },
+ {
+  "id": "z2",
+  "text": "Today, no. No machine on Earth is anywhere near big enough.",
+  "thomas": false
+ },
+ {
+  "id": "z3",
+  "text": "One day, possibly. But only the coins whose public keys are already out in the open, and only if Bitcoin doesn't upgrade in time.",
+  "thomas": false
+ },
+ {
+  "id": "z4",
+  "text": "Remember the spinning coin. It isn't heads or tails until it falls.",
+  "thomas": false
+ },
+ {
+  "id": "z5",
+  "text": "Right now, Bitcoin's quantum future is still spinning.",
+  "thomas": false
+ },
+ {
+  "id": "z6",
+  "text": "I'm Thomas Archer, and this was Siphon Files.",
+  "thomas": false
+ }
+]
