@@ -1,0 +1,607 @@
+1
+00:00:01,000 --> 00:00:03,551
+Her şey tanımadığın bir numaradan gelen mesajla başlar.
+
+2
+00:00:04,151 --> 00:00:06,797
+"Selam David! Cumartesi golf hâlâ geçerli mi?"
+
+3
+00:00:07,497 --> 00:00:09,592
+Sen David değilsin. O yüzden kibar olanı yaparsın.
+
+4
+00:00:09,632 --> 00:00:11,673
+Yanlış numara olduğunu yazarsın.
+
+5
+00:00:12,374 --> 00:00:15,176
+Ve işte o tek kibar cevap, dünyanın en kârlı
+
+6
+00:00:15,216 --> 00:00:17,584
+dolandırıcılıklarından birinin seni bulma yoludur.
+
+7
+00:00:18,384 --> 00:00:22,963
+Geçen yıl Amerikalılar FBI'a bu yüzden 7,2 milyar dolar kaybettiklerini bildirdi.
+
+8
+00:00:23,762 --> 00:00:25,194
+Peki o mesajı gönderen kişi?
+
+9
+00:00:25,234 --> 00:00:27,833
+Oturduğu odadan çıkmakta özgür olmayabilir.
+
+10
+00:00:34,433 --> 00:00:36,836
+Ben ile tanış. Ben gerçek bir kişi değil.
+
+11
+00:00:37,336 --> 00:00:40,432
+Mağdurların soruşturmacılara anlattığı hikâyelerden kuruldu,
+
+12
+00:00:40,472 --> 00:00:42,867
+adım adım, tam da onların tarif ettiği gibi.
+
+13
+00:00:43,317 --> 00:00:47,585
+Ben küçük bir nalbur dükkânı işletiyor. İki yetişkin çocuk. Biscuit adında bir köpek.
+
+14
+00:00:47,625 --> 00:00:49,873
+Akşamları koltukta, telefon elinde.
+
+15
+00:00:50,323 --> 00:00:52,837
+Yanlış numaradan gelen mesaj bir salı günü ulaşır.
+
+16
+00:00:53,287 --> 00:00:56,494
+"Ah, çok özür dilerim!" diye cevap gelir. "Benim adım Grace.
+
+17
+00:00:56,534 --> 00:00:58,518
+Söyleyebilir miyim, gerçekten çok nazik birine benziyorsunuz."
+
+18
+00:00:58,968 --> 00:01:02,674
+Grace'in güzel bir profil fotoğrafı var. Şarap ithalatında çalışıyor.
+
+19
+00:01:02,714 --> 00:01:07,135
+Öğle yemeğinin, sabah koşusunun, bir limanda gün batımının fotoğraflarını gönderiyor.
+
+20
+00:01:07,585 --> 00:01:12,195
+Ve işte tuhaf kısım. Haftalarca Grace paradan hiç söz etmez. Bir kez bile.
+
+21
+00:01:12,545 --> 00:01:15,191
+Onun yerine dinler. Gününün nasıl geçtiğini sorar.
+
+22
+00:01:15,231 --> 00:01:19,051
+Esprilerine güler ve her zaman bir dakika içinde cevap verir.
+
+23
+00:01:19,501 --> 00:01:22,607
+Ben'in dükkânını sorar. Biscuit'in adını hatırlar.
+
+24
+00:01:22,647 --> 00:01:25,119
+Her sabah, istisnasız, günaydın der.
+
+25
+00:01:25,569 --> 00:01:27,796
+Soruşturmacıların bu aşama için bir adı var.
+
+26
+00:01:27,836 --> 00:01:29,550
+Buna domuzu besiye çekmek diyorlar.
+
+27
+00:01:30,000 --> 00:01:33,285
+Çünkü bu dolandırıcılığı yürütenlerin mağdurlarına taktığı bir ad var.
+
+28
+00:01:33,325 --> 00:01:34,317
+Onlara domuz diyorlar.
+
+29
+00:01:37,117 --> 00:01:42,266
+Hafta 5. Grace neredeyse laf arasında amcasının piyasa analisti olduğunu söyler.
+
+30
+00:01:42,715 --> 00:01:46,520
+Küçük bir sistemi varmış. Kısa işlemler, kripto, abartılı bir şey değil.
+
+31
+00:01:46,560 --> 00:01:48,025
+Yeni arabasını bununla almış.
+
+32
+00:01:48,475 --> 00:01:49,371
+Israr etmez.
+
+33
+00:01:49,411 --> 00:01:53,923
+Sadece kazancının ekran görüntüsünü gönderir ve soruyu Ben'in kendisinin sormasını bekler.
+
+34
+00:01:54,373 --> 00:01:55,850
+"Ben de deneyebilir miyim?"
+
+35
+00:01:56,300 --> 00:01:59,827
+"Tabii," der. "Ama yalnızca kaybetmeyi göze alabileceğin parayla."
+
+36
+00:01:59,867 --> 00:02:01,736
+Sana dikkatli olmanı söyleyen bir dolandırıcı.
+
+37
+00:02:01,776 --> 00:02:03,333
+Güvenli hissettiren de tam olarak bu.
+
+38
+00:02:03,682 --> 00:02:04,627
+Grace bir bağlantı gönderir.
+
+39
+00:02:04,667 --> 00:02:08,917
+Bir uygulama mağazasına değil, gerçek bir işlem platformuna birebir benzeyen bir siteye.
+
+40
+00:02:09,368 --> 00:02:11,567
+Hareket eden grafikler. Bir destek sohbeti. Bir logo.
+
+41
+00:02:11,607 --> 00:02:14,229
+Sayfanın altında bir lisans numarası bile var.
+
+42
+00:02:14,678 --> 00:02:17,145
+Ben küçük başlar. 1.000 dolar.
+
+43
+00:02:17,596 --> 00:02:20,777
+Üç gün sonra uygulama 140 dolar kazandığını söyler.
+
+44
+00:02:21,226 --> 00:02:24,111
+Ve bütün makineyi çalıştıran hamle budur.
+
+45
+00:02:24,561 --> 00:02:26,215
+Grace ona parayı çekmesini söyler.
+
+46
+00:02:26,255 --> 00:02:27,964
+Ve çekim gerçekleşir.
+
+47
+00:02:28,004 --> 00:02:30,299
+Gerçek para, gerçek banka hesabına geri döner.
+
+48
+00:02:30,749 --> 00:02:35,615
+Artık Ben'in kanıtı var. Uygulama gerçek. Grace gerçek. Sistem çalışıyor.
+
+49
+00:02:38,416 --> 00:02:41,678
+Böylece Ben 10.000 dolar yatırır. Sonra 30.000.
+
+50
+00:02:42,127 --> 00:02:45,432
+Ekrandaki rakamlar yükselmeye devam eder ve hep yalnızca yükselir.
+
+51
+00:02:45,883 --> 00:02:47,946
+Özel bir etkinlik var, der Grace.
+
+52
+00:02:47,986 --> 00:02:51,024
+Daha büyük yatırımlar, daha büyük getiriler. Ama sadece bu hafta.
+
+53
+00:02:51,473 --> 00:02:55,008
+Ben birikimlerini aktarır. Sonra dükkân için ayırdığı parayı.
+
+54
+00:02:55,048 --> 00:02:56,890
+Sonra evi teminat gösterip borç alır.
+
+55
+00:02:57,340 --> 00:03:00,752
+Kızı neden dalgın göründüğünü sorar. Ben ona söylemez.
+
+56
+00:03:00,792 --> 00:03:03,072
+Grace bunun ikisinin küçük sırrı olduğunu söylemişti,
+
+57
+00:03:03,112 --> 00:03:06,025
+kazanç herkesi şaşırtacak kadar büyüyene dek.
+
+58
+00:03:06,475 --> 00:03:11,193
+Hafta 12'de uygulama hesabının 1,2 milyon dolar ettiğini söyler.
+
+59
+00:03:11,642 --> 00:03:16,445
+Müşteri desteği ona bir tebrik mesajı gönderir. VIP'e yükseltilmiştir.
+
+60
+00:03:16,945 --> 00:03:20,058
+Ben'in göremediği şey şu. O rakamların hiçbiri hiçbir zaman gerçek değildi.
+
+61
+00:03:20,658 --> 00:03:22,954
+Hiçbir işlem yoktu. Amca yoktu. Piyasa yoktu.
+
+62
+00:03:22,994 --> 00:03:26,014
+Sadece bir veritabanı ve karşı tarafta, Ben'in yatırmaya
+
+63
+00:03:26,054 --> 00:03:28,390
+devam etmesini sağlayacak rakamı yazan biri vardı.
+
+64
+00:03:28,890 --> 00:03:32,259
+Gönderdiği her dolar, ulaştığı anda hesabından çıktı.
+
+65
+00:03:32,299 --> 00:03:36,105
+Stablecoin'e çevrildi, bir cüzdan zincirinden geçirildi, yok oldu.
+
+66
+00:03:38,905 --> 00:03:43,223
+Hafta 13. Ben kârın bir kısmını çekmek ister. Bu sefer gerçek bir tutar.
+
+67
+00:03:43,673 --> 00:03:48,674
+Uygulama hayır der. Belirli bir tutarın üzerindeki çekimler için %20 vergi peşin ödenmelidir.
+
+68
+00:03:49,124 --> 00:03:53,011
+Bunun hiçbir mantığı yok. Ama ekranda 1,2 milyon dolar duruyor
+
+69
+00:03:53,051 --> 00:03:56,763
+ve onu açmak için 240.000 dolar makul görünmeye başlıyor.
+
+70
+00:03:57,213 --> 00:03:58,872
+Borç alır. Öder.
+
+71
+00:03:59,322 --> 00:04:03,487
+Sonra hesap dondurulur. Şüpheli hareket, der destek sohbeti.
+
+72
+00:04:03,527 --> 00:04:05,600
+Bir doğrulama ücreti hesabı açacaktır.
+
+73
+00:04:06,050 --> 00:04:08,202
+Peki Grace? Grace onun için endişeleniyor.
+
+74
+00:04:08,242 --> 00:04:10,723
+Grace ücretin bir kısmını ödemeye yardım edeceğini söyler.
+
+75
+00:04:11,074 --> 00:04:12,745
+Bu, söylediği son şeydir.
+
+76
+00:04:13,194 --> 00:04:16,893
+Hafta 14. Uygulama artık açılmıyor. Numara kapatılmış.
+
+77
+00:04:16,933 --> 00:04:18,707
+Profil fotoğrafı yok olmuş.
+
+78
+00:04:19,157 --> 00:04:22,397
+Ben gönderdiği her şeyi ve borç aldığının büyük bir kısmını kaybetti.
+
+79
+00:04:22,848 --> 00:04:25,935
+Ve sonra, birkaç hafta sonra, yeni bir mesaj gelir.
+
+80
+00:04:25,975 --> 00:04:29,653
+Çalınan kriptoyu geri alabileceğini söyleyen bir şirket. Bir ücret karşılığında.
+
+81
+00:04:30,102 --> 00:04:32,098
+FBI tam olarak bu konuda uyarıyor.
+
+82
+00:04:32,138 --> 00:04:35,656
+Kurtarma dolandırıcılıkları, geriye kalanı da almanın bir başka yoludur.
+
+83
+00:04:38,456 --> 00:04:39,594
+Peki Grace kimdi?
+
+84
+00:04:40,045 --> 00:04:42,452
+İşte bu dolandırıcılıkla ilgili videoların çoğunun atladığı kısım.
+
+85
+00:04:42,901 --> 00:04:43,945
+Grace bir senaryoydu.
+
+86
+00:04:43,985 --> 00:04:48,038
+Bir kılavuzda yazılmış, çalıntı fotoğraflı, vardiyalarla oynanan bir karakter.
+
+87
+00:04:48,488 --> 00:04:52,480
+Ve onun mesajlarını Ben'e yazan kişi belki de bir iş ilanına başvurmuştu.
+
+88
+00:04:52,520 --> 00:04:55,091
+Müşteri hizmetleri. İyi maaş. Uçak bileti karşılanıyor.
+
+89
+00:04:55,541 --> 00:05:00,528
+Kamboçya'ya, Myanmar'a ya da Laos'a indi ve arabayla bir yerleşkeye götürüldü.
+
+90
+00:05:00,568 --> 00:05:02,685
+Yüksek duvarlar. Dikenli tel. Muhafızlar.
+
+91
+00:05:03,135 --> 00:05:06,729
+Pasaportu alındı. Uçuş için borcu büyüyüp durdu.
+
+92
+00:05:06,769 --> 00:05:09,005
+Ve her gün tutturması gereken bir hedef vardı.
+
+93
+00:05:09,456 --> 00:05:14,088
+Masasında bir kılavuz var. 1. gün, bunu söyle. 10. gün, amcadan bahset.
+
+94
+00:05:14,128 --> 00:05:19,112
+30. gün, özel etkinlik. Ben'in bütün hikâyesi o daha cevap yazmadan yazılmıştı.
+
+95
+00:05:19,561 --> 00:05:22,624
+Birleşmiş Milletler insan hakları ofisi, yüz binlerce
+
+96
+00:05:22,664 --> 00:05:24,900
+insanın bu yerleşkelere insan ticaretiyle götürüldüğünü söylüyor.
+
+97
+00:05:25,350 --> 00:05:28,735
+Görüştüğü hayatta kalanların neredeyse dörtte üçü, içine düşmeden önce
+
+98
+00:05:28,775 --> 00:05:30,959
+bu yerleri hiç duymamıştı.
+
+99
+00:05:31,409 --> 00:05:34,197
+Ben'i soyan kişi, kendisi de bir tutsaktı.
+
+100
+00:05:36,997 --> 00:05:40,322
+Ekim 2025'te New York'taki savcılar, Chen Zhi adlı bir
+
+101
+00:05:40,362 --> 00:05:42,950
+adam hakkındaki iddianameyi kamuya açtı.
+
+102
+00:05:43,400 --> 00:05:47,825
+Prince Group'un başkanı. Bankalar, gayrimenkul, bir havayolu, hayır işleri.
+
+103
+00:05:47,865 --> 00:05:50,603
+Kamboçya'nın en büyük iş dünyası isimlerinden biri.
+
+104
+00:05:51,053 --> 00:05:53,264
+Savcılar, kulelerin ardında
+
+105
+00:05:53,304 --> 00:05:56,412
+Prince Group'un en az 10 zorla çalıştırma dolandırıcılık yerleşkesi işlettiğini iddia ediyor.
+
+106
+00:05:56,862 --> 00:06:00,128
+İddianamede bir telefon çiftliğinin fotoğrafı var.
+
+107
+00:06:00,168 --> 00:06:03,818
+Yaklaşık 1.250 telefonluk raflar, her biri sahte bir insan.
+
+108
+00:06:04,268 --> 00:06:07,035
+Savcılara göre Chen bir keresinde
+
+109
+00:06:07,075 --> 00:06:09,180
+operasyonun günde 30 milyon dolar kazandırdığıyla övündü.
+
+110
+00:06:09,630 --> 00:06:16,397
+Ve hükümet 127.271 bitcoin'e el konulması için harekete geçti. Yaklaşık 15 milyar dolar.
+
+111
+00:06:16,848 --> 00:06:20,457
+ABD Adalet Bakanlığı tarihindeki en büyük müsadere davası.
+
+112
+00:06:20,906 --> 00:06:25,740
+Ocak 2026'da Kamboçya Chen Zhi'yi tutukladı ve Çin'e gönderdi.
+
+113
+00:06:26,190 --> 00:06:28,775
+Grubun Phnom Penh'deki kendi bankası olan Prince Bank,
+
+114
+00:06:28,815 --> 00:06:31,385
+Kamboçya merkez bankası tarafından tasfiye ediliyor.
+
+115
+00:06:31,834 --> 00:06:33,723
+Prince Group her türlü suçlamayı reddediyor.
+
+116
+00:06:33,763 --> 00:06:36,810
+Bu videonun hazırlandığı tarih itibarıyla, Chen Zhi'ye yönelik
+
+117
+00:06:36,850 --> 00:06:39,275
+Amerikan suçlamaları hâlâ yalnızca iddiadır.
+
+118
+00:06:42,075 --> 00:06:44,780
+Ben tek bir hikâye. Şimdi bunu çarp.
+
+119
+00:06:45,230 --> 00:06:50,111
+2025'te Amerikalılar kripto yatırım dolandırıcılıklarıyla ilgili
+
+120
+00:06:50,151 --> 00:06:53,885
+61.000'den fazla şikâyette bulundu. 7,2 milyar dolar, yok oldu.
+
+121
+00:06:54,334 --> 00:06:57,329
+Ve bu yalnızca bildirenler, tek bir ülkede.
+
+122
+00:06:57,779 --> 00:07:02,756
+Birleşmiş Milletler, dolandırıcılıkların Doğu ve Güneydoğu Asya,
+
+123
+00:07:02,796 --> 00:07:07,876
+Avustralya ve Yeni Zelanda'daki mağdurlara tek bir yılda 88 ila 114 milyar dolara mal olduğunu tahmin ediyor.
+
+124
+00:07:08,326 --> 00:07:09,945
+Ve para yerinde durmuyor.
+
+125
+00:07:09,985 --> 00:07:13,160
+Stablecoin'lerden, yeni cüzdan zincirlerinden,
+
+126
+00:07:13,200 --> 00:07:15,961
+hiç soru sormayan insanlardan kiralanan banka
+
+127
+00:07:16,001 --> 00:07:17,660
+hesaplarından geçiyor, temiz görünene kadar.
+
+128
+00:07:18,111 --> 00:07:21,956
+FBI artık mağdurları dolandırıcılık bitmeden arıyor.
+
+129
+00:07:21,996 --> 00:07:24,738
+Geçen yıl 3.780 kişiye ulaştı.
+
+130
+00:07:25,187 --> 00:07:27,869
+Ve %78'i dolandırıldığını bilmiyordu.
+
+131
+00:07:27,909 --> 00:07:29,951
+Yatırım yaptıklarını sanıyorlardı.
+
+132
+00:07:32,752 --> 00:07:35,254
+Peki Grace'i hafta 14'ten önce nasıl fark edersin?
+
+133
+00:07:35,853 --> 00:07:38,443
+Yanlış numaradan sonra sohbeti sürdüren ve bu konuda
+
+134
+00:07:38,483 --> 00:07:40,576
+alışılmadık derecede sıcak davranan bir yabancı.
+
+135
+00:07:41,026 --> 00:07:43,848
+Asla, ama asla canlı görüntülü arama yapmayan biri.
+
+136
+00:07:44,298 --> 00:07:46,693
+Resmî bir mağazada bulunmayan bir yatırım uygulaması
+
+137
+00:07:46,733 --> 00:07:48,535
+ya da sana bağlantısı gönderilen bir web sitesi.
+
+138
+00:07:48,985 --> 00:07:51,923
+Yalnızca yükselen kârlar. Gerçek piyasalar böyle davranmaz.
+
+139
+00:07:52,374 --> 00:07:54,818
+Ve hepsinden önemlisi, kendi paranı çekmene izin verilmeden
+
+140
+00:07:54,858 --> 00:07:56,410
+önce ödemen gereken her türlü ücret ya da vergi.
+
+141
+00:07:56,860 --> 00:07:59,598
+Gerçek bir platform ücretini bakiyenden keser.
+
+142
+00:07:59,638 --> 00:08:01,566
+Yalnızca dolandırıcılar daha fazla göndermeni ister.
+
+143
+00:08:02,016 --> 00:08:06,574
+Ve zaten para gönderdiysen, geri almak için tek bir ücret bile ödeme.
+
+144
+00:08:06,614 --> 00:08:10,023
+Dur, her mesajı sakla ve bunu polise,
+
+145
+00:08:10,063 --> 00:08:12,426
+Amerika'daysan ic3.gov üzerinden FBI'a bildir.
+
+146
+00:08:15,226 --> 00:08:18,880
+Şu anda bir yerde, penceresiz bir odada, bir telefon titriyor.
+
+147
+00:08:19,580 --> 00:08:22,430
+Orada olmayı seçmemiş biri, aynı mesajı
+
+148
+00:08:22,470 --> 00:08:24,535
+listedeki bir sonraki numaraya yazıyor.
+
+149
+00:08:25,335 --> 00:08:27,981
+"Selam David! Cumartesi golf hâlâ geçerli mi?"
+
+150
+00:08:28,881 --> 00:08:32,209
+O mesaj bir gün sana ulaşırsa, karşı tarafta kimin olduğunu zaten biliyorsun.
+
+151
+00:08:33,009 --> 00:08:35,534
+Kibar olmak zorunda değilsin. Sadece cevap verme.
+
+152
+00:08:36,534 --> 00:08:37,721
+Burası Siphon Files.

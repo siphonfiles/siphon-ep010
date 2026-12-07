@@ -1,14 +1,20 @@
-# Ep. 010 — titlu
+# Ep. 010 — titluri traduse (YouTube Studio › Subtitles › Title & description)
 
-**Ales de proprietar (7 dec 2026, 00:13): „Pig Butchering: The 'Wrong Number' Text That Steals Billions”**
+EN (original): Pig Butchering: The 'Wrong Number' Text That Steals Billions
 
-Neverificat încă pe sugestiile YouTube + prima pagină (Chrome indisponibil); de verificat înainte de upload.
-
-## Variante vechi (înainte de lărgirea canalului)
-
-
-1. **"Wrong Number" Texts: Inside the $7.2 Billion Crypto Scam**  (implicit, pereche cu thumbnail A „WRONG NUMBER? / $7.2B CRYPTO SCAM”)
-2. Hi David, Golf on Saturday? How a Wrong-Number Text Empties Your Crypto  (pereche cu B „CRYPTO SCAM / DON'T REPLY.”)
-3. Who's Really Texting You? The Crypto Scam Run From Prison Compounds  (pereche cu C)
-
-Regula canalului: „crypto” în titlu sau pe thumbnail (toate trei îl au).
+| Limbă | Titlu |
+|---|---|
+| ro | Pig Butchering: mesajul „număr greșit” care fură miliarde |
+| es | Pig Butchering: el mensaje de «número equivocado» que roba miles de millones |
+| pt-BR | Pig Butchering: a mensagem de "número errado" que rouba bilhões |
+| de | Pig Butchering: Die „Falsche Nummer“-Nachricht, die Milliarden stiehlt |
+| fr | Pig Butchering : le SMS « mauvais numéro » qui vole des milliards |
+| it | Pig Butchering: il messaggio "numero sbagliato" che ruba miliardi |
+| pl | Pig Butchering: SMS „pomyłka”, który kradnie miliardy |
+| tr | Pig Butchering: Milyarlar Çalan "Yanlış Numara" Mesajı |
+| ru | Pig Butchering: сообщение «ошиблись номером», которое крадёт миллиарды |
+| id | Pig Butchering: Pesan "Salah Nomor" yang Mencuri Miliaran Dolar |
+| vi | Pig Butchering: Tin nhắn "nhầm số" đánh cắp hàng tỷ đô la |
+| hi | Pig Butchering: "ग़लत नंबर" वाला मैसेज जो अरबों डॉलर लूटता है |
+| ja | 豚の屠殺詐欺：数十億ドルを奪う「間違い番号」メッセージ |
+| ko | 돼지 도살 사기: 수십억 달러를 훔치는 '잘못 온 문자' |
