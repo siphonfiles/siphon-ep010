@@ -43,6 +43,15 @@ def msg_phone(c, x, y, s, ang, head="+1 (555) 0192"):
     phone(c, x, y, s, 0.3, chat_screen([(0, "in", MSG)], 5, head, GREY, False), ang)
 
 
+def big_screen(ctx, w, h):
+    rgb(ctx, hx("EAF4FF")); ctx.rectangle(0, 0, w, h); ctx.fill()
+    rgb(ctx, hx("9AA0B8")); ctx.rectangle(0, 0, w, 78); ctx.fill()
+    text(ctx, "Unknown number", 18, 52, 30, WHITE, 1, "left", True)
+    rrect(ctx, 14, 110, w - 28, 250, 30); fill_line(ctx, WHITE)
+    for i, ln in enumerate(["Hi David!", "Golf on", "Saturday?"]):
+        text(ctx, ln, 34, 180 + i * 70, 54, INK, 1, "left", True)
+
+
 def v1():   # Ben shocked + the message, dark purple
     s, c = surface()
     sky(c, DEEP, PLUM)
@@ -59,7 +68,7 @@ def v2():   # split: Ben happy at home / worker behind bars with guard
     c.save(); c.rectangle(-10, -10, 970, 1100); c.clip(); sky(c, hx("FFC971"), hx("FF9F68")); c.restore()
     c.save(); c.rectangle(960, -10, 970, 1100); c.clip(); sky(c, hx("1D1A3A"), hx("3A3560")); c.restore()
     BEN.draw(c, dict(x=330, ground=1180, scale=1.35, mouth="smile", mouth_open=0.7, look=(1, 0.1), rh=(120, -20)), 0.3)
-    msg_phone(c, 770, 700, 0.95, -8)
+    phone(c, 770, 700, 0.95, 0.3, big_screen, -8)
     GUARD.draw(c, dict(x=1720, ground=1160, scale=1.1, mouth="frown", brow=-1, look=(-1, 0.2)), 0.5)
     WORKER.draw(c, dict(x=1380, ground=1180, scale=1.35, mouth="frown", mouth_open=0.2, brow=-1, look=(-0.8, 0.3), sweat=1), 0.6)
     bars(c, 1010, 1900)
@@ -125,3 +134,10 @@ if __name__ == "__main__":
             print("ok", i)
         except Exception:
             print("FAIL", i); traceback.print_exc()
+    try:
+        from PIL import Image
+        Image.open(os.path.join(OUT, "ep010_thumb_v3_2.png")).convert("RGB").save(
+            os.path.join(HERE, "ep010", "ep010_thumbnail_FINAL.jpg"), quality=93)
+        print("FINAL ok")
+    except Exception:
+        traceback.print_exc()
